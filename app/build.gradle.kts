@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "vn.edu.ptit.leaflens"
+    namespace = "com.example.leaflen"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "vn.edu.ptit.leaflens"
+        applicationId = "com.example.leaflen"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
