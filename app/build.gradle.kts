@@ -1,3 +1,10 @@
+import java.util.Properties
+
+val localProps = Properties().apply {
+    val f = rootProject.file("local.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -19,7 +26,11 @@ android {
         versionCode = 1
         versionName = "1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-
+        buildConfigField(
+            "String",
+            "PLANTNET_API_KEY",
+            "\"${localProps.getProperty("PLANTNET_API_KEY") ?: ""}\""
+        )
 
     }
     buildTypes {
@@ -43,7 +54,9 @@ android {
         }
     }
 
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true}
 
     androidResources { noCompress += "tflite" }
 
@@ -85,6 +98,10 @@ dependencies {
 
     implementation(libs.coil.compose)
     implementation(libs.coil.network.okhttp)
+
+    implementation(libs.retrofit.core)
+    implementation(libs.retrofit.serialization)
+    implementation(libs.okhttp.logging)
 
 //    implementation(libs.tensorflow.lite)
 //    implementation(libs.tensorflow.lite.gpu)

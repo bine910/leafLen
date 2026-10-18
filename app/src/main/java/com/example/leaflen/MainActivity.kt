@@ -14,13 +14,17 @@ import androidx.compose.ui.tooling.preview.Preview
 import com.example.leaflen.ui.theme.LeafLenTheme
 import dagger.hilt.android.AndroidEntryPoint
 import com.example.leaflen.core.navigation.LeafLensApp
+import com.example.leaflen.BuildConfig
+import android.util.Log
+
 
 
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
+        super.onCreate(savedInstanceState,)
         enableEdgeToEdge()
+        Log.d("LeafLens", "API key length = ${BuildConfig.PLANTNET_API_KEY.length}")
         setContent {
             LeafLenTheme {
                 LeafLensApp()
