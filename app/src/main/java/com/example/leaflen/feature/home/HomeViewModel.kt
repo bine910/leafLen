@@ -18,7 +18,7 @@ class HomeViewModel @Inject constructor(
     private val plantRepository: PlantRepository
 ) : ViewModel()
 {
-    val uiState: StateFlow<HomeUiState> = plantRepository.observeCachedplants()
+    val uiState: StateFlow<HomeUiState> = plantRepository.observeCachedPlants()
         .map { plants -> HomeUiState(isLoading = false, plants = plants) }
         .stateIn(
             scope = viewModelScope,
