@@ -25,7 +25,7 @@ import com.example.leaflen.feature.home.HomeScreen
 import kotlin.reflect.KClass
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.toRoute
-
+import com.example.leaflen.feature.scan.ScanScreen
 private data class TabItem(
     val route: Any,
     val routeClass: KClass<*>,
@@ -82,15 +82,15 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
                     onScanClick = { navController.navigate(ScanRoute) }
                 )
             }
-            composable<ScanRoute> { PlaceholderScreen("Chụp ảnh") }
             composable<GardenRoute> { PlaceholderScreen("Vườn của tôi") }
             composable<HistoryRoute> { PlaceholderScreen("Lịch sử scan") }
             composable<CatalogRoute> { PlaceholderScreen("Danh mục cây") }
             composable<OnboardingRoute> { PlaceholderScreen("Onboarding") }
 
-            composable<ResultRoute> { entry ->
-                val route = entry.toRoute<ResultRoute>()
-                PlaceholderScreen("Kết quả — scanId=${route.scanId}")
+            composable<ScanRoute> {
+                ScanScreen(
+                    onPlantClick = { name -> navController.navigate(PlantDetailRoute(name)) }
+                )
             }
             composable<PlantDetailRoute> { entry ->
                 val route = entry.toRoute<PlantDetailRoute>()

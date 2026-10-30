@@ -13,3 +13,5 @@
 .externalNativeBuild
 .cxx
 local.properties
+tools/seed/.cache/
+/CLAUDE.md
