@@ -4,19 +4,42 @@ import androidx.room.Database
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 import com.example.leaflen.data.local.converter.Converters
+import com.example.leaflen.data.local.dao.CareLogDao
+import com.example.leaflen.data.local.dao.DiseaseDao
+import com.example.leaflen.data.local.dao.MyPlantDao
+import com.example.leaflen.data.local.dao.PlantAliasDao
+import com.example.leaflen.data.local.dao.PlantCareDao
 import com.example.leaflen.data.local.dao.PlantDao
 import com.example.leaflen.data.local.dao.ScanHistoryDao
+import com.example.leaflen.data.local.entity.CareLogEntity
+import com.example.leaflen.data.local.entity.DiseaseEntity
+import com.example.leaflen.data.local.entity.MyPlantEntity
+import com.example.leaflen.data.local.entity.PlantAliasEntity
+import com.example.leaflen.data.local.entity.PlantCareEntity
 import com.example.leaflen.data.local.entity.PlantEntity
 import com.example.leaflen.data.local.entity.ScanHistoryEntity
 
 @Database(
-    entities = [PlantEntity::class, ScanHistoryEntity::class],
-    version = 1,
+    entities = [
+        PlantEntity::class,
+        PlantAliasEntity::class,
+        PlantCareEntity::class,
+        DiseaseEntity::class,
+        MyPlantEntity::class,
+        CareLogEntity::class,
+        ScanHistoryEntity::class
+    ],
+    version = 2,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
 abstract class LeafLensDatabase : RoomDatabase() {
 
     abstract fun plantDao(): PlantDao
+    abstract fun plantAliasDao(): PlantAliasDao
+    abstract fun plantCareDao(): PlantCareDao
+    abstract fun diseaseDao(): DiseaseDao
+    abstract fun myPlantDao(): MyPlantDao
+    abstract fun careLogDao(): CareLogDao
     abstract fun scanHistoryDao(): ScanHistoryDao
 }

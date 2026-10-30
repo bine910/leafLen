@@ -32,7 +32,7 @@ class PlantRepositoryImpl @Inject constructor(
         plantDao.getByScientificName(scientificName)?.toDomain()
 
     override suspend fun cachePlant(plant: Plant) =
-        plantDao.upsert(plant.toEntity())
+        plantDao.insertIfAbsent(listOf(plant.toEntity()))
 
     override suspend fun identifySpecies(image: File): ApiResult<List<SpeciesMatch>> {
         return try {
@@ -50,11 +50,13 @@ class PlantRepositoryImpl @Inject constructor(
                 image = part
             )
 
-            val matches = response.results.map { dto ->
+            val matches = response.results
+                .filter { it.score >= 0.01 }
+                .map { dto ->
                 SpeciesMatch(plant = dto.toDomain(), score = dto.score.toFloat())
             }
 
-            matches.forEach { plantDao.upsert(it.plant.toEntity()) }
+            plantDao.insertIfAbsent(matches.map { it.plant.toEntity() })
 
             ApiResult.Success(matches)
 

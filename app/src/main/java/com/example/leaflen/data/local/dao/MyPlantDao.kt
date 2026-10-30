@@ -1,0 +1,39 @@
+package com.example.leaflen.data.local.dao
+
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.Query
+import androidx.room.Update
+import com.example.leaflen.data.local.entity.MyPlantEntity
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface MyPlantDao {
+    @Insert
+    suspend fun insert(plant: MyPlantEntity): Long
+
+    @Update
+    suspend fun update(plant: MyPlantEntity)
+
+    @Delete
+    suspend fun delete(plant: MyPlantEntity)
+
+    @Query("SELECT * FROM my_plants ORDER BY addedAt DESC")
+    fun observeAll(): Flow<List<MyPlantEntity>>
+
+    @Query("SELECT * FROM my_plants WHERE id = :id")
+    fun observeById(id: Long): Flow<MyPlantEntity?>
+
+    @Query("SELECT * FROM my_plants WHERE id = :id")
+    suspend fun getById(id: Long): MyPlantEntity?
+
+    @Query("SELECT * FROM my_plants WHERE reminderEnabled = 1")
+    suspend fun getWithReminder(): List<MyPlantEntity>
+
+    @Query("UPDATE my_plants SET lastWateredAt = :at WHERE id = :id")
+    suspend fun markWatered(id: Long, at: Long)
+
+    @Query("SELECT COUNT(*) FROM my_plants")
+    fun observeCount(): Flow<Int>
+}
