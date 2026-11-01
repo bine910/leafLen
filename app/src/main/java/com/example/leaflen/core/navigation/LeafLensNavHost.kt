@@ -1,6 +1,7 @@
 package com.example.leaflen.core.navigation
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
@@ -78,7 +79,10 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
         NavHost(
             navController = navController,
             startDestination = HomeRoute,
-            modifier = Modifier.padding(innerPadding)
+            // consumeWindowInsets: Scaffold riêng của từng màn không cộng thêm inset thanh hệ thống lần nữa
+            modifier = Modifier
+                .padding(innerPadding)
+                .consumeWindowInsets(innerPadding)
         ) {
             composable<HomeRoute> {
                 HomeScreen(
