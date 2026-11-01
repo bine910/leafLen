@@ -1,12 +1,15 @@
 package com.example.leaflen.core.navigation
 
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Spa
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
@@ -36,8 +39,8 @@ private data class TabItem(
 private val tabs = listOf(
     TabItem(HomeRoute, HomeRoute::class, "Trang chủ", Icons.Default.Home),
     TabItem(GardenRoute, GardenRoute::class, "Vườn", Icons.Default.Spa),
-    TabItem(HistoryRoute, HistoryRoute::class, "Lịch sử", Icons.Default.History),
-    TabItem(CatalogRoute, CatalogRoute::class, "Danh mục", Icons.Default.List)
+    TabItem(CatalogRoute, CatalogRoute::class, "Danh mục", Icons.Default.List),
+    TabItem(HistoryRoute, HistoryRoute::class, "Lịch sử", Icons.Default.History)
 )
 
 @Composable
@@ -48,22 +51,25 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
 
     Scaffold(
         bottomBar = {
-            NavigationBar {
-                tabs.forEach { tab ->
-                    val selected = currentDestination
-                        ?.hierarchy?.any { it.hasRoute(tab.routeClass) } == true
-                    NavigationBarItem(
-                        selected = selected,
-                        onClick = {
-                            navController.navigate(tab.route) {
-                                popUpTo(HomeRoute) { saveState = true }
-                                launchSingleTop = true
-                                restoreState = true
-                            }
-                        },
-                        icon = { Icon(tab.icon, contentDescription = tab.label) },
-                        label = { Text(tab.label) }
-                    )
+            Column {
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                NavigationBar {
+                    tabs.forEach { tab ->
+                        val selected = currentDestination
+                            ?.hierarchy?.any { it.hasRoute(tab.routeClass) } == true
+                        NavigationBarItem(
+                            selected = selected,
+                            onClick = {
+                                navController.navigate(tab.route) {
+                                    popUpTo(HomeRoute) { saveState = true }
+                                    launchSingleTop = true
+                                    restoreState = true
+                                }
+                            },
+                            icon = { Icon(tab.icon, contentDescription = tab.label) },
+                            label = { Text(tab.label) }
+                        )
+                    }
                 }
             }
         }
