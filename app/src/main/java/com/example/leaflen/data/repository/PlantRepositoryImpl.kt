@@ -15,6 +15,7 @@ import kotlinx.coroutines.flow.map
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.MultipartBody
 import okhttp3.RequestBody.Companion.asRequestBody
+import okhttp3.RequestBody.Companion.toRequestBody
 import retrofit2.HttpException
 import java.io.File
 import java.io.IOException
@@ -47,7 +48,9 @@ class PlantRepositoryImpl @Inject constructor(
                 apiKey = BuildConfig.PLANTNET_API_KEY,
                 lang = "en",
                 nbResults = 5,
-                image = part
+                image = part,
+                // Luồng scan luôn yêu cầu chụp một lá (planv4 9.16)
+                organs = "leaf".toRequestBody("text/plain".toMediaType())
             )
 
             val matches = response.results
