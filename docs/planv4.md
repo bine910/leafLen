@@ -597,13 +597,15 @@ Giữ nguyên bảng rủi ro v3, thêm chín dòng:
 12. **Độ chắc chắn bệnh hiển thị bằng chữ:** *cao* khi `top1 ≥ 0.80` và `top1 − top2 ≥ 0.40`; *trung bình* khi đạt đúng hai ngưỡng ở mục 9.4; không đạt → biến thể "chưa xác định rõ", nên không có mức *thấp*. Hiệu chỉnh cùng ngưỡng ở tuần 3. *(01/11)*
 13. **Màn Kết quả có bảy biến thể** (mục 5). Card bệnh chờ card loài, kể cả ở màn đang xử lý. *(01/11)*
 14. **Mất mạng: tự xác nhận loài theo tiền tố nhãn mô hình**, gate `coverage` theo tiền tố đó (mục 5). *(01/11)*
-15. **Giữ nút "Lưu tạm vào vườn", không tự tra cứu lại khi có mạng** — không dùng WorkManager; người dùng thử lại từ màn Lịch sử. Kéo theo `my_plants.scientificName` cho phép null (DB v4). *(01/11)*
+15. **Giữ nút "Lưu tạm vào vườn", không tự tra cứu lại khi có mạng** — không dùng WorkManager; người dùng thử lại từ màn Lịch sử. Kéo theo `my_plants.scientificName` cho phép null và cột `sourceScanId` trỏ về `scan_history` (xoá lần quét thì về null, cây vẫn giữ) để điền loài khi thử lại (DB v4). *(01/11)*
 16. **Luôn gửi `organs=leaf` cho Pl@ntNet**, bỏ chip "Chụp lá / Chụp cả cây": cả luồng đã yêu cầu chụp một lá (F1.11), ảnh cả cây là đầu vào tồi cho mô hình bệnh. *(01/11)*
 17. **Hết quota có câu riêng**, không dùng "kiểm tra kết nối" (mục 5). *(01/11)*
+18. **`classes.json` và mô hình đã xác minh xong** — đóng mục còn mở cũ. sha256 của `.tflite` trong assets trùng bản trên Hugging Face (`3f9b1ef6…`); `classes.json` giống hệt bản HF, `class_info.json` cùng thứ tự nên Phụ lục A dùng được. Bước 1–2 mục 2.2 kiểm lúc nạp mô hình (sai thì dừng hẳn); bước 3 là `DiseaseClassifierTest`: lá PlantVillage ở index 7, 30, 47 ra đúng nhãn, top-1 ≈ 0.90–0.91 (đúng mức README mô hình nêu do label smoothing). *(01/11)*
+19. **Chạy mô hình bằng LiteRT 2.2.0** (`org.tensorflow.lite.Interpreter`), không dùng TFLite Support Library — tiền xử lý tự viết bằng `Bitmap` để tránh hẳn hai bẫy mục 2.2. LiteRT 2.3.x biên dịch bằng Kotlin 2.4, project đang ở Kotlin 2.2. *(01/11)*
 
 **Còn mở:**
 
-1. **Xác minh thứ tự `classes.json`.** Tập 54 nhãn đã khớp `diseases.json` (unit test `SeedAssetsTest`); thứ tự output phải kiểm bằng bước 3 ở mục 2.2 khi chạy TFLite thật. Chặn toàn bộ phần chẩn đoán bệnh.
+1. ~~Xác minh thứ tự `classes.json`~~ — xong, xem mục 18.
 2. **Scan thử 10 cây seed**, bắt buộc có ngũ gia bì, lưỡi hổ, ớt chuông.
 3. **Chốt hệ số mùa** (6.3) khi làm F3.3, tuần 3.
 4. **Hiệu chỉnh ngưỡng** bằng 20–30 ảnh lá thật, tuần 3.

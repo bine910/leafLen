@@ -106,9 +106,9 @@ dependencies {
     implementation(libs.retrofit.serialization)
     implementation(libs.okhttp.logging)
 
-//    implementation(libs.tensorflow.lite)
-//    implementation(libs.tensorflow.lite.gpu)
-//    implementation(libs.tensorflow.lite.support)
+    // LiteRT = TFLite do Google duy trì, vẫn dùng org.tensorflow.lite.Interpreter.
+    // Không dùng TFLite Support Library: NormalizeOp/ResizeOp của nó chính là hai bẫy ở planv4 2.2
+    implementation(libs.litert)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
