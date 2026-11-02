@@ -17,6 +17,7 @@ coil = "3.2.0"
 litert = "2.2.0"     # 2.3.x biên dịch bằng Kotlin 2.4, project đang ở 2.2
 
 junit = "4.13.2"
+coroutinesTest = "1.10.2"   # khớp kotlinx-coroutines-core đang được kéo vào
 junitVersion = "1.2.1"
 espressoCore = "3.6.1"
 retrofit = "2.11.0"
@@ -61,6 +62,7 @@ coil-network-okhttp = { group = "io.coil-kt.coil3", name = "coil-network-okhttp"
 litert = { group = "com.google.ai.edge.litert", name = "litert", version.ref = "litert" }
 
 junit = { group = "junit", name = "junit", version.ref = "junit" }
+kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutinesTest" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
 androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
 kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }

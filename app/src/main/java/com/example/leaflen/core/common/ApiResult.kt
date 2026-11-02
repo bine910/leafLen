@@ -9,5 +9,9 @@ enum class ErrorType {
     QUOTA_EXCEEDED,
     UNAUTHORIZED,
     SERVER,
+    /** Pl@ntNet không trả lời trong thời hạn (planv4 9.31). */
+    TIMEOUT,
+    /** Pl@ntNet không nhận ra loài nào trong ảnh (HTTP 404 hoặc danh sách rỗng). */
+    NOT_FOUND,
     UNKNOWN
 }

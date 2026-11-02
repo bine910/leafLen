@@ -610,6 +610,14 @@ Giữ nguyên bảng rủi ro v3, thêm chín dòng:
 25. **Gate mở cho loài A nhưng nhãn top-1 thuộc loài B → "chưa xác định rõ"** (05e). F1.9 ở P2 thay bằng câu "triệu chứng giống bệnh X trên B". *(02/11)*
 26. **Tách loài từ nhãn bằng tiền tố dài nhất** trong tập `model_prefix`, không cắt ở dấu `_` đầu tiên (`cherry_including_sour_…`, `money_plant_…`, `pepper_bell_…`). *(02/11)*
 27. **Chuẩn hoá tên runtime (`ScientificName`) khớp 100% `normalize_key` của `build_seed.py`** trên 1263 tên, kiểm cả trên JVM lẫn regex ICU của Android (cờ `(?U)` không dùng được trên Android). *(02/11)*
+28. **`scan_history` lưu kết quả thô** (top loài Pl@ntNet, top-3 nhãn bệnh, loài người dùng chọn, câu trả lời xác nhận) và **tính lại** `Diagnosis` mỗi lần mở: hiệu chỉnh ngưỡng ở tuần 3 thì lịch sử cũ tự theo; mở lại lần quét cũ không tốn quota, không chạy lại mô hình. DB v5. *(02/11)*
+29. **Ảnh quét lưu ở `filesDir/scans/`**, không ở `cacheDir` — hệ thống có thể xoá cache, Lịch sử và Vườn mất ảnh gốc. *(02/11)*
+30. **Chạm loài trong "Khả năng khác" = chọn làm loài đúng**: cascade + gate tính lại theo loài đó, coi như đã xác nhận (bỏ qua ngưỡng điểm ở mục 20). *(02/11)*
+31. **Timeout Pl@ntNet 20 giây** → 05c. `PlantRepositoryImpl` không được nuốt `CancellationException`, nếu không timeout không bao giờ chạy. *(02/11)*
+32. **Banner 05c theo loại lỗi**: mất mạng "Kiểm tra kết nối rồi thử lại"; hết quota "Hết lượt nhận dạng loài hôm nay — thử lại vào ngày mai" (không nút Thử lại); Pl@ntNet không nhận ra loài (HTTP 404 / danh sách rỗng, `NOT_FOUND`) "Chụp lại một lá, rõ nét, trên nền trơn" (không nút Thử lại); timeout / lỗi server "Dịch vụ nhận dạng đang chậm hoặc lỗi — thử lại sau". *(02/11)*
+33. **Bottom nav chỉ ở 4 tab**; Scan, Kết quả, Chi tiết là màn toàn trang như thiết kế. *(02/11)*
+34. **"Thêm vào vườn" / "Lưu tạm vào vườn" ghi ngay vào `my_plants`** (biệt danh = tên hiển thị, ảnh = ảnh quét, `sourceScanId`); màn Vườn ở tuần 3 chỉ cần đọc và sửa. *(02/11)*
+35. **"Xem cách xử lý" mở bottom sheet** Triệu chứng / Cách xử lý / Phòng ngừa từ `diseases.json` (artboard 05i). *(02/11)*
 
 **Còn mở:**
 

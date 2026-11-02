@@ -1,7 +1,9 @@
 package com.example.leaflen.data.ml
 
 import android.content.Context
+import android.util.Log
 import com.example.leaflen.domain.model.LabelScore
+import com.example.leaflen.domain.repository.DiseaseDetector
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
@@ -25,7 +27,7 @@ import javax.inject.Singleton
 class DiseaseClassifier @Inject constructor(
     @ApplicationContext private val context: Context,
     private val json: Json
-) {
+) : DiseaseDetector {
     // Interpreter không thread-safe
     private val mutex = Mutex()
     private var model: LoadedModel? = null
@@ -33,7 +35,8 @@ class DiseaseClassifier @Inject constructor(
     private class LoadedModel(val interpreter: Interpreter, val labels: List<String>)
 
     /** Trả về [topK] nhãn xác suất cao nhất, giảm dần. */
-    suspend fun classify(image: File, topK: Int = 3): List<LabelScore> = withContext(Dispatchers.Default) {
+    override suspend fun classify(image: File, topK: Int): List<LabelScore> = withContext(Dispatchers.Default) {
+        val startedAt = System.nanoTime()
         val input = LeafImagePreprocessor.toInputBuffer(image)
         mutex.withLock {
             val loaded = model ?: load().also { model = it }
@@ -43,6 +46,7 @@ class DiseaseClassifier @Inject constructor(
                 .sortedByDescending { it.value }
                 .take(topK)
                 .map { LabelScore(loaded.labels[it.index], it.value) }
+                .also { Log.d(TAG, "TFLite ${(System.nanoTime() - startedAt) / 1_000_000} ms (gồm tiền xử lý)") }
         }
     }
 
@@ -76,5 +80,6 @@ class DiseaseClassifier @Inject constructor(
         const val LABELS = "classes.json"
         const val NUM_CLASSES = 54
         private const val INPUT = LeafImagePreprocessor.INPUT_SIZE
+        private const val TAG = "LeafLensScan"
     }
 }

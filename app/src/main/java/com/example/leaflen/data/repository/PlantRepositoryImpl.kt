@@ -1,5 +1,6 @@
 package com.example.leaflen.data.repository
 
+import android.util.Log
 import com.example.leaflen.BuildConfig
 import com.example.leaflen.core.common.ApiResult
 import com.example.leaflen.core.common.ErrorType
@@ -18,6 +19,7 @@ import okhttp3.RequestBody.Companion.asRequestBody
 import okhttp3.RequestBody.Companion.toRequestBody
 import retrofit2.HttpException
 import java.io.File
+import kotlin.coroutines.cancellation.CancellationException
 import java.io.IOException
 import javax.inject.Inject
 
@@ -36,6 +38,7 @@ class PlantRepositoryImpl @Inject constructor(
         plantDao.insertIfAbsent(listOf(plant.toEntity()))
 
     override suspend fun identifySpecies(image: File): ApiResult<List<SpeciesMatch>> {
+        val startedAt = System.nanoTime()
         return try {
             val part = MultipartBody.Part.createFormData(
                 "images",
@@ -60,14 +63,19 @@ class PlantRepositoryImpl @Inject constructor(
             }
 
             plantDao.insertIfAbsent(matches.map { it.plant.toEntity() })
+            Log.d(TAG, "Pl@ntNet ${(System.nanoTime() - startedAt) / 1_000_000} ms, ${matches.size} loài")
 
-            ApiResult.Success(matches)
+            if (matches.isEmpty()) ApiResult.Error(ErrorType.NOT_FOUND) else ApiResult.Success(matches)
 
+        } catch (e: CancellationException) {
+            // Không nuốt: timeout 20s và việc rời màn hình đều dựa vào huỷ coroutine
+            throw e
         } catch (e: IOException) {
             ApiResult.Error(ErrorType.NO_NETWORK, e.message)
         } catch (e: HttpException) {
             val type = when (e.code()) {
                 401, 403 -> ErrorType.UNAUTHORIZED
+                404 -> ErrorType.NOT_FOUND          // Pl@ntNet: "Species not found"
                 429 -> ErrorType.QUOTA_EXCEEDED
                 in 500..599 -> ErrorType.SERVER
                 else -> ErrorType.UNKNOWN
@@ -76,5 +84,9 @@ class PlantRepositoryImpl @Inject constructor(
         } catch (e: Exception) {
             ApiResult.Error(ErrorType.UNKNOWN, e.message)
         }
+    }
+
+    private companion object {
+        const val TAG = "LeafLensScan"
     }
 }

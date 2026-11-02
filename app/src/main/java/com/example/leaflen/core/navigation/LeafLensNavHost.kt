@@ -29,6 +29,7 @@ import com.example.leaflen.feature.home.HomeScreen
 import kotlin.reflect.KClass
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.toRoute
+import com.example.leaflen.feature.result.ResultScreen
 import com.example.leaflen.feature.scan.ScanScreen
 private data class TabItem(
     val route: Any,
@@ -49,10 +50,13 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
 
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = backStackEntry?.destination
+    // Bottom nav chỉ ở 4 tab; Scan, Kết quả, Chi tiết là màn con toàn trang như thiết kế (planv4 9.33)
+    val onTab = currentDestination == null ||
+            tabs.any { tab -> currentDestination.hierarchy.any { it.hasRoute(tab.routeClass) } }
 
     Scaffold(
         bottomBar = {
-            Column {
+            if (onTab) Column {
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                 NavigationBar {
                     tabs.forEach { tab ->
@@ -99,7 +103,20 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
 
             composable<ScanRoute> {
                 ScanScreen(
-                    onPlantClick = { name -> navController.navigate(PlantDetailRoute(name)) }
+                    onBack = { navController.popBackStack() },
+                    onScanCreated = { scanId -> navController.navigate(ResultRoute(scanId)) }
+                )
+            }
+            composable<ResultRoute> {
+                ResultScreen(
+                    onBack = { navController.popBackStack() },
+                    onRetake = {
+                        navController.navigate(ScanRoute) {
+                            popUpTo<ResultRoute> { inclusive = true }
+                            launchSingleTop = true
+                        }
+                    },
+                    onPlantDetail = { name -> navController.navigate(PlantDetailRoute(name)) }
                 )
             }
             composable<PlantDetailRoute> { entry ->

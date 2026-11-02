@@ -1,8 +1,12 @@
 package com.example.leaflen.di
 
 import com.example.leaflen.data.repository.PlantRepositoryImpl
+import com.example.leaflen.data.ml.DiseaseClassifier
+import com.example.leaflen.data.repository.ScanRepositoryImpl
 import com.example.leaflen.data.repository.SpeciesMatcherImpl
 import com.example.leaflen.domain.repository.PlantRepository
+import com.example.leaflen.domain.repository.DiseaseDetector
+import com.example.leaflen.domain.repository.ScanRepository
 import com.example.leaflen.domain.repository.SpeciesMatcher
 import dagger.Binds
 import dagger.Module
@@ -20,4 +24,10 @@ abstract class RepositoryModule {
 
     @Binds
     abstract fun bindSpeciesMatcher(impl: SpeciesMatcherImpl): SpeciesMatcher
+
+    @Binds
+    abstract fun bindScanRepository(impl: ScanRepositoryImpl): ScanRepository
+
+    @Binds
+    abstract fun bindDiseaseDetector(impl: DiseaseClassifier): DiseaseDetector
 }

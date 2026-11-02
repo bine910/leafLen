@@ -32,7 +32,7 @@ import com.example.leaflen.data.local.entity.SeedMetaEntity
         ScanHistoryEntity::class,
         SeedMetaEntity::class
     ],
-    version = 4,
+    version = 5,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
