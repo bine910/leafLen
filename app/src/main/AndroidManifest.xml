@@ -2,6 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Không bắt buộc: máy không có camera vẫn chọn ảnh từ thư viện được -->
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
     <application
         android:name=".LeafLensApplication"
         android:allowBackup="true"

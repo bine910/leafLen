@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -168,6 +169,7 @@ private fun ResultTopBar(onBack: () -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
+            .statusBarsPadding()
             .padding(top = 8.dp)
             .height(58.dp)
             .padding(start = 6.dp, end = 8.dp),

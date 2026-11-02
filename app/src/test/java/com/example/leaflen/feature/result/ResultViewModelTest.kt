@@ -68,6 +68,8 @@ class ResultViewModelTest {
     private class FakeScans(var record: ScanRecord) : ScanRepository {
         val garden = mutableListOf<Pair<String?, String>>()
         override suspend fun createScan(image: Uri) = record.id
+        override fun newImageFile() = File("/scans/new.jpg")
+        override suspend fun createScan(image: File) = record.id
         override suspend fun get(scanId: Long) = record
         override suspend fun saveSpecies(scanId: Long, matches: List<SpeciesMatch>) {
             record = record.copy(species = matches, speciesError = null, selectedSpecies = 0, confirmation = null)

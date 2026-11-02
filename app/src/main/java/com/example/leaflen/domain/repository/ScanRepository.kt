@@ -4,10 +4,17 @@ import android.net.Uri
 import com.example.leaflen.core.common.ErrorType
 import com.example.leaflen.domain.model.LabelScore
 import com.example.leaflen.domain.model.ScanRecord
+import java.io.File
 
 interface ScanRepository {
     /** Chép ảnh vào bộ nhớ của app và tạo một dòng scan_history. Trả về scanId. */
     suspend fun createScan(image: Uri): Long
+
+    /** File trống trong thư mục ảnh quét, để camera ghi thẳng vào (không chép thêm lần nữa). */
+    fun newImageFile(): File
+
+    /** Tạo lần quét từ ảnh đã nằm trong thư mục ảnh quét ([newImageFile]). */
+    suspend fun createScan(image: File): Long
 
     suspend fun get(scanId: Long): ScanRecord?
 

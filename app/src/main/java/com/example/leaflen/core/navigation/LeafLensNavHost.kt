@@ -1,6 +1,7 @@
 package com.example.leaflen.core.navigation
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -55,6 +56,9 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
             tabs.any { tab -> currentDestination.hierarchy.any { it.hasRoute(tab.routeClass) } }
 
     Scaffold(
+        // Chỉ chừa chỗ cho bottom nav; inset thanh hệ thống để từng màn tự lo, để màn camera
+        // vẽ nền tối tràn dưới thanh trạng thái được
+        contentWindowInsets = WindowInsets(0),
         bottomBar = {
             if (onTab) Column {
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)

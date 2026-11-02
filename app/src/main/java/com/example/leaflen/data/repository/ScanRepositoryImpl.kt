@@ -4,6 +4,7 @@ import android.content.Context
 import android.net.Uri
 import com.example.leaflen.core.common.ErrorType
 import com.example.leaflen.core.common.copyToScans
+import com.example.leaflen.core.common.newScanFile
 import com.example.leaflen.data.local.dao.MyPlantDao
 import com.example.leaflen.data.local.dao.ScanHistoryDao
 import com.example.leaflen.data.local.entity.MyPlantEntity
@@ -18,6 +19,7 @@ import com.example.leaflen.domain.repository.SpeciesMatch
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
+import java.io.File
 import javax.inject.Inject
 
 class ScanRepositoryImpl @Inject constructor(
@@ -31,6 +33,11 @@ class ScanRepositoryImpl @Inject constructor(
         val file = image.copyToScans(context)
         return scanDao.insert(ScanHistoryEntity(imagePath = file.absolutePath))
     }
+
+    override fun newImageFile(): File = newScanFile(context)
+
+    override suspend fun createScan(image: File): Long =
+        scanDao.insert(ScanHistoryEntity(imagePath = image.absolutePath))
 
     override suspend fun get(scanId: Long): ScanRecord? = scanDao.getById(scanId)?.toRecord()
 
