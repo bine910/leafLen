@@ -29,18 +29,28 @@ interface  PlantDao {
     suspend fun count(): Int
 
     // --- Cascade đối chiếu loài (planv4 2.6) ---
+    // Chỉ so với cây seed (inputName NOT NULL): loài cache từ API cũng có gbifId,
+    // khớp vào chúng sẽ báo "đúng loài" mà không có dữ liệu chăm sóc.
 
-    @Query("SELECT * FROM plants WHERE gbifId = :gbifId OR gbifMatchedId = :gbifId LIMIT 1")
-    suspend fun getByGbifId(gbifId: String): PlantEntity?
+    @Query("SELECT * FROM plants WHERE (gbifId = :gbifId OR gbifMatchedId = :gbifId) AND inputName IS NOT NULL LIMIT 1")
+    suspend fun getSeedByGbifId(gbifId: String): PlantEntity?
 
-    @Query("SELECT * FROM plants WHERE scientificNameNormalized = :normalized LIMIT 1")
-    suspend fun getByNormalizedName(normalized: String): PlantEntity?
+    @Query("SELECT * FROM plants WHERE scientificNameNormalized = :normalized AND inputName IS NOT NULL LIMIT 1")
+    suspend fun getSeedByNormalizedName(normalized: String): PlantEntity?
 
-    @Query("SELECT * FROM plants WHERE genus = :genus AND inputName IS NOT NULL")
+    @Query("SELECT * FROM plants WHERE genus = :genus AND inputName IS NOT NULL ORDER BY scientificName")
     suspend fun getSeedByGenus(genus: String): List<PlantEntity>
 
-    @Query("SELECT * FROM plants WHERE family = :family AND inputName IS NOT NULL")
+    @Query("SELECT * FROM plants WHERE family = :family AND inputName IS NOT NULL ORDER BY scientificName")
     suspend fun getSeedByFamily(family: String): List<PlantEntity>
+
+    /** 19 loài mô hình bệnh có lớp cho. */
+    @Query("SELECT * FROM plants WHERE modelPrefix IS NOT NULL AND inputName IS NOT NULL ORDER BY scientificName")
+    suspend fun getModelPlants(): List<PlantEntity>
+
+    /** Xoá 65 cây seed trước khi re-seed; loài chỉ cache từ API (inputName null) giữ nguyên. */
+    @Query("DELETE FROM plants WHERE inputName IS NOT NULL")
+    suspend fun deleteSeeded()
 
     @Query("DELETE FROM plants")
     suspend fun clear()

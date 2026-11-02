@@ -36,4 +36,8 @@ interface MyPlantDao {
 
     @Query("SELECT COUNT(*) FROM my_plants")
     fun observeCount(): Flow<Int>
+
+    /** Thử lại lần quét thành công: điền loài cho cây đã lưu tạm từ lần quét đó. Trả về số dòng đã sửa. */
+    @Query("UPDATE my_plants SET scientificName = :scientificName WHERE sourceScanId = :scanId AND scientificName IS NULL")
+    suspend fun fillPendingSpecies(scanId: Long, scientificName: String): Int
 }

@@ -18,6 +18,9 @@ interface DiseaseDao {
     @Query("SELECT * FROM diseases WHERE label LIKE :modelPrefix || '\\_%' ESCAPE '\\' AND isHealthy = 0")
     suspend fun getByModelPrefix(modelPrefix: String): List<DiseaseEntity>
 
+    @Query("SELECT * FROM diseases")
+    suspend fun getAll(): List<DiseaseEntity>
+
     @Query("DELETE FROM diseases")
     suspend fun clear()
 }

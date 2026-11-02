@@ -602,6 +602,14 @@ Giữ nguyên bảng rủi ro v3, thêm chín dòng:
 17. **Hết quota có câu riêng**, không dùng "kiểm tra kết nối" (mục 5). *(01/11)*
 18. **`classes.json` và mô hình đã xác minh xong** — đóng mục còn mở cũ. sha256 của `.tflite` trong assets trùng bản trên Hugging Face (`3f9b1ef6…`); `classes.json` giống hệt bản HF, `class_info.json` cùng thứ tự nên Phụ lục A dùng được. Bước 1–2 mục 2.2 kiểm lúc nạp mô hình (sai thì dừng hẳn); bước 3 là `DiseaseClassifierTest`: lá PlantVillage ở index 7, 30, 47 ra đúng nhãn, top-1 ≈ 0.90–0.91 (đúng mức README mô hình nêu do label smoothing). *(01/11)*
 19. **Chạy mô hình bằng LiteRT 2.2.0** (`org.tensorflow.lite.Interpreter`), không dùng TFLite Support Library — tiền xử lý tự viết bằng `Bitmap` để tránh hẳn hai bẫy mục 2.2. LiteRT 2.3.x biên dịch bằng Kotlin 2.4, project đang ở Kotlin 2.2. *(01/11)*
+20. **Top-1 Pl@ntNet < 0.20 → "chưa xác minh được loài"**, dùng chung luồng hỏi xác nhận của 05c (không banner mất mạng). Hiệu chỉnh ở tuần 3. *(02/11)*
+21. **Ngưỡng kết luận áp cho cả nhãn `_healthy`**: báo "khoẻ mạnh" khi mô hình lưỡng lự là rủi ro lớn nhất (người dùng không xử lý). *(02/11)*
+22. **Cascade chỉ so với cây seed** (`inputName IS NOT NULL`). Loài cache từ API cũng có `gbifId`; không lọc thì lần scan sau khớp bậc 1 vào chính dòng cache, không có care lẫn coverage. *(02/11)*
+23. **Bậc 4 (chi) có số liệu chăm sóc chỉ khi chi có đúng 1 cây seed** ("lấy theo X cùng chi"); chi nhiều cây (Dracaena, Ficus, Solanum…) chỉ liệt kê cây cùng chi. **Bậc 5 (họ) không có số liệu**, chỉ tên họ + cây cùng họ. *(02/11)*
+24. **Gate mở khi khớp bậc 1–3 vào cây có `model_prefix`**; ngoại lệ duy nhất ở bậc 4 là chi *Opuntia* → `cactus` (`DiagnosisPolicy.GENUS_LEVEL_GATES`). *(02/11)*
+25. **Gate mở cho loài A nhưng nhãn top-1 thuộc loài B → "chưa xác định rõ"** (05e). F1.9 ở P2 thay bằng câu "triệu chứng giống bệnh X trên B". *(02/11)*
+26. **Tách loài từ nhãn bằng tiền tố dài nhất** trong tập `model_prefix`, không cắt ở dấu `_` đầu tiên (`cherry_including_sour_…`, `money_plant_…`, `pepper_bell_…`). *(02/11)*
+27. **Chuẩn hoá tên runtime (`ScientificName`) khớp 100% `normalize_key` của `build_seed.py`** trên 1263 tên, kiểm cả trên JVM lẫn regex ICU của Android (cờ `(?U)` không dùng được trên Android). *(02/11)*
 
 **Còn mở:**
 

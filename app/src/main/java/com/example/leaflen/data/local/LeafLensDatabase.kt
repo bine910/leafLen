@@ -11,6 +11,7 @@ import com.example.leaflen.data.local.dao.PlantAliasDao
 import com.example.leaflen.data.local.dao.PlantCareDao
 import com.example.leaflen.data.local.dao.PlantDao
 import com.example.leaflen.data.local.dao.ScanHistoryDao
+import com.example.leaflen.data.local.dao.SeedMetaDao
 import com.example.leaflen.data.local.entity.CareLogEntity
 import com.example.leaflen.data.local.entity.DiseaseEntity
 import com.example.leaflen.data.local.entity.MyPlantEntity
@@ -18,6 +19,7 @@ import com.example.leaflen.data.local.entity.PlantAliasEntity
 import com.example.leaflen.data.local.entity.PlantCareEntity
 import com.example.leaflen.data.local.entity.PlantEntity
 import com.example.leaflen.data.local.entity.ScanHistoryEntity
+import com.example.leaflen.data.local.entity.SeedMetaEntity
 
 @Database(
     entities = [
@@ -27,9 +29,10 @@ import com.example.leaflen.data.local.entity.ScanHistoryEntity
         DiseaseEntity::class,
         MyPlantEntity::class,
         CareLogEntity::class,
-        ScanHistoryEntity::class
+        ScanHistoryEntity::class,
+        SeedMetaEntity::class
     ],
-    version = 2,
+    version = 4,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
@@ -42,4 +45,5 @@ abstract class LeafLensDatabase : RoomDatabase() {
     abstract fun myPlantDao(): MyPlantDao
     abstract fun careLogDao(): CareLogDao
     abstract fun scanHistoryDao(): ScanHistoryDao
+    abstract fun seedMetaDao(): SeedMetaDao
 }
