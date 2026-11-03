@@ -13,4 +13,7 @@ interface SpeciesMatcher {
 
     /** Cả 54 dòng của bảng diseases, theo nhãn. */
     suspend fun diseases(): Map<String, DiseaseInfo>
+
+    /** Các bệnh (không gồm nhãn khoẻ) mô hình nhận ra cho một loài, theo tiền tố nhãn. */
+    suspend fun diseasesOf(modelPrefix: String): List<DiseaseInfo>
 }

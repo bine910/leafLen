@@ -11,7 +11,11 @@ data class Plant(
     val inputName: String? = null,
     val vietnameseName: String? = null,
     val modelPrefix: String? = null,
-    val coverage: Coverage = Coverage.NONE
+    val coverage: Coverage = Coverage.NONE,
+    // Seed: mô tả tiếng Việt và nguồn ("vi.wikipedia" phải ghi nguồn, "manual" thì không)
+    val description: String? = null,
+    val descriptionSource: String? = null,
+    val plantGroup: String? = null          // model / indoor / balcony / herb
 ) {
     val displayName: String
         get() = commonNames.firstOrNull() ?: scientificName

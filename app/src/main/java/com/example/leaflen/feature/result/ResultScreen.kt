@@ -68,10 +68,13 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.example.leaflen.core.common.ErrorType
+import com.example.leaflen.core.ui.TreatmentSheet
+import com.example.leaflen.core.ui.isExactCare
+import com.example.leaflen.core.ui.severityText
+import com.example.leaflen.core.ui.tierText
 import com.example.leaflen.domain.model.Confidence
 import com.example.leaflen.domain.model.Diagnosis
 import com.example.leaflen.domain.model.DiseaseInfo
-import com.example.leaflen.domain.model.MatchTier
 import com.example.leaflen.domain.model.Plant
 import com.example.leaflen.domain.model.SpeciesLookup
 import com.example.leaflen.ui.theme.ButtonShape
@@ -263,14 +266,8 @@ private fun SpeciesCard(species: SpeciesSection.Found, onSelect: (Int) -> Unit) 
 /** F5.3: luôn nói rõ hướng dẫn chăm sóc đang ở bậc nào của cascade. */
 @Composable
 private fun TierLine(lookup: SpeciesLookup) {
-    val exact = lookup.tier.isSpeciesLevel && lookup.care != null
-    val text = when {
-        exact -> "Có hướng dẫn chăm sóc cho đúng loài này"
-        lookup.tier == MatchTier.GENUS && lookup.care != null -> "Hướng dẫn chung theo chi ${lookup.taxon}"
-        lookup.tier == MatchTier.GENUS -> "Chưa có hướng dẫn riêng · có ${lookup.relatives.size} cây cùng chi ${lookup.taxon}"
-        lookup.tier == MatchTier.FAMILY -> "Thuộc họ ${lookup.taxon} · chưa có hướng dẫn chăm sóc riêng"
-        else -> "Chưa có hướng dẫn chăm sóc cho loài này"
-    }
+    val exact = lookup.isExactCare
+    val text = lookup.tierText()
     val color = if (exact) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(7.dp)) {
         Icon(Icons.AutoMirrored.Outlined.MenuBook, contentDescription = null, tint = color, modifier = Modifier.size(15.dp))
@@ -435,44 +432,6 @@ private fun DiseaseSkeleton() {
     }
 }
 
-@Composable
-private fun TreatmentSheet(info: DiseaseInfo) {
-    Column(
-        Modifier
-            .fillMaxWidth()
-            .verticalScroll(rememberScrollState())
-            .padding(horizontal = 24.dp)
-            .padding(bottom = 32.dp)
-            .navigationBarsPadding(),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
-    ) {
-        Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text(info.diseaseVi, style = MaterialTheme.typography.titleLarge)
-            Text(
-                listOfNotNull(info.plantVi, info.agent, severityText(info.severity)).joinToString(" · "),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-        }
-        SheetSection("Triệu chứng", info.symptoms)
-        SheetSection("Cách xử lý", info.treatment)
-        SheetSection("Phòng ngừa", info.prevention)
-        Text(
-            "Thông tin tham khảo, không thay thế tư vấn của cán bộ bảo vệ thực vật.",
-            style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
-    }
-}
-
-@Composable
-private fun SheetSection(title: String, body: String) {
-    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(title, style = MaterialTheme.typography.titleMedium)
-        Text(body, style = MaterialTheme.typography.bodyMedium)
-    }
-}
-
 // ---------------------------------------------------------------- nút cuối màn
 
 @Composable
@@ -615,13 +574,6 @@ private fun Bone(widthFraction: Float, heightDp: Int, color: Color = MaterialThe
 private fun percent(score: Float) = "${(score * 100).toInt()}%"
 
 private fun Plant.viLower(): String = (vietnameseName ?: displayName).replaceFirstChar { it.lowercase() }
-
-private fun severityText(severity: String) = when (severity) {
-    "low" -> "Mức độ nhẹ"
-    "medium" -> "Mức độ vừa"
-    "high" -> "Mức độ nặng"
-    else -> "Chưa rõ mức độ"
-}
 
 private fun confidenceText(confidence: Confidence) = when (confidence) {
     Confidence.HIGH -> "cao"

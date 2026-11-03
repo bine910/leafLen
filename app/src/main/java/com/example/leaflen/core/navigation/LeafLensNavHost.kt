@@ -29,7 +29,7 @@ import androidx.compose.runtime.getValue
 import com.example.leaflen.feature.home.HomeScreen
 import kotlin.reflect.KClass
 import androidx.navigation.NavDestination.Companion.hierarchy
-import androidx.navigation.toRoute
+import com.example.leaflen.feature.plantdetail.PlantDetailScreen
 import com.example.leaflen.feature.result.ResultScreen
 import com.example.leaflen.feature.scan.ScanScreen
 private data class TabItem(
@@ -123,9 +123,11 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
                     onPlantDetail = { name -> navController.navigate(PlantDetailRoute(name)) }
                 )
             }
-            composable<PlantDetailRoute> { entry ->
-                val route = entry.toRoute<PlantDetailRoute>()
-                PlaceholderScreen("Chi tiết — ${route.scientificName}")
+            composable<PlantDetailRoute> {
+                PlantDetailScreen(
+                    onBack = { navController.popBackStack() },
+                    onPlantClick = { name -> navController.navigate(PlantDetailRoute(name)) }
+                )
             }
         }
     }

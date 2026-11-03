@@ -37,6 +37,9 @@ interface MyPlantDao {
     @Query("SELECT COUNT(*) FROM my_plants")
     fun observeCount(): Flow<Int>
 
+    @Query("SELECT COUNT(*) FROM my_plants WHERE scientificName = :scientificName")
+    fun observeCountBySpecies(scientificName: String): Flow<Int>
+
     @Query("SELECT COUNT(*) FROM my_plants WHERE sourceScanId = :scanId")
     suspend fun countFromScan(scanId: Long): Int
 

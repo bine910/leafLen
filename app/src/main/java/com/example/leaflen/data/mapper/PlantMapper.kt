@@ -18,7 +18,10 @@ fun PlantEntity.toDomain(): Plant = Plant(
     inputName = inputName,
     vietnameseName = vietnameseName,
     modelPrefix = modelPrefix,
-    coverage = coverage.toCoverage()
+    coverage = coverage.toCoverage(),
+    description = description,
+    descriptionSource = descriptionSource,
+    plantGroup = plantGroup
 )
 
 fun Plant.toEntity(): PlantEntity = PlantEntity(
@@ -31,7 +34,10 @@ fun Plant.toEntity(): PlantEntity = PlantEntity(
     inputName = inputName,
     vietnameseName = vietnameseName,
     modelPrefix = modelPrefix,
-    coverage = coverage.toColumn()
+    coverage = coverage.toColumn(),
+    description = description,
+    descriptionSource = descriptionSource,
+    plantGroup = plantGroup
 )
 
 fun PlantCareEntity.toDomain(): PlantCare = PlantCare(

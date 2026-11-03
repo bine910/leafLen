@@ -83,4 +83,7 @@ class SpeciesMatcherImpl @Inject constructor(
 
     override suspend fun diseases(): Map<String, DiseaseInfo> =
         diseaseDao.getAll().associate { it.label to it.toDomain() }
+
+    override suspend fun diseasesOf(modelPrefix: String): List<DiseaseInfo> =
+        diseaseDao.getByModelPrefix(modelPrefix).map { it.toDomain() }
 }

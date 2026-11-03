@@ -110,6 +110,8 @@ class ResultViewModelTest {
         }
         override suspend fun modelPlants() = seedPlants.filter { it.modelPrefix != null }
         override suspend fun diseases(): Map<String, DiseaseInfo> = this@ResultViewModelTest.diseases
+        override suspend fun diseasesOf(modelPrefix: String) =
+            this@ResultViewModelTest.diseases.values.filter { it.label.startsWith(modelPrefix + "_") && !it.isHealthy }
     }
 
     private fun newScan(species: List<SpeciesMatch>? = null, disease: List<LabelScore>? = null) =
