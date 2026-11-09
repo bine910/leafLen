@@ -12,3 +12,4 @@ import kotlinx.serialization.Serializable
 
 @Serializable data class ResultRoute(val scanId: Long)
 @Serializable data class PlantDetailRoute(val scientificName: String)
+@Serializable data class GardenPlantRoute(val myPlantId: Long)

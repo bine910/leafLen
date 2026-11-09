@@ -4,8 +4,7 @@ import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
-
-enum class CareType { WATER, FERTILIZE, PRUNE, REPOT, TREAT, NOTE }
+import com.example.leaflen.domain.model.CareType
 
 /** Nhật ký chăm sóc; xoá cây khỏi vườn thì xoá luôn nhật ký của nó. */
 @Entity(

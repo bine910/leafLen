@@ -26,6 +26,8 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.compose.runtime.getValue
+import com.example.leaflen.feature.garden.GardenPlantScreen
+import com.example.leaflen.feature.garden.GardenScreen
 import com.example.leaflen.feature.home.HomeScreen
 import kotlin.reflect.KClass
 import androidx.navigation.NavDestination.Companion.hierarchy
@@ -68,13 +70,7 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
                             ?.hierarchy?.any { it.hasRoute(tab.routeClass) } == true
                         NavigationBarItem(
                             selected = selected,
-                            onClick = {
-                                navController.navigate(tab.route) {
-                                    popUpTo(HomeRoute) { saveState = true }
-                                    launchSingleTop = true
-                                    restoreState = true
-                                }
-                            },
+                            onClick = { navController.navigateToTab(tab.route) },
                             icon = { Icon(tab.icon, contentDescription = tab.label) },
                             label = { Text(tab.label) }
                         )
@@ -100,7 +96,13 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
                     onScanClick = { navController.navigate(ScanRoute) }
                 )
             }
-            composable<GardenRoute> { PlaceholderScreen("Vườn của tôi") }
+            composable<GardenRoute> {
+                GardenScreen(
+                    onPlantClick = { id -> navController.navigate(GardenPlantRoute(id)) },
+                    onScan = { navController.navigate(ScanRoute) },
+                    onCatalog = { navController.navigateToTab(CatalogRoute) }
+                )
+            }
             composable<HistoryRoute> { PlaceholderScreen("Lịch sử scan") }
             composable<CatalogRoute> { PlaceholderScreen("Danh mục cây") }
             composable<OnboardingRoute> { PlaceholderScreen("Onboarding") }
@@ -123,6 +125,12 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
                     onPlantDetail = { name -> navController.navigate(PlantDetailRoute(name)) }
                 )
             }
+            composable<GardenPlantRoute> {
+                GardenPlantScreen(
+                    onBack = { navController.popBackStack() },
+                    onSpeciesClick = { name -> navController.navigate(PlantDetailRoute(name)) }
+                )
+            }
             composable<PlantDetailRoute> {
                 PlantDetailScreen(
                     onBack = { navController.popBackStack() },
@@ -130,5 +138,14 @@ fun LeafLensApp(navController: NavHostController = rememberNavController()) {
                 )
             }
         }
+    }
+}
+
+/** Chuyển tab như bottom nav: giữ trạng thái từng tab, không chồng nhiều bản của cùng một tab. */
+private fun NavHostController.navigateToTab(route: Any) {
+    navigate(route) {
+        popUpTo(HomeRoute) { saveState = true }
+        launchSingleTop = true
+        restoreState = true
     }
 }

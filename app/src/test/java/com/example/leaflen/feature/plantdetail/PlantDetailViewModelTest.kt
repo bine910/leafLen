@@ -10,7 +10,11 @@ import com.example.leaflen.domain.model.DiseaseInfo
 import com.example.leaflen.domain.model.MatchTier
 import com.example.leaflen.domain.model.Plant
 import com.example.leaflen.domain.model.SpeciesLookup
+import android.net.Uri
+import com.example.leaflen.domain.model.CareEntry
+import com.example.leaflen.domain.model.GardenPlant
 import com.example.leaflen.domain.repository.GardenRepository
+import kotlinx.coroutines.flow.flowOf
 import com.example.leaflen.domain.repository.PlantRepository
 import com.example.leaflen.domain.repository.SpeciesMatch
 import com.example.leaflen.domain.repository.SpeciesMatcher
@@ -87,6 +91,13 @@ class PlantDetailViewModelTest {
             added.value = added.value + (scientificName to nickname); return added.value.size.toLong()
         }
         override fun observeCount(scientificName: String) = added.map { list -> list.count { it.first == scientificName } }
+        override fun observeGarden() = flowOf(emptyList<GardenPlant>())
+        override fun observePlant(id: Long) = flowOf<GardenPlant?>(null)
+        override fun observeLog(id: Long) = flowOf(emptyList<CareEntry>())
+        override suspend fun water(id: Long, at: Long) = Unit
+        override suspend fun addPhoto(id: Long, image: Uri, note: String?) = Unit
+        override suspend fun update(id: Long, nickname: String, location: String?, waterDays: Int?) = Unit
+        override suspend fun delete(id: Long) = Unit
     }
 
     private fun viewModel(name: String, garden: GardenRepository = FakeGarden()) = PlantDetailViewModel(

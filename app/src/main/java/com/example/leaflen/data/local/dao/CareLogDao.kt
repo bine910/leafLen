@@ -17,4 +17,7 @@ interface CareLogDao {
 
     @Query("SELECT * FROM care_logs WHERE myPlantId = :myPlantId ORDER BY loggedAt DESC")
     fun observeByPlant(myPlantId: Long): Flow<List<CareLogEntity>>
+
+    @Query("SELECT * FROM care_logs WHERE myPlantId = :myPlantId")
+    suspend fun getByPlant(myPlantId: Long): List<CareLogEntity>
 }

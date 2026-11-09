@@ -7,6 +7,7 @@ import com.example.leaflen.domain.model.DiseaseInfo
 import com.example.leaflen.domain.model.LabelScore
 import com.example.leaflen.domain.model.MatchTier
 import com.example.leaflen.domain.model.Plant
+import com.example.leaflen.domain.model.ScanRecord
 import com.example.leaflen.domain.model.SpeciesLookup
 
 /**
@@ -77,6 +78,41 @@ object DiagnosisPolicy {
                     ?: return Diagnosis.Unsupported
                 Diagnosis.Unverified(candidate, resolve(candidate, prediction, modelPlants, diseases))
             }
+        }
+    }
+
+    /** Index loài đang chọn trong top Pl@ntNet của lần quét; null khi chưa tra hoặc lỗi. */
+    fun selectedIndex(scan: ScanRecord): Int? =
+        scan.species?.takeIf { it.isNotEmpty() }?.let { scan.selectedSpecies.coerceIn(it.indices) }
+
+    /**
+     * Chẩn đoán cả một lần quét: gate theo loài đang chọn, rồi áp câu trả lời xác nhận (05c).
+     * Dùng chung cho màn Kết quả và Vườn để hai nơi luôn nói cùng một kết luận.
+     *
+     * @param lookup cascade của loài ở [selectedIndex]; null khi không có loài
+     * @return null khi mô hình bệnh chưa chạy
+     */
+    fun diagnoseScan(
+        scan: ScanRecord,
+        lookup: SpeciesLookup?,
+        modelPlants: List<Plant>,
+        diseases: Map<String, DiseaseInfo>
+    ): Diagnosis? {
+        val prediction = scan.disease?.takeIf { it.isNotEmpty() } ?: return null
+        val selected = selectedIndex(scan)
+        val gate = if (selected != null && lookup != null) {
+            // Người dùng tự chọn loài khác: đó là xác nhận, không xét điểm Pl@ntNet nữa (planv4 9.30)
+            val score = if (selected == 0) scan.species!![0].score else 1f
+            gate(lookup, score)
+        } else {
+            Gate.NeedsConfirmation
+        }
+        val diagnosis = diagnose(prediction, gate, modelPlants, diseases)
+        return if (diagnosis !is Diagnosis.Unverified) diagnosis
+        else when (scan.confirmation) {
+            true -> diagnosis.ifConfirmed
+            false -> Diagnosis.Unsupported
+            null -> diagnosis
         }
     }
 

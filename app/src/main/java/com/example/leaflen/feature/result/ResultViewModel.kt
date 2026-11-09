@@ -6,10 +6,8 @@ import androidx.lifecycle.viewModelScope
 import com.example.leaflen.core.common.ApiResult
 import com.example.leaflen.core.common.ErrorType
 import com.example.leaflen.domain.diagnosis.DiagnosisPolicy
-import com.example.leaflen.domain.model.Diagnosis
 import com.example.leaflen.domain.model.DiseaseInfo
 import com.example.leaflen.domain.model.Plant
-import com.example.leaflen.domain.model.ScanRecord
 import com.example.leaflen.domain.repository.DiseaseDetector
 import com.example.leaflen.domain.repository.PlantRepository
 import com.example.leaflen.domain.repository.ScanRepository
@@ -127,24 +125,15 @@ class ResultViewModel @Inject constructor(
 
     private suspend fun render() {
         val scan = scans.get(scanId) ?: return
-        val prediction = scan.disease ?: return
-        val matches = scan.species
+        val selected = DiagnosisPolicy.selectedIndex(scan)
+        val lookup = selected?.let { matcher.lookup(scan.species!![it].plant) }
+        val diagnosis = DiagnosisPolicy.diagnoseScan(scan, lookup, modelPlants, diseases) ?: return
 
-        val species: SpeciesSection
-        val gate: DiagnosisPolicy.Gate
-        if (!matches.isNullOrEmpty()) {
-            val selected = scan.selectedSpecies.coerceIn(matches.indices)
-            val lookup = matcher.lookup(matches[selected].plant)
-            species = SpeciesSection.Found(matches, selected, lookup)
-            // Người dùng tự chọn loài khác: đó là xác nhận, không xét điểm Pl@ntNet nữa
-            val score = if (selected == 0) matches[0].score else 1f
-            gate = DiagnosisPolicy.gate(lookup, score)
+        val species = if (selected != null && lookup != null) {
+            SpeciesSection.Found(scan.species!!, selected, lookup)
         } else {
-            species = SpeciesSection.Failed(scan.speciesError ?: ErrorType.UNKNOWN)
-            gate = DiagnosisPolicy.Gate.NeedsConfirmation
+            SpeciesSection.Failed(scan.speciesError ?: ErrorType.UNKNOWN)
         }
-
-        val diagnosis = DiagnosisPolicy.diagnose(prediction, gate, modelPlants, diseases).applyConfirmation(scan)
         _uiState.value = ResultUiState.Ready(
             photoPath = scan.imagePath,
             scannedAt = scan.scannedAt,
@@ -153,14 +142,6 @@ class ResultViewModel @Inject constructor(
             inGarden = scans.isInGarden(scanId)
         )
     }
-
-    private fun Diagnosis.applyConfirmation(scan: ScanRecord): Diagnosis =
-        if (this !is Diagnosis.Unverified) this
-        else when (scan.confirmation) {
-            true -> ifConfirmed
-            false -> Diagnosis.Unsupported
-            null -> this
-        }
 
     companion object {
         /** Quá thời hạn thì sang 05c (planv4 9.31). */
