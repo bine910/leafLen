@@ -30,6 +30,7 @@ import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.outlined.CameraAlt
 import androidx.compose.material.icons.outlined.Eco
+import androidx.compose.material.icons.outlined.NotificationsOff
 import androidx.compose.material.icons.outlined.Yard
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
@@ -61,6 +62,7 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
+import com.example.leaflen.core.ui.rememberNotificationAccess
 import com.example.leaflen.domain.model.GardenPlant
 import com.example.leaflen.domain.model.PlantHealth
 import com.example.leaflen.ui.theme.ButtonShape
@@ -76,8 +78,11 @@ fun GardenScreen(
     viewModel: GardenViewModel = hiltViewModel()
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val notifications = rememberNotificationAccess()
     GardenContent(
         state = state,
+        notificationsBlocked = !notifications.enabled,
+        onEnableNotifications = notifications::request,
         onPlantClick = onPlantClick,
         onScan = onScan,
         onCatalog = onCatalog,
@@ -90,6 +95,8 @@ fun GardenScreen(
 @Composable
 fun GardenContent(
     state: GardenUiState,
+    notificationsBlocked: Boolean = false,
+    onEnableNotifications: () -> Unit = {},
     onPlantClick: (Long) -> Unit = {},
     onScan: () -> Unit = {},
     onCatalog: () -> Unit = {},
@@ -103,6 +110,7 @@ fun GardenContent(
             is GardenUiState.Ready -> {
                 Column(Modifier.fillMaxSize()) {
                     Header(state, onSort)
+                    if (state.hasReminders && notificationsBlocked) NotificationBanner(onEnableNotifications)
                     Filters(state, onFilter)
                     if (state.items.isEmpty()) {
                         Text(
@@ -160,6 +168,35 @@ private fun Header(state: GardenUiState.Ready, onSort: (GardenSort) -> Unit) {
             )
         }
         SortButton(state.sort, onSort)
+    }
+}
+
+/** Vườn có lịch nhắc nhưng app chưa được gửi thông báo: nhắc sẽ im lặng, phải nói ra. */
+@Composable
+private fun NotificationBanner(onEnable: () -> Unit) {
+    val ext = LeafLensTheme.extendedColors
+    val shape = RoundedCornerShape(14.dp)
+    Row(
+        Modifier
+            .padding(start = 20.dp, end = 20.dp, bottom = 14.dp)
+            .fillMaxWidth()
+            .clip(shape)
+            .background(ext.warningContainer)
+            .border(1.dp, ext.warningBorder, shape)
+            .padding(start = 14.dp, end = 4.dp, top = 6.dp, bottom = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
+        Icon(Icons.Outlined.NotificationsOff, contentDescription = null, tint = ext.onWarningContainer, modifier = Modifier.size(19.dp))
+        Text(
+            "Chưa cho phép thông báo nên LeafLens không nhắc tưới được.",
+            style = MaterialTheme.typography.bodySmall.copy(fontSize = 12.5.sp),
+            color = ext.onWarningContainer,
+            modifier = Modifier.weight(1f)
+        )
+        TextButton(onClick = onEnable, shape = ButtonShape) {
+            Text("Bật", fontWeight = FontWeight.SemiBold, color = ext.onWarningContainer)
+        }
     }
 }
 

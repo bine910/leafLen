@@ -11,10 +11,12 @@ import com.example.leaflen.domain.model.LabelScore
 import com.example.leaflen.domain.model.MatchTier
 import com.example.leaflen.domain.model.Plant
 import com.example.leaflen.domain.model.PlantHealth
+import com.example.leaflen.domain.model.Region
 import com.example.leaflen.domain.model.ScanRecord
 import com.example.leaflen.domain.model.SpeciesLookup
 import com.example.leaflen.domain.repository.GardenRepository
 import com.example.leaflen.domain.repository.ScanRepository
+import com.example.leaflen.domain.repository.SettingsRepository
 import com.example.leaflen.domain.repository.SpeciesMatch
 import com.example.leaflen.domain.repository.SpeciesMatcher
 import kotlinx.coroutines.Dispatchers
@@ -143,7 +145,12 @@ class GardenViewModelTest {
     )
 
     private fun viewModel(plants: List<GardenPlant>, scans: Map<Long, ScanRecord> = emptyMap()) =
-        GardenViewModel(FakeGarden(plants), ScanDiagnoser(FakeScans(scans), FakeMatcher()), clock)
+        GardenViewModel(FakeGarden(plants), FakeSettings(Region.SOUTH), ScanDiagnoser(FakeScans(scans), FakeMatcher()), clock)
+
+    private class FakeSettings(initial: Region) : SettingsRepository {
+        override val region = MutableStateFlow(initial)
+        override suspend fun setRegion(region: Region) { this.region.value = region }
+    }
 
     private class FakeGarden(plants: List<GardenPlant>) : GardenRepository {
         val flow = MutableStateFlow(plants)
@@ -152,9 +159,12 @@ class GardenViewModelTest {
         override fun observeGarden(): Flow<List<GardenPlant>> = flow
         override fun observePlant(id: Long) = flowOf(flow.value.firstOrNull { it.id == id })
         override fun observeLog(id: Long) = flowOf(emptyList<CareEntry>())
+        override suspend fun getPlant(id: Long): GardenPlant? = null
         override suspend fun water(id: Long, at: Long) = Unit
         override suspend fun addPhoto(id: Long, image: Uri, note: String?) = Unit
-        override suspend fun update(id: Long, nickname: String, location: String?, waterDays: Int?) = Unit
+        override suspend fun update(id: Long, nickname: String, location: String?) = Unit
+        override suspend fun setReminder(id: Long, enabled: Boolean, waterDays: Int?, minuteOfDay: Int) = Unit
+        override suspend fun snooze(id: Long, until: Long) = Unit
         override suspend fun delete(id: Long) = Unit
     }
 

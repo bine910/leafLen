@@ -17,6 +17,7 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.navigation.NavDestination.Companion.hasRoute
@@ -49,7 +50,18 @@ private val tabs = listOf(
 )
 
 @Composable
-fun LeafLensApp(navController: NavHostController = rememberNavController()) {
+fun LeafLensApp(
+    openPlant: Long? = null,
+    onPlantOpened: () -> Unit = {},
+    navController: NavHostController = rememberNavController()
+) {
+    // Bấm thông báo nhắc tưới: mở thẳng cây đó, nút Back về màn đang đứng (hoặc Trang chủ)
+    LaunchedEffect(openPlant) {
+        if (openPlant != null) {
+            navController.navigate(GardenPlantRoute(openPlant)) { launchSingleTop = true }
+            onPlantOpened()
+        }
+    }
 
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = backStackEntry?.destination

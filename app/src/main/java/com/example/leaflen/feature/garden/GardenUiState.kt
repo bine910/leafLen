@@ -24,6 +24,7 @@ sealed interface GardenUiState {
     /**
      * @param items đã lọc theo [filter] và sắp theo [sort]
      * @param total số cây trong vườn (không lọc)
+     * @param hasReminders có ít nhất một cây đang bật nhắc và có lịch tưới — cần quyền thông báo
      */
     data class Ready(
         val items: List<GardenItem>,
@@ -31,6 +32,7 @@ sealed interface GardenUiState {
         val needsWater: Int,
         val sick: Int,
         val filter: GardenFilter,
-        val sort: GardenSort
+        val sort: GardenSort,
+        val hasReminders: Boolean = false
     ) : GardenUiState
 }

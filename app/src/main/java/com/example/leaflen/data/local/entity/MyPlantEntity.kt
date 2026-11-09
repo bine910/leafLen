@@ -1,5 +1,6 @@
 package com.example.leaflen.data.local.entity
 
+import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
@@ -36,6 +37,12 @@ data class MyPlantEntity(
     val waterIntervalDays: Int? = null,
     val reminderEnabled: Boolean = true,
     val lastWateredAt: Long? = null,
+
+    // Giờ nhắc, phút tính từ 00:00 (DB v6)
+    @ColumnInfo(defaultValue = "480")
+    val reminderMinuteOfDay: Int = 480,
+    // "Hoãn 1 ngày" từ thông báo: không nhắc trước mốc này; tưới xong thì xoá (DB v6)
+    val snoozedUntil: Long? = null,
 
     val addedAt: Long = System.currentTimeMillis()
 )

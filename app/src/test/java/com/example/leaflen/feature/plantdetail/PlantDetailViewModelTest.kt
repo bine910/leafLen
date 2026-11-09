@@ -94,9 +94,12 @@ class PlantDetailViewModelTest {
         override fun observeGarden() = flowOf(emptyList<GardenPlant>())
         override fun observePlant(id: Long) = flowOf<GardenPlant?>(null)
         override fun observeLog(id: Long) = flowOf(emptyList<CareEntry>())
+        override suspend fun getPlant(id: Long): GardenPlant? = null
         override suspend fun water(id: Long, at: Long) = Unit
         override suspend fun addPhoto(id: Long, image: Uri, note: String?) = Unit
-        override suspend fun update(id: Long, nickname: String, location: String?, waterDays: Int?) = Unit
+        override suspend fun update(id: Long, nickname: String, location: String?) = Unit
+        override suspend fun setReminder(id: Long, enabled: Boolean, waterDays: Int?, minuteOfDay: Int) = Unit
+        override suspend fun snooze(id: Long, until: Long) = Unit
         override suspend fun delete(id: Long) = Unit
     }
 

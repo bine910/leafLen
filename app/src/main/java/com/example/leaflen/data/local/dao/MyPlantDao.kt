@@ -31,8 +31,14 @@ interface MyPlantDao {
     @Query("SELECT * FROM my_plants WHERE reminderEnabled = 1")
     suspend fun getWithReminder(): List<MyPlantEntity>
 
-    @Query("UPDATE my_plants SET lastWateredAt = :at WHERE id = :id")
+    @Query("UPDATE my_plants SET lastWateredAt = :at, snoozedUntil = NULL WHERE id = :id")
     suspend fun markWatered(id: Long, at: Long)
+
+    @Query("UPDATE my_plants SET snoozedUntil = :until WHERE id = :id")
+    suspend fun snooze(id: Long, until: Long)
+
+    @Query("UPDATE my_plants SET reminderEnabled = :enabled, waterIntervalDays = :waterDays, reminderMinuteOfDay = :minuteOfDay, snoozedUntil = NULL WHERE id = :id")
+    suspend fun setReminder(id: Long, enabled: Boolean, waterDays: Int?, minuteOfDay: Int)
 
     @Query("SELECT COUNT(*) FROM my_plants")
     fun observeCount(): Flow<Int>

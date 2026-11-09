@@ -22,14 +22,22 @@ interface GardenRepository {
     /** Nhật ký của một cây, mới nhất trước. */
     fun observeLog(id: Long): Flow<List<CareEntry>>
 
-    /** Ghi "Đã tưới" vào nhật ký và dời mốc tưới về [at], cùng một transaction. */
+    /** Đọc một lần, cho bộ hẹn giờ nhắc chạy ngoài màn hình. */
+    suspend fun getPlant(id: Long): GardenPlant?
+
+    /** Ghi "Đã tưới" vào nhật ký, dời mốc tưới về [at] và bỏ hoãn nhắc, cùng một transaction. */
     suspend fun water(id: Long, at: Long = System.currentTimeMillis())
 
     /** Chép ảnh vào bộ nhớ của app rồi ghi một mục nhật ký; cây chưa có ảnh riêng thì lấy ảnh này làm ảnh bìa. */
     suspend fun addPhoto(id: Long, image: Uri, note: String?)
 
-    /** [waterDays] null = quay về theo hướng dẫn chăm sóc của loài. */
-    suspend fun update(id: Long, nickname: String, location: String?, waterDays: Int?)
+    suspend fun update(id: Long, nickname: String, location: String?)
+
+    /** [waterDays] null = theo hướng dẫn chăm sóc của loài (có hệ số mùa). Lưu lịch mới thì bỏ hoãn nhắc. */
+    suspend fun setReminder(id: Long, enabled: Boolean, waterDays: Int?, minuteOfDay: Int)
+
+    /** "Hoãn 1 ngày" từ thông báo. */
+    suspend fun snooze(id: Long, until: Long)
 
     /** Xoá cây cùng nhật ký và ảnh nhật ký; ảnh quét gốc vẫn thuộc về Lịch sử nên giữ lại. */
     suspend fun delete(id: Long)

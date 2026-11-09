@@ -5,6 +5,7 @@ import androidx.lifecycle.viewModelScope
 import com.example.leaflen.domain.diagnosis.ScanDiagnoser
 import com.example.leaflen.domain.diagnosis.toHealth
 import com.example.leaflen.domain.repository.GardenRepository
+import com.example.leaflen.domain.repository.SettingsRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -22,6 +23,7 @@ import javax.inject.Inject
 @HiltViewModel
 class GardenViewModel @Inject constructor(
     garden: GardenRepository,
+    settings: SettingsRepository,
     private val diagnoser: ScanDiagnoser,
     private val clock: Clock
 ) : ViewModel() {
@@ -29,13 +31,13 @@ class GardenViewModel @Inject constructor(
     private val filter = MutableStateFlow(GardenFilter.ALL)
     private val sort = MutableStateFlow(GardenSort.DUE)
 
-    private val items = garden.observeGarden().mapLatest { plants ->
+    private val items = combine(garden.observeGarden(), settings.region) { plants, region -> plants to region }.mapLatest { (plants, region) ->
         val now = clock.millis()
         val zone = clock.zone
         // Lần quét không đổi sau khi đã thêm vào vườn, nhưng chẩn đoán vẫn tính lại để theo ngưỡng mới (planv4 9.28)
         val health = plants.mapNotNull { it.sourceScanId }.distinct()
             .associateWith { diagnoser.diagnose(it)?.diagnosis.toHealth() }
-        plants.map { GardenItem(it, it.daysUntilWater(now, zone), it.sourceScanId?.let(health::get)) }
+        plants.map { GardenItem(it, it.daysUntilWater(region, now, zone), it.sourceScanId?.let(health::get)) }
     }
 
     val uiState: StateFlow<GardenUiState> = combine(items, filter, sort) { all, filter, sort ->
@@ -51,7 +53,8 @@ class GardenViewModel @Inject constructor(
             needsWater = all.count { it.needsWater },
             sick = all.count { it.isSick },
             filter = filter,
-            sort = sort
+            sort = sort,
+            hasReminders = all.any { it.plant.reminderEnabled && it.dueInDays != null }
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), GardenUiState.Loading)
 

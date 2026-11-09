@@ -30,9 +30,10 @@ object DatabaseModule {
         LeafLensDatabase::class.java,
         "leaflens.db"
     )
-        // Chưa phát hành: đổi schema thì xoá DB cũ. Từ khi my_plants/care_logs có dữ liệu thật
-        // (tuần 3) phải thay bằng Migration, nếu không người dùng mất vườn và nhật ký.
-        .fallbackToDestructiveMigration(dropAllTables = true)
+        // Từ v6 vườn và nhật ký là dữ liệu thật: đổi schema phải thêm Migration ở đây.
+        // Chỉ DB trước v5 (bản dựng thử, chưa có vườn) mới được xoá đi làm lại.
+        .addMigrations(LeafLensDatabase.MIGRATION_5_6)
+        .fallbackToDestructiveMigrationFrom(dropAllTables = true, 1, 2, 3, 4)
         .build()
 
     @Provides

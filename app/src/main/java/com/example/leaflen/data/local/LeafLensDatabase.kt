@@ -3,6 +3,8 @@ package com.example.leaflen.data.local
 import androidx.room.Database
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 import com.example.leaflen.data.local.converter.Converters
 import com.example.leaflen.data.local.dao.CareLogDao
 import com.example.leaflen.data.local.dao.DiseaseDao
@@ -32,11 +34,22 @@ import com.example.leaflen.data.local.entity.SeedMetaEntity
         ScanHistoryEntity::class,
         SeedMetaEntity::class
     ],
-    version = 5,
+    version = 6,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
 abstract class LeafLensDatabase : RoomDatabase() {
+
+    companion object {
+        /** Giờ nhắc + hoãn nhắc. Vườn đã có dữ liệu thật nên từ đây đổi schema phải có Migration. */
+        val MIGRATION_5_6 = object : Migration(5, 6) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE my_plants ADD COLUMN reminderMinuteOfDay INTEGER NOT NULL DEFAULT 480")
+                db.execSQL("ALTER TABLE my_plants ADD COLUMN snoozedUntil INTEGER")
+            }
+        }
+    }
+
 
     abstract fun plantDao(): PlantDao
     abstract fun plantAliasDao(): PlantAliasDao

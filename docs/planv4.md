@@ -539,7 +539,7 @@ interval = max(1, round(water_interval_days × hệ_số(miền, tháng)))
 
 **Phạm vi:** một hàm thuần trong tầng domain, khoảng 10 dòng, viết unit test dễ. Không đổi schema — chỉ cần lưu miền trong cài đặt người dùng. Hệ số là điểm khởi đầu; người dùng vẫn có nút "Đã tưới" và "Hoãn 1 ngày" như cũ.
 
-**Trạng thái:** chưa chốt. Quyết định khi làm F3.3 ở tuần 3.
+**Trạng thái:** đã chốt 09/11 (mục 9.36) — dùng đúng bảng trên, mặc định miền Bắc cho tới khi Onboarding có bước chọn miền.
 
 ---
 
@@ -618,12 +618,15 @@ Giữ nguyên bảng rủi ro v3, thêm chín dòng:
 33. **Bottom nav chỉ ở 4 tab**; Scan, Kết quả, Chi tiết là màn toàn trang như thiết kế. *(02/11)*
 34. **"Thêm vào vườn" / "Lưu tạm vào vườn" ghi ngay vào `my_plants`** (biệt danh = tên hiển thị, ảnh = ảnh quét, `sourceScanId`); màn Vườn ở tuần 3 chỉ cần đọc và sửa. *(02/11)*
 35. **"Xem cách xử lý" mở bottom sheet** Triệu chứng / Cách xử lý / Phòng ngừa từ `diseases.json` (artboard 05i). *(02/11)*
+36. **Hệ số mùa (6.3) áp dụng như bảng đề xuất**, chỉ nhân vào số ngày theo hướng dẫn của loài; số ngày người dùng tự đặt giữ nguyên. Miền lưu trong cài đặt (`SettingsRepository`), **mặc định miền Bắc**; chưa có Onboarding nên tạm đổi ở bảng Nhắc tưới. *(09/11)*
+37. **Nhắc tưới bằng `AlarmManager.setWindow` (lệch tối đa 10 phút), không xin `SCHEDULE_EXACT_ALARM`**: Android 14+ bắt người dùng tự bật quyền này, Google Play chỉ cho `USE_EXACT_ALARM` với app báo thức/lịch. Chỉ xin `POST_NOTIFICATIONS` (khi lưu lịch nhắc, hoặc từ banner ở màn Vườn). Trễ lịch thì nhắc lại mỗi ngày cùng giờ tới khi tưới; thông báo có nút "Đã tưới" và "Hoãn 1 ngày". *(09/11)*
+38. **Từ DB v6 đổi schema phải có `Migration`** (vườn và nhật ký là dữ liệu thật); chỉ DB v1–4 còn được xoá làm lại. v6 thêm `my_plants.reminderMinuteOfDay` (mặc định 480 = 08:00) và `snoozedUntil`. *(09/11)*
 
 **Còn mở:**
 
 1. ~~Xác minh thứ tự `classes.json`~~ — xong, xem mục 18.
 2. **Scan thử 10 cây seed**, bắt buộc có ngũ gia bì, lưỡi hổ, ớt chuông.
-3. **Chốt hệ số mùa** (6.3) khi làm F3.3, tuần 3.
+3. ~~Chốt hệ số mùa~~ — xong, xem mục 36.
 4. **Hiệu chỉnh ngưỡng** bằng 20–30 ảnh lá thật, tuần 3.
 5. **Rà nội dung `diseases.json`** với tài liệu bảo vệ thực vật Việt Nam: tên bệnh, nhóm hoạt chất được phép dùng.
 6. **Rà tên tiếng Việt trong CSV** — vạn niên thanh (*Dieffenbachia* hay *Aglaonema*?), bạc hà, tên thương mại các loại sen đá.

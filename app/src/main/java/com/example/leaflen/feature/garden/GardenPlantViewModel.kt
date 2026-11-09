@@ -6,7 +6,11 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.leaflen.domain.diagnosis.ScanDiagnoser
 import com.example.leaflen.domain.diagnosis.toHealth
+import com.example.leaflen.domain.model.Region
+import com.example.leaflen.domain.model.Reminders
+import com.example.leaflen.domain.model.Watering
 import com.example.leaflen.domain.repository.GardenRepository
+import com.example.leaflen.domain.repository.SettingsRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -20,6 +24,7 @@ import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import java.time.Clock
+import java.time.Instant
 import javax.inject.Inject
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -27,6 +32,7 @@ import javax.inject.Inject
 class GardenPlantViewModel @Inject constructor(
     savedStateHandle: SavedStateHandle,
     private val garden: GardenRepository,
+    private val settings: SettingsRepository,
     private val diagnoser: ScanDiagnoser,
     private val clock: Clock
 ) : ViewModel() {
@@ -45,8 +51,8 @@ class GardenPlantViewModel @Inject constructor(
     private var scanEntry: Pair<Long, JournalEntry.Scan?>? = null
 
     val uiState: StateFlow<GardenPlantUiState> =
-        combine(garden.observePlant(id), garden.observeLog(id)) { plant, log -> plant to log }
-            .mapLatest { (plant, log) ->
+        combine(garden.observePlant(id), garden.observeLog(id), settings.region) { plant, log, region -> Triple(plant, log, region) }
+            .mapLatest { (plant, log, region) ->
                 if (plant == null) return@mapLatest GardenPlantUiState.NotFound
                 val scan = plant.sourceScanId?.let { scanEntry(it) }
                 val journal = buildList {
@@ -55,9 +61,14 @@ class GardenPlantViewModel @Inject constructor(
                     add(JournalEntry.Added(plant.addedAt))
                 }.sortedByDescending { it.at }
                 val now = clock.millis()
+                val month = Instant.ofEpochMilli(now).atZone(clock.zone).monthValue
                 GardenPlantUiState.Ready(
                     plant = plant,
-                    dueInDays = plant.daysUntilWater(now, clock.zone),
+                    region = region,
+                    intervalDays = plant.intervalDays(region, now, clock.zone),
+                    suggestedDays = plant.careWaterDays?.let { Watering.seasonal(it, region, month) },
+                    seasonStretched = plant.careWaterDays != null && Watering.seasonFactor(region, month) > 1.0,
+                    dueInDays = plant.daysUntilWater(region, now, clock.zone),
                     health = scan?.health,
                     journal = journal,
                     now = now
@@ -84,9 +95,25 @@ class GardenPlantViewModel @Inject constructor(
         }
     }
 
-    fun save(nickname: String, location: String?, waterDays: Int?) {
+    fun save(nickname: String, location: String?) {
         if (nickname.isBlank()) return
-        viewModelScope.launch { garden.update(id, nickname, location, waterDays) }
+        viewModelScope.launch { garden.update(id, nickname, location) }
+    }
+
+    /** [waterDays] null = theo gợi ý của loài (có hệ số mùa). Báo thức tự hẹn lại qua ReminderSync. */
+    fun saveReminder(enabled: Boolean, waterDays: Int?, minuteOfDay: Int) {
+        if (waterDays != null && waterDays !in WATER_DAYS_RANGE) return
+        viewModelScope.launch {
+            garden.setReminder(id, enabled, waterDays, minuteOfDay)
+            _messages.send(
+                if (enabled) "Sẽ nhắc lúc ${Reminders.formatTime(minuteOfDay)} vào ngày tới lịch tưới"
+                else "Đã tắt nhắc tưới cho cây này"
+            )
+        }
+    }
+
+    fun setRegion(region: Region) {
+        viewModelScope.launch { settings.setRegion(region) }
     }
 
     fun delete() {

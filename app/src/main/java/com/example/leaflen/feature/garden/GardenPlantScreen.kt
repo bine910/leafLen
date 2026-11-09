@@ -30,7 +30,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -74,7 +73,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -82,11 +80,14 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.example.leaflen.core.ui.TreatmentSheet
+import com.example.leaflen.core.ui.rememberNotificationAccess
 import com.example.leaflen.core.ui.severityText
 import com.example.leaflen.domain.model.CareType
 import com.example.leaflen.domain.model.DiseaseInfo
 import com.example.leaflen.domain.model.GardenPlant
 import com.example.leaflen.domain.model.PlantHealth
+import com.example.leaflen.domain.model.Region
+import com.example.leaflen.domain.model.Reminders
 import com.example.leaflen.ui.theme.ButtonShape
 import com.example.leaflen.ui.theme.ChipShape
 import com.example.leaflen.ui.theme.LeafLensTheme
@@ -115,6 +116,8 @@ fun GardenPlantScreen(
         onWater = viewModel::water,
         onAddPhoto = viewModel::addPhoto,
         onSave = viewModel::save,
+        onSaveReminder = viewModel::saveReminder,
+        onRegion = viewModel::setRegion,
         onDelete = viewModel::delete
     )
 }
@@ -129,10 +132,14 @@ fun GardenPlantContent(
     onSpeciesClick: (String) -> Unit = {},
     onWater: () -> Unit = {},
     onAddPhoto: (Uri, String?) -> Unit = { _, _ -> },
-    onSave: (String, String?, Int?) -> Unit = { _, _, _ -> },
+    onSave: (String, String?) -> Unit = { _, _ -> },
+    onSaveReminder: (Boolean, Int?, Int) -> Unit = { _, _, _ -> },
+    onRegion: (Region) -> Unit = {},
     onDelete: () -> Unit = {}
 ) {
     var editing by rememberSaveable { mutableStateOf(false) }
+    var reminding by rememberSaveable { mutableStateOf(false) }
+    val notifications = rememberNotificationAccess()
     var pendingPhoto by rememberSaveable { mutableStateOf<Uri?>(null) }
     var treatment by remember { mutableStateOf<DiseaseInfo?>(null) }
     val pickPhoto = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
@@ -166,7 +173,7 @@ fun GardenPlantContent(
             ) {
                 Hero(state.plant, onBack, onEdit = { editing = true })
                 Title(state.plant, state.health, onSpeciesClick)
-                WaterCard(state.plant, state.dueInDays, onClick = { editing = true })
+                WaterCard(state, notifications.enabled, onClick = { reminding = true })
                 Actions(
                     onWater = onWater,
                     onAddPhoto = { pickPhoto.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }
@@ -181,8 +188,18 @@ fun GardenPlantContent(
         EditSheet(
             plant = ready.plant,
             onDismiss = { editing = false },
-            onSave = { name, location, days -> onSave(name, location, days); editing = false },
+            onSave = { name, location -> onSave(name, location); editing = false },
             onDelete = { editing = false; onDelete() }
+        )
+    }
+    if (reminding && ready != null) {
+        ReminderSheet(
+            state = ready,
+            notificationsEnabled = notifications.enabled,
+            onRequestNotifications = notifications::request,
+            onDismiss = { reminding = false },
+            onSave = { enabled, days, minute -> onSaveReminder(enabled, days, minute); reminding = false },
+            onRegion = onRegion
         )
     }
     pendingPhoto?.let { uri ->
@@ -284,7 +301,9 @@ private fun HealthChip(health: PlantHealth) {
 }
 
 @Composable
-private fun WaterCard(plant: GardenPlant, dueInDays: Int?, onClick: () -> Unit) {
+private fun WaterCard(state: GardenPlantUiState.Ready, notificationsEnabled: Boolean, onClick: () -> Unit) {
+    val plant = state.plant
+    val dueInDays = state.dueInDays
     val scheme = MaterialTheme.colorScheme
     val ext = LeafLensTheme.extendedColors
     val shape = RoundedCornerShape(16.dp)
@@ -294,14 +313,14 @@ private fun WaterCard(plant: GardenPlant, dueInDays: Int?, onClick: () -> Unit) 
             .fillMaxWidth()
             .clip(shape)
             .border(1.dp, scheme.outline, shape)
-            .clickable(onClickLabel = "Đổi lịch tưới", role = Role.Button, onClick = onClick)
+            .clickable(onClickLabel = "Đặt lịch nhắc tưới", role = Role.Button, onClick = onClick)
             .padding(horizontal = 15.dp, vertical = 13.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(13.dp)
     ) {
         IconTile(Icons.Outlined.WaterDrop, scheme.primaryContainer, scheme.primary, size = 42.dp, radius = 12.dp, iconSize = 21.dp)
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-            val interval = plant.waterIntervalDays
+            val interval = state.intervalDays
             Text(
                 waterText(dueInDays) ?: "Chưa có lịch tưới",
                 style = MaterialTheme.typography.titleSmall.copy(fontSize = 14.5.sp),
@@ -309,9 +328,10 @@ private fun WaterCard(plant: GardenPlant, dueInDays: Int?, onClick: () -> Unit) 
             )
             Text(
                 when {
-                    interval == null -> "Chạm để đặt số ngày giữa hai lần tưới"
-                    plant.customWaterDays != null -> "Mỗi $interval ngày · bạn tự đặt"
-                    else -> "Mỗi $interval ngày · theo hướng dẫn của loài"
+                    interval == null -> "Chạm để đặt lịch tưới và giờ nhắc"
+                    !plant.reminderEnabled -> "Mỗi $interval ngày · đã tắt nhắc"
+                    !notificationsEnabled -> "Mỗi $interval ngày · chưa cho phép thông báo"
+                    else -> "Mỗi $interval ngày · nhắc lúc ${Reminders.formatTime(plant.reminderMinuteOfDay)}"
                 },
                 style = MaterialTheme.typography.bodySmall,
                 color = scheme.onSurfaceVariant
@@ -565,18 +585,14 @@ internal fun dateLabel(at: Long, now: Long, zone: ZoneId = ZoneId.systemDefault(
 private fun EditSheet(
     plant: GardenPlant,
     onDismiss: () -> Unit,
-    onSave: (String, String?, Int?) -> Unit,
+    onSave: (String, String?) -> Unit,
     onDelete: () -> Unit
 ) {
     var nickname by rememberSaveable { mutableStateOf(plant.nickname) }
     var location by rememberSaveable { mutableStateOf(plant.location.orEmpty()) }
-    var days by rememberSaveable { mutableStateOf(plant.customWaterDays?.toString().orEmpty()) }
     var confirmDelete by rememberSaveable { mutableStateOf(false) }
 
-    val range = GardenPlantViewModel.WATER_DAYS_RANGE
-    val parsedDays = days.toIntOrNull()
-    val daysError = days.isNotEmpty() && (parsedDays == null || parsedDays !in range)
-    val canSave = nickname.isNotBlank() && !daysError
+    val canSave = nickname.isNotBlank()
 
     ModalBottomSheet(onDismissRequest = onDismiss) {
         Column(
@@ -603,27 +619,8 @@ private fun EditSheet(
                 singleLine = true,
                 modifier = Modifier.fillMaxWidth()
             )
-            OutlinedTextField(
-                value = days,
-                onValueChange = { value -> days = value.filter(Char::isDigit).take(2) },
-                label = { Text("Tưới mỗi bao nhiêu ngày") },
-                placeholder = {
-                    Text(plant.careWaterDays?.let { "Để trống: theo loài, $it ngày" } ?: "Ví dụ: 5")
-                },
-                supportingText = {
-                    Text(
-                        if (daysError) "Nhập từ ${range.first} đến ${range.last} ngày"
-                        else plant.careWaterDays?.let { "Để trống để theo hướng dẫn của loài ($it ngày)" }
-                            ?: "Loài này chưa có hướng dẫn tưới, hãy tự đặt"
-                    )
-                },
-                isError = daysError,
-                singleLine = true,
-                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                modifier = Modifier.fillMaxWidth()
-            )
             Button(
-                onClick = { onSave(nickname, location, parsedDays) },
+                onClick = { onSave(nickname, location) },
                 enabled = canSave,
                 shape = ButtonShape,
                 modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)

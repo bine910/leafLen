@@ -29,7 +29,28 @@ class WateringTest {
     @Test
     fun customIntervalWinsOverCareAndFallsBackToAddedAt() {
         val plant = GardenPlant(id = 1, nickname = "Lưỡi hổ", scientificName = "x", customWaterDays = 3, careWaterDays = 21, addedAt = at(1, 9))
-        assertEquals(-4, plant.daysUntilWater(at(8, 9), zone))
-        assertNull(plant.copy(customWaterDays = null, careWaterDays = null).daysUntilWater(at(8, 9), zone))
+        // Số tự đặt không bị nhân hệ số mùa, kể cả tháng 11 miền Bắc
+        assertEquals(-4, plant.daysUntilWater(Region.NORTH, at(8, 9), zone))
+        assertNull(plant.copy(customWaterDays = null, careWaterDays = null).daysUntilWater(Region.NORTH, at(8, 9), zone))
+    }
+
+    @Test
+    fun seasonFactorFollowsPlan63() {
+        assertEquals(1.0, Watering.seasonFactor(Region.NORTH, 7), 0.0)
+        assertEquals(1.25, Watering.seasonFactor(Region.NORTH, 4), 0.0)
+        assertEquals(1.25, Watering.seasonFactor(Region.NORTH, 10), 0.0)
+        assertEquals(1.6, Watering.seasonFactor(Region.NORTH, 1), 0.0)
+        assertEquals(1.6, Watering.seasonFactor(Region.NORTH, 11), 0.0)
+        assertEquals(1.0, Watering.seasonFactor(Region.SOUTH, 1), 0.0)
+    }
+
+    @Test
+    fun careIntervalStretchesInNorthernWinter() {
+        // Lưỡi hổ 21 ngày: tháng 11 miền Bắc thành 34 ngày, miền Nam giữ 21
+        val plant = GardenPlant(id = 1, nickname = "Lưỡi hổ", scientificName = "x", careWaterDays = 21, addedAt = at(1, 9))
+        assertEquals(34, plant.intervalDays(Region.NORTH, at(8, 9), zone))
+        assertEquals(21, plant.intervalDays(Region.SOUTH, at(8, 9), zone))
+        // Không bao giờ xuống dưới 1 ngày
+        assertEquals(1, Watering.seasonal(1, Region.SOUTH, 1))
     }
 }

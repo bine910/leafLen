@@ -53,6 +53,9 @@ class GardenRepositoryImpl @Inject constructor(
     override fun observeLog(id: Long): Flow<List<CareEntry>> =
         careLogDao.observeByPlant(id).map { rows -> rows.map { it.toDomain() } }
 
+    override suspend fun getPlant(id: Long): GardenPlant? =
+        myPlantDao.getById(id)?.let { row -> row.toDomain(row.scientificName?.let { speciesInfo(it) }) }
+
     override suspend fun water(id: Long, at: Long) {
         db.withTransaction {
             careLogDao.insert(CareLogEntity(myPlantId = id, type = CareType.WATER, loggedAt = at))
@@ -71,16 +74,15 @@ class GardenRepositoryImpl @Inject constructor(
         }
     }
 
-    override suspend fun update(id: Long, nickname: String, location: String?, waterDays: Int?) {
+    override suspend fun update(id: Long, nickname: String, location: String?) {
         val plant = myPlantDao.getById(id) ?: return
-        myPlantDao.update(
-            plant.copy(
-                nickname = nickname.trim(),
-                location = location?.trim()?.ifEmpty { null },
-                waterIntervalDays = waterDays
-            )
-        )
+        myPlantDao.update(plant.copy(nickname = nickname.trim(), location = location?.trim()?.ifEmpty { null }))
     }
+
+    override suspend fun setReminder(id: Long, enabled: Boolean, waterDays: Int?, minuteOfDay: Int) =
+        myPlantDao.setReminder(id, enabled, waterDays, minuteOfDay)
+
+    override suspend fun snooze(id: Long, until: Long) = myPlantDao.snooze(id, until)
 
     override suspend fun delete(id: Long) {
         val plant = myPlantDao.getById(id) ?: return
@@ -113,6 +115,8 @@ class GardenRepositoryImpl @Inject constructor(
         customWaterDays = waterIntervalDays,
         careWaterDays = species?.waterDays,
         reminderEnabled = reminderEnabled,
+        reminderMinuteOfDay = reminderMinuteOfDay,
+        snoozedUntil = snoozedUntil,
         lastWateredAt = lastWateredAt,
         addedAt = addedAt,
         sourceScanId = sourceScanId
