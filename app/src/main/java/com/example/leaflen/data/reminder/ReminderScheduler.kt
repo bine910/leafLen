@@ -28,12 +28,16 @@ class ReminderScheduler @Inject constructor(
     private val alarms = context.getSystemService(AlarmManager::class.java)
 
     fun schedule(plant: GardenPlant, region: Region) {
-        val at = Reminders.nextTrigger(plant, region, clock.millis(), clock.zone)
+        val now = clock.millis()
+        val at = Reminders.nextTrigger(plant, region, now, clock.zone)
         if (at == null) {
             alarms.cancel(alarmIntent(plant.id))
         } else {
             alarms.setWindow(AlarmManager.RTC_WAKEUP, at, WINDOW_MS, alarmIntent(plant.id))
         }
+        // Tưới trong app (Trang chủ, Thông báo, Chi tiết), tắt nhắc hay đổi lịch: thông báo cũ trên
+        // thanh trạng thái không còn đúng nữa thì gỡ đi, không chỉ khi bấm nút trên chính thông báo
+        if (!Reminders.isDueNow(plant, region, now, clock.zone)) notifications.dismiss(plant.id)
     }
 
     /** Cây bị xoá: bỏ cả báo thức lẫn thông báo đang hiện. */

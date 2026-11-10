@@ -53,4 +53,16 @@ class RemindersTest {
         assertEquals("08:00", Reminders.formatTime(480))
         assertEquals("19:05", Reminders.formatTime(19 * 60 + 5))
     }
+
+    @Test
+    fun isDueNowOnlyWhileDueEnabledAndNotSnoozed() {
+        val now = at(16, 9)   // tưới ngày 10, chu kỳ 5 → trễ 1 ngày
+        val overdue = plant(10)
+        assertEquals(true, Reminders.isDueNow(overdue, Region.NORTH, now, zone))
+        // Vừa tưới trong app: thông báo cũ phải gỡ
+        assertEquals(false, Reminders.isDueNow(overdue.copy(lastWateredAt = now), Region.NORTH, now, zone))
+        assertEquals(false, Reminders.isDueNow(overdue.copy(reminderEnabled = false), Region.NORTH, now, zone))
+        assertEquals(false, Reminders.isDueNow(overdue.copy(snoozedUntil = now + 1), Region.NORTH, now, zone))
+        assertEquals(false, Reminders.isDueNow(overdue.copy(careWaterDays = null), Region.NORTH, now, zone))
+    }
 }
