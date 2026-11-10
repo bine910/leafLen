@@ -14,12 +14,14 @@ sealed interface HomeUiState {
      * @param due cây đến hạn hoặc trễ hạn tưới, trễ nhất trước
      * @param garden tối đa [GARDEN_PREVIEW] cây mới thêm nhất cho hàng "Vườn của tôi"
      * @param gardenCount tổng số cây trong vườn
+     * @param unread số thông báo chưa xem (chấm cam trên chuông)
      */
     data class Ready(
         val now: LocalDateTime,
         val due: List<DueItem>,
         val garden: List<GardenPlant>,
-        val gardenCount: Int
+        val gardenCount: Int,
+        val unread: Int = 0
     ) : HomeUiState
 
     companion object {

@@ -3,6 +3,7 @@ package com.example.leaflen.feature.home
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.leaflen.domain.repository.GardenRepository
+import com.example.leaflen.domain.repository.NotificationRepository
 import com.example.leaflen.domain.repository.SettingsRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.SharingStarted
@@ -19,10 +20,11 @@ import javax.inject.Inject
 class HomeViewModel @Inject constructor(
     private val garden: GardenRepository,
     settings: SettingsRepository,
+    notifications: NotificationRepository,
     private val clock: Clock
 ) : ViewModel() {
 
-    val uiState: StateFlow<HomeUiState> = combine(garden.observeGarden(), settings.region) { plants, region ->
+    val uiState: StateFlow<HomeUiState> = combine(garden.observeGarden(), settings.region, notifications.observeUnreadCount()) { plants, region, unread ->
         val now = clock.millis()
         val zone = clock.zone
         val due = plants
@@ -33,7 +35,8 @@ class HomeViewModel @Inject constructor(
             now = LocalDateTime.now(clock),
             due = due,
             garden = plants.sortedByDescending { it.addedAt }.take(HomeUiState.GARDEN_PREVIEW),
-            gardenCount = plants.size
+            gardenCount = plants.size,
+            unread = unread
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), HomeUiState.Loading)
 

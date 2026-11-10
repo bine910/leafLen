@@ -66,6 +66,10 @@ android {
     androidResources {
         noCompress += "tflite"
     }
+    // MigrationTestHelper đọc schema đã export để dựng DB phiên bản cũ
+    sourceSets {
+        getByName("androidTest").assets.srcDir("$projectDir/schemas")
+    }
 }
 ksp { arg("room.schemaLocation", "$projectDir/schemas") }
 
@@ -113,6 +117,7 @@ dependencies {
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)
     androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.androidx.room.testing)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)

@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.Intent
 import com.example.leaflen.domain.model.Reminders
 import com.example.leaflen.domain.repository.GardenRepository
+import com.example.leaflen.domain.repository.NotificationRepository
 import com.example.leaflen.domain.repository.SettingsRepository
 import dagger.hilt.EntryPoint
 import dagger.hilt.InstallIn
@@ -48,10 +49,11 @@ class ReminderReceiver : BroadcastReceiver() {
             ACTION_FIRE -> {
                 val due = plant.daysUntilWater(region, now, clock.zone)
                 val interval = plant.intervalDays(region, now, clock.zone)
-                val snoozed = plant.snoozedUntil?.let { it > now } == true
                 // Kiểm lại: có thể đã tưới, tắt nhắc hay đổi lịch sau lúc hẹn
-                if (plant.reminderEnabled && !snoozed && due != null && due <= 0 && interval != null) {
-                    deps.notifications().show(plant, due, interval)
+                if (Reminders.isDueNow(plant, region, now, clock.zone) && due != null && interval != null) {
+                    deps.notifications().show(plant, due, interval)?.let { posted ->
+                        deps.notificationLog().record(plantId, posted.title, posted.text, now)
+                    }
                 }
             }
             ACTION_WATER -> {
@@ -100,5 +102,6 @@ interface ReminderDeps {
     fun settings(): SettingsRepository
     fun scheduler(): ReminderScheduler
     fun notifications(): ReminderNotifications
+    fun notificationLog(): NotificationRepository
     fun clock(): Clock
 }

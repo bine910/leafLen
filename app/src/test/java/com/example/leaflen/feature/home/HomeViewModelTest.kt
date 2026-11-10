@@ -5,6 +5,8 @@ import com.example.leaflen.domain.model.CareEntry
 import com.example.leaflen.domain.model.GardenPlant
 import com.example.leaflen.domain.model.Region
 import com.example.leaflen.domain.repository.GardenRepository
+import com.example.leaflen.domain.repository.NotificationEntry
+import com.example.leaflen.domain.repository.NotificationRepository
 import com.example.leaflen.domain.repository.SettingsRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -43,7 +45,7 @@ class HomeViewModelTest {
         addedAt = now.toEpochMilli() - addedDaysAgo * day
     )
 
-    private fun viewModel(garden: FakeGarden) = HomeViewModel(garden, FakeSettings(), clock)
+    private fun viewModel(garden: FakeGarden, unread: Int = 0) = HomeViewModel(garden, FakeSettings(), FakeNotifications(unread), clock)
 
     @Test
     fun dueListHasOnlyDueOrOverduePlantsMostOverdueFirst() = runTest {
@@ -79,6 +81,14 @@ class HomeViewModelTest {
     }
 
     @Test
+    fun unreadCountReachesTheBell() = runTest {
+        val vm = viewModel(FakeGarden(emptyList()), unread = 3)
+        backgroundScope.launch { vm.uiState.collect {} }
+        advanceUntilIdle()
+        assertEquals(3, (vm.uiState.value as HomeUiState.Ready).unread)
+    }
+
+    @Test
     fun waterCallsRepositoryWithClockTime() = runTest {
         val garden = FakeGarden(listOf(plant(1, "Trầu bà", addedDaysAgo = 6, interval = 5)))
         val vm = viewModel(garden)
@@ -103,6 +113,14 @@ class HomeViewModelTest {
         assertEquals("Chủ nhật, 1 tháng 11", dateLine(LocalDateTime.of(2026, 11, 1, 9, 0)))
         assertEquals("Quá hạn tưới 1 ngày", dueText(-1))
         assertEquals("Tưới hôm nay", dueText(0))
+    }
+
+    private class FakeNotifications(unread: Int) : NotificationRepository {
+        private val count = MutableStateFlow(unread)
+        override fun observeAll(): Flow<List<NotificationEntry>> = flowOf(emptyList())
+        override fun observeUnreadCount(): Flow<Int> = count
+        override suspend fun record(plantId: Long, title: String, text: String, at: Long) = Unit
+        override suspend fun markAllRead(at: Long) { count.value = 0 }
     }
 
     private class FakeSettings : SettingsRepository {

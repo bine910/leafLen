@@ -73,6 +73,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.example.leaflen.core.common.ErrorType
+import com.example.leaflen.core.ui.dayLabel
 import com.example.leaflen.ui.theme.ChipShape
 import com.example.leaflen.ui.theme.LeafLenTheme
 import com.example.leaflen.ui.theme.LeafLensTheme
@@ -419,16 +420,6 @@ internal fun errorReason(error: ErrorType): String = when (error) {
     ErrorType.TIMEOUT -> "quá thời gian chờ"
     ErrorType.NOT_FOUND -> "không nhận ra loài"
     ErrorType.UNAUTHORIZED, ErrorType.SERVER, ErrorType.UNKNOWN -> "lỗi dịch vụ"
-}
-
-/** "HÔM NAY", "HÔM QUA", "21 THÁNG 10", khác năm thì thêm năm. */
-internal fun dayLabel(day: LocalDate, today: LocalDate): String = when (day) {
-    today -> "HÔM NAY"
-    today.minusDays(1) -> "HÔM QUA"
-    else -> buildString {
-        append("${day.dayOfMonth} THÁNG ${day.monthValue}")
-        if (day.year != today.year) append(", ${day.year}")
-    }
 }
 
 // ---------------------------------------------------------------- trống

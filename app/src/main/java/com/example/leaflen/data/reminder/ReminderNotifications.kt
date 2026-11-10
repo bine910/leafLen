@@ -26,18 +26,25 @@ class ReminderNotifications @Inject constructor(
         context.getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
     }
 
-    /** @param dueInDays 0 = hôm nay, âm = đã trễ */
-    fun show(plant: GardenPlant, dueInDays: Int, intervalDays: Int) {
+    /** Nội dung một thông báo đã đăng, để ghi vào nhật ký thông báo. */
+    data class Posted(val title: String, val text: String)
+
+    /**
+     * @param dueInDays 0 = hôm nay, âm = đã trễ
+     * @return null khi không đăng được (chưa có quyền, hoặc bị thu hồi giữa chừng)
+     */
+    fun show(plant: GardenPlant, dueInDays: Int, intervalDays: Int): Posted? {
         val manager = NotificationManagerCompat.from(context)
         // Android 13+ chưa cấp quyền thì im lặng; màn Vườn có banner xin quyền
-        if (!manager.areNotificationsEnabled()) return
+        if (!manager.areNotificationsEnabled()) return null
 
+        val title = "Đến lúc tưới ${plant.nickname}"
         val text = if (dueInDays < 0) "Đã trễ ${-dueInDays} ngày · lịch mỗi $intervalDays ngày"
         else "Hôm nay tới lịch tưới · mỗi $intervalDays ngày"
         val notification = NotificationCompat.Builder(context, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_stat_leaf)
             .setColor(LEAF_GREEN)
-            .setContentTitle("Đến lúc tưới ${plant.nickname}")
+            .setContentTitle(title)
             .setContentText(text)
             .setContentIntent(openPlant(plant.id))
             .setAutoCancel(true)
@@ -45,10 +52,12 @@ class ReminderNotifications @Inject constructor(
             .addAction(0, "Đã tưới", action(plant.id, ReminderReceiver.ACTION_WATER, 1))
             .addAction(0, "Hoãn 1 ngày", action(plant.id, ReminderReceiver.ACTION_SNOOZE, 2))
             .build()
-        try {
+        return try {
             manager.notify(notificationId(plant.id), notification)
+            Posted(title, text)
         } catch (_: SecurityException) {
             // Người dùng thu hồi quyền giữa chừng
+            null
         }
     }
 

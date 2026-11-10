@@ -18,13 +18,14 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.outlined.CameraAlt
-import androidx.compose.material.icons.outlined.Eco
+import androidx.compose.material.icons.outlined.Notifications
 import androidx.compose.material.icons.outlined.WaterDrop
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -64,10 +65,11 @@ fun HomeScreen(
     onScan: () -> Unit,
     onGarden: () -> Unit,
     onPlant: (Long) -> Unit,
+    onNotifications: () -> Unit,
     viewModel: HomeViewModel = hiltViewModel()
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
-    HomeContent(state, onScan = onScan, onGarden = onGarden, onPlant = onPlant, onWater = viewModel::water)
+    HomeContent(state, onScan = onScan, onGarden = onGarden, onPlant = onPlant, onWater = viewModel::water, onNotifications = onNotifications)
 }
 
 /** Stateless để preview. */
@@ -77,7 +79,8 @@ fun HomeContent(
     onScan: () -> Unit = {},
     onGarden: () -> Unit = {},
     onPlant: (Long) -> Unit = {},
-    onWater: (Long) -> Unit = {}
+    onWater: (Long) -> Unit = {},
+    onNotifications: () -> Unit = {}
 ) {
     Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.surface).statusBarsPadding()) {
         when (state) {
@@ -85,7 +88,7 @@ fun HomeContent(
             is HomeUiState.Ready -> Column(
                 Modifier.fillMaxSize().verticalScroll(rememberScrollState())
             ) {
-                Header(state.now)
+                Header(state.now, state.unread, onNotifications)
                 Column(
                     Modifier.padding(start = 20.dp, end = 20.dp, bottom = 20.dp),
                     verticalArrangement = Arrangement.spacedBy(20.dp)
@@ -102,18 +105,52 @@ fun HomeContent(
 // ---------------------------------------------------------------- đầu màn
 
 @Composable
-private fun Header(now: LocalDateTime) {
-    Column(
-        Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 14.dp).heightIn(min = 44.dp),
-        verticalArrangement = Arrangement.spacedBy(3.dp)
+private fun Header(now: LocalDateTime, unread: Int, onNotifications: () -> Unit) {
+    Row(
+        Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        Text(
-            dateLine(now),
-            style = MaterialTheme.typography.bodySmall,
-            fontWeight = FontWeight.Medium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
-        Text(greeting(now), style = MaterialTheme.typography.titleLarge)
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            Text(
+                dateLine(now),
+                style = MaterialTheme.typography.bodySmall,
+                fontWeight = FontWeight.Medium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Text(greeting(now), style = MaterialTheme.typography.titleLarge)
+        }
+        BellButton(unread, onNotifications)
+    }
+}
+
+@Composable
+private fun BellButton(unread: Int, onClick: () -> Unit) {
+    val scheme = MaterialTheme.colorScheme
+    val label = if (unread > 0) "Thông báo, $unread chưa xem" else "Thông báo"
+    Box(
+        Modifier
+            .size(44.dp)
+            .clip(CircleShape)
+            .border(1.dp, scheme.outline, CircleShape)
+            .clickable(onClickLabel = "Mở thông báo", role = Role.Button, onClick = onClick),
+        contentAlignment = Alignment.Center
+    ) {
+        Icon(Icons.Outlined.Notifications, contentDescription = label, modifier = Modifier.size(21.dp))
+        if (unread > 0) {
+            // Chấm cam viền trắng như thiết kế
+            Box(
+                Modifier
+                    .align(Alignment.TopEnd)
+                    .offset(x = (-10).dp, y = 9.dp)
+                    .size(9.dp)
+                    .clip(CircleShape)
+                    .background(scheme.surface)
+                    .padding(1.5.dp)
+                    .clip(CircleShape)
+                    .background(LeafLensTheme.extendedColors.warning)
+            )
+        }
     }
 }
 
@@ -314,7 +351,8 @@ private fun HomePreview() = LeafLenTheme {
             now = previewNow,
             due = listOf(DueItem(previewPlant(1, "Trầu bà cửa sổ"), -1), DueItem(previewPlant(2, "Lưỡi hổ"), 0)),
             garden = listOf(previewPlant(1, "Trầu bà"), previewPlant(2, "Lưỡi hổ"), previewPlant(3, "Kim tiền")),
-            gardenCount = 5
+            gardenCount = 5,
+            unread = 2
         )
     )
 }

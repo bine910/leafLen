@@ -31,6 +31,7 @@ import com.example.leaflen.feature.garden.GardenPlantScreen
 import com.example.leaflen.feature.garden.GardenScreen
 import com.example.leaflen.feature.history.HistoryScreen
 import com.example.leaflen.feature.home.HomeScreen
+import com.example.leaflen.feature.notifications.NotificationsScreen
 import kotlin.reflect.KClass
 import androidx.navigation.NavDestination.Companion.hierarchy
 import com.example.leaflen.feature.plantdetail.PlantDetailScreen
@@ -105,6 +106,13 @@ fun LeafLensApp(
                 HomeScreen(
                     onScan = { navController.navigate(ScanRoute) },
                     onGarden = { navController.navigateToTab(GardenRoute) },
+                    onPlant = { id -> navController.navigate(GardenPlantRoute(id)) },
+                    onNotifications = { navController.navigate(NotificationsRoute) }
+                )
+            }
+            composable<NotificationsRoute> {
+                NotificationsScreen(
+                    onBack = { navController.popBackStack() },
                     onPlant = { id -> navController.navigate(GardenPlantRoute(id)) }
                 )
             }

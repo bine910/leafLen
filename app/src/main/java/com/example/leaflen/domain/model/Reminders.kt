@@ -27,6 +27,16 @@ object Reminders {
         return if (snoozed != null && snoozed > at) snoozed else at
     }
 
+    /**
+     * Thông báo nhắc tưới của cây lúc này còn đúng không: bật nhắc, đang tới hạn hoặc trễ, không hoãn.
+     * Cùng điều kiện ReminderReceiver kiểm trước khi đăng.
+     */
+    fun isDueNow(plant: GardenPlant, region: Region, now: Long, zone: ZoneId): Boolean {
+        if (!plant.reminderEnabled) return false
+        if (plant.snoozedUntil?.let { it > now } == true) return false
+        return plant.daysUntilWater(region, now, zone)?.let { it <= 0 } == true
+    }
+
     /** Mốc "Hoãn 1 ngày": giờ nhắc của ngày mai. */
     fun snoozeUntil(plant: GardenPlant, now: Long, zone: ZoneId): Long {
         val time = LocalTime.of(plant.reminderMinuteOfDay / 60, plant.reminderMinuteOfDay % 60)

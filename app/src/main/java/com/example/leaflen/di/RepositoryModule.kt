@@ -1,6 +1,8 @@
 package com.example.leaflen.di
 
 import com.example.leaflen.data.repository.GardenRepositoryImpl
+import com.example.leaflen.data.repository.NotificationRepositoryImpl
+import com.example.leaflen.domain.repository.NotificationRepository
 import com.example.leaflen.data.repository.PlantRepositoryImpl
 import com.example.leaflen.data.ml.DiseaseClassifier
 import com.example.leaflen.data.repository.ScanRepositoryImpl
@@ -38,6 +40,9 @@ abstract class RepositoryModule {
     @Binds
     @Singleton
     abstract fun bindSettingsRepository(impl: SettingsRepositoryImpl): SettingsRepository
+
+    @Binds
+    abstract fun bindNotificationRepository(impl: NotificationRepositoryImpl): NotificationRepository
 
     @Binds
     abstract fun bindDiseaseDetector(impl: DiseaseClassifier): DiseaseDetector
