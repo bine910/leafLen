@@ -4,8 +4,10 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.CAMERA" />
     <!-- Nhắc tưới: thông báo (Android 13+ hỏi lúc chạy) và hẹn lại báo thức sau khi khởi động máy.
-         Không xin SCHEDULE_EXACT_ALARM: nhắc lệch vài phút là đủ (chốt 09/11). -->
+         SCHEDULE_EXACT_ALARM để nhắc đúng giờ; Android 14+ mặc định tắt, người dùng tự bật từ bảng
+         Nhắc tưới. Chưa bật thì báo thức lệch tối đa 10 phút (planv4 9.39, đổi 9.37). -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <!-- Không bắt buộc: máy không có camera vẫn chọn ảnh từ thư viện được -->
     <uses-feature android:name="android.hardware.camera.any" android:required="false" />
@@ -44,6 +46,8 @@
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
                 <action android:name="android.intent.action.TIME_SET" />
                 <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <!-- Vừa bật quyền nhắc đúng giờ: hẹn lại để đổi báo thức 10 phút thành báo thức chính xác -->
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
             </intent-filter>
         </receiver>
     </application>

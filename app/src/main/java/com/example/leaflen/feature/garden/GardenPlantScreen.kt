@@ -80,6 +80,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.example.leaflen.core.ui.TreatmentSheet
+import com.example.leaflen.core.ui.rememberExactAlarmAccess
 import com.example.leaflen.core.ui.rememberNotificationAccess
 import com.example.leaflen.core.ui.severityText
 import com.example.leaflen.domain.model.CareType
@@ -140,6 +141,7 @@ fun GardenPlantContent(
     var editing by rememberSaveable { mutableStateOf(false) }
     var reminding by rememberSaveable { mutableStateOf(false) }
     val notifications = rememberNotificationAccess()
+    val exactAlarms = rememberExactAlarmAccess()
     var pendingPhoto by rememberSaveable { mutableStateOf<Uri?>(null) }
     var treatment by remember { mutableStateOf<DiseaseInfo?>(null) }
     val pickPhoto = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
@@ -197,6 +199,8 @@ fun GardenPlantContent(
             state = ready,
             notificationsEnabled = notifications.enabled,
             onRequestNotifications = notifications::request,
+            exactAlarms = exactAlarms.enabled,
+            onRequestExactAlarms = exactAlarms::request,
             onDismiss = { reminding = false },
             onSave = { enabled, days, minute -> onSaveReminder(enabled, days, minute); reminding = false },
             onRegion = onRegion

@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.AlarmOn
 import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material.icons.outlined.WaterDrop
@@ -46,6 +47,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import com.example.leaflen.ui.theme.LeafLensTheme
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -69,6 +71,8 @@ internal fun ReminderSheet(
     state: GardenPlantUiState.Ready,
     notificationsEnabled: Boolean,
     onRequestNotifications: () -> Unit,
+    exactAlarms: Boolean,
+    onRequestExactAlarms: () -> Unit,
     onDismiss: () -> Unit,
     onSave: (enabled: Boolean, waterDays: Int?, minuteOfDay: Int) -> Unit,
     onRegion: (Region) -> Unit
@@ -163,6 +167,9 @@ internal fun ReminderSheet(
                 }
             }
 
+            // Không có hộp thoại xin quyền báo thức chính xác: chỉ mở được trang Cài đặt (planv4 9.39)
+            if (enabled && !exactAlarms) ExactAlarmRow(onRequestExactAlarms)
+
             // Hệ số mùa cần biết miền; chưa có Onboarding nên cho đổi ở đây (mặc định miền Bắc)
             if (suggested != null) {
                 Section("Khí hậu nơi bạn ở") {
@@ -173,10 +180,7 @@ internal fun ReminderSheet(
                 }
             }
 
-            Note(
-                if (enabled && !notificationsEnabled) "LeafLens sẽ xin quyền gửi thông báo khi bạn lưu. Nhắc có thể lệch vài phút để tiết kiệm pin."
-                else "Nhắc có thể lệch vài phút để tiết kiệm pin. Trễ lịch thì LeafLens nhắc lại mỗi ngày cùng giờ cho tới khi bạn tưới."
-            )
+            Note(noteText(askNotifications = enabled && !notificationsEnabled, exactAlarms = exactAlarms))
 
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 OutlinedButton(
@@ -272,6 +276,42 @@ private fun Choice(label: String, selected: Boolean, modifier: Modifier = Modifi
             style = MaterialTheme.typography.bodyMedium,
             textAlign = androidx.compose.ui.text.style.TextAlign.Center
         )
+    }
+}
+
+/** Câu ghi chú cuối bảng: nói đúng cách báo thức sẽ kêu (đúng giờ hay trễ tới 10 phút). */
+internal fun noteText(askNotifications: Boolean, exactAlarms: Boolean): String {
+    val timing = if (exactAlarms) "Nhắc đúng giờ đã chọn." else "Nhắc có thể trễ tới 10 phút."
+    return if (askNotifications) "LeafLens sẽ xin quyền gửi thông báo khi bạn lưu. $timing"
+    else "$timing Trễ lịch thì LeafLens nhắc lại mỗi ngày cùng giờ cho tới khi bạn tưới."
+}
+
+@Composable
+private fun ExactAlarmRow(onEnable: () -> Unit) {
+    val ext = LeafLensTheme.extendedColors
+    val shape = RoundedCornerShape(14.dp)
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clip(shape)
+            .background(ext.warningContainer)
+            .border(1.dp, ext.warningBorder, shape)
+            .padding(start = 14.dp, end = 4.dp, top = 6.dp, bottom = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
+        Icon(Icons.Outlined.AlarmOn, contentDescription = null, tint = ext.onWarningContainer, modifier = Modifier.size(19.dp))
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Text("Nhắc đúng giờ", fontSize = 13.5.sp, fontWeight = FontWeight.SemiBold, color = ext.onWarningContainer)
+            Text(
+                "Chưa bật nên nhắc có thể trễ tới 10 phút",
+                style = MaterialTheme.typography.bodySmall.copy(fontSize = 12.sp),
+                color = ext.onWarningContainer
+            )
+        }
+        TextButton(onClick = onEnable) {
+            Text("Bật", fontWeight = FontWeight.SemiBold, color = ext.onWarningContainer)
+        }
     }
 }
 
