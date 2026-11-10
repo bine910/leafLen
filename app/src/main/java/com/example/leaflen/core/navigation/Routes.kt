@@ -10,6 +10,7 @@ import kotlinx.serialization.Serializable
 @Serializable data object HistoryRoute
 @Serializable data object CatalogRoute
 
-@Serializable data class ResultRoute(val scanId: Long)
+/** @param retry tra lại loài ngay khi mở (nút "Thử lại" ở Lịch sử, planv4 9.15) */
+@Serializable data class ResultRoute(val scanId: Long, val retry: Boolean = false)
 @Serializable data class PlantDetailRoute(val scientificName: String)
 @Serializable data class GardenPlantRoute(val myPlantId: Long)

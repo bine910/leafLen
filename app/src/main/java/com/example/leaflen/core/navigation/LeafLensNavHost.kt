@@ -29,6 +29,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.compose.runtime.getValue
 import com.example.leaflen.feature.garden.GardenPlantScreen
 import com.example.leaflen.feature.garden.GardenScreen
+import com.example.leaflen.feature.history.HistoryScreen
 import com.example.leaflen.feature.home.HomeScreen
 import kotlin.reflect.KClass
 import androidx.navigation.NavDestination.Companion.hierarchy
@@ -115,7 +116,13 @@ fun LeafLensApp(
                     onCatalog = { navController.navigateToTab(CatalogRoute) }
                 )
             }
-            composable<HistoryRoute> { PlaceholderScreen("Lịch sử scan") }
+            composable<HistoryRoute> {
+                HistoryScreen(
+                    onOpen = { scanId -> navController.navigate(ResultRoute(scanId)) },
+                    onRetry = { scanId -> navController.navigate(ResultRoute(scanId, retry = true)) },
+                    onScan = { navController.navigate(ScanRoute) }
+                )
+            }
             composable<CatalogRoute> { PlaceholderScreen("Danh mục cây") }
             composable<OnboardingRoute> { PlaceholderScreen("Onboarding") }
 

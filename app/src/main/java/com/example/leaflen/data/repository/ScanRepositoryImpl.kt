@@ -17,6 +17,10 @@ import com.example.leaflen.domain.model.ScanRecord
 import com.example.leaflen.domain.repository.ScanRepository
 import com.example.leaflen.domain.repository.SpeciesMatch
 import dagger.hilt.android.qualifiers.ApplicationContext
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.withContext
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import java.io.File
@@ -40,6 +44,20 @@ class ScanRepositoryImpl @Inject constructor(
         scanDao.insert(ScanHistoryEntity(imagePath = image.absolutePath))
 
     override suspend fun get(scanId: Long): ScanRecord? = scanDao.getById(scanId)?.toRecord()
+
+    override fun observeAll(): Flow<List<ScanRecord>> =
+        scanDao.observeAll().map { rows -> rows.map { it.toRecord() } }
+
+    override fun observeScanIdsInGarden(): Flow<Set<Long>> =
+        myPlantDao.observeSourceScanIds().map { it.toSet() }
+
+    override suspend fun delete(scanId: Long) {
+        val scan = scanDao.getById(scanId) ?: return
+        scanDao.delete(scan)  // my_plants.sourceScanId về null theo khoá ngoại
+        if (myPlantDao.countByPhotoPath(scan.imagePath) == 0) {
+            withContext(Dispatchers.IO) { File(scan.imagePath).delete() }
+        }
+    }
 
     override suspend fun saveSpecies(scanId: Long, matches: List<SpeciesMatch>) {
         val scan = scanDao.getById(scanId) ?: return

@@ -10,6 +10,7 @@ import com.example.leaflen.data.local.LeafLensDatabase
 import com.example.leaflen.domain.model.LabelScore
 import com.example.leaflen.domain.model.Plant
 import com.example.leaflen.domain.repository.SpeciesMatch
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.Json
 import org.junit.After
@@ -85,5 +86,35 @@ class ScanRepositoryTest {
         assertNull(repo.get(id)!!.speciesError)
         assertEquals("Aloe vera", db.myPlantDao().getById(plantId)!!.scientificName)
         assertEquals(id, db.myPlantDao().getById(plantId)!!.sourceScanId)
+    }
+
+    @Test
+    fun deleteKeepsImageStillUsedByGardenPlant() = runBlocking<Unit> {
+        val id = newScan()
+        val image = File(repo.get(id)!!.imagePath)
+        val plantId = repo.addToGarden(id, "Aloe vera", "Nha đam")
+        assertEquals(setOf(id), repo.observeScanIdsInGarden().first())
+
+        repo.delete(id)
+
+        assertNull(repo.get(id))
+        assertTrue("Ảnh cây trong vườn bị xoá theo lần quét", image.exists())
+        val plant = db.myPlantDao().getById(plantId)!!
+        assertNull(plant.sourceScanId)
+        assertEquals(image.path, plant.photoPath)
+        assertTrue(repo.observeScanIdsInGarden().first().isEmpty())
+        image.delete()
+    }
+
+    @Test
+    fun deleteRemovesImageNobodyUses() = runBlocking {
+        val id = newScan()
+        val image = File(repo.get(id)!!.imagePath)
+        assertEquals(listOf(id), repo.observeAll().first().map { it.id })
+
+        repo.delete(id)
+
+        assertFalse(image.exists())
+        assertTrue(repo.observeAll().first().isEmpty())
     }
 }

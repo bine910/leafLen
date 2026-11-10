@@ -49,6 +49,14 @@ interface MyPlantDao {
     @Query("SELECT COUNT(*) FROM my_plants WHERE sourceScanId = :scanId")
     suspend fun countFromScan(scanId: Long): Int
 
+    /** Các lần quét đã có cây trong vườn (chip "Đã lưu" và bộ lọc ở màn Lịch sử). */
+    @Query("SELECT DISTINCT sourceScanId FROM my_plants WHERE sourceScanId IS NOT NULL")
+    fun observeSourceScanIds(): Flow<List<Long>>
+
+    /** Cây trong vườn dùng chung file ảnh quét; xoá lần quét không được xoá ảnh còn người dùng. */
+    @Query("SELECT COUNT(*) FROM my_plants WHERE photoPath = :path")
+    suspend fun countByPhotoPath(path: String): Int
+
     /** Thử lại lần quét thành công: điền loài cho cây đã lưu tạm từ lần quét đó. Trả về số dòng đã sửa. */
     @Query("UPDATE my_plants SET scientificName = :scientificName WHERE sourceScanId = :scanId AND scientificName IS NULL")
     suspend fun fillPendingSpecies(scanId: Long, scientificName: String): Int

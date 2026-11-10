@@ -5,6 +5,7 @@ import com.example.leaflen.domain.model.DiseaseInfo
 import com.example.leaflen.domain.model.Plant
 import com.example.leaflen.domain.model.PlantHealth
 import com.example.leaflen.domain.model.ScanRecord
+import com.example.leaflen.domain.model.SpeciesLookup
 import com.example.leaflen.domain.repository.ScanRepository
 import com.example.leaflen.domain.repository.SpeciesMatcher
 import kotlinx.coroutines.sync.Mutex
@@ -23,14 +24,17 @@ class ScanDiagnoser @Inject constructor(
     private var modelPlants: List<Plant>? = null
     private var diseases: Map<String, DiseaseInfo>? = null
 
-    data class Result(val scan: ScanRecord, val diagnosis: Diagnosis?)
+    /** @param lookup cascade của loài đang chọn; null khi lần quét không có loài */
+    data class Result(val scan: ScanRecord, val diagnosis: Diagnosis?, val lookup: SpeciesLookup? = null)
 
     /** null khi lần quét đã bị xoá. */
-    suspend fun diagnose(scanId: Long): Result? {
-        val scan = scans.get(scanId) ?: return null
+    suspend fun diagnose(scanId: Long): Result? = scans.get(scanId)?.let { diagnose(it) }
+
+    /** Cho danh sách đã có sẵn bản ghi (Lịch sử): không đọc lại từng dòng. */
+    suspend fun diagnose(scan: ScanRecord): Result {
         val (plants, table) = reference()
         val lookup = DiagnosisPolicy.selectedIndex(scan)?.let { matcher.lookup(scan.species!![it].plant) }
-        return Result(scan, DiagnosisPolicy.diagnoseScan(scan, lookup, plants, table))
+        return Result(scan, DiagnosisPolicy.diagnoseScan(scan, lookup, plants, table), lookup)
     }
 
     private suspend fun reference(): Pair<List<Plant>, Map<String, DiseaseInfo>> = mutex.withLock {

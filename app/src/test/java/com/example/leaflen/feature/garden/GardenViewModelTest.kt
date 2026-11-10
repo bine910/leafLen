@@ -180,6 +180,9 @@ class GardenViewModelTest {
         override suspend fun setConfirmation(scanId: Long, confirmed: Boolean) = Unit
         override suspend fun addToGarden(scanId: Long, scientificName: String?, nickname: String) = 0L
         override suspend fun isInGarden(scanId: Long) = true
+        override fun observeAll() = flowOf(scans.values.toList())
+        override fun observeScanIdsInGarden() = flowOf(scans.keys)
+        override suspend fun delete(scanId: Long) = Unit
     }
 
     private inner class FakeMatcher : SpeciesMatcher {

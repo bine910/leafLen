@@ -86,6 +86,9 @@ class ResultViewModelTest {
             garden += scientificName to nickname; return garden.size.toLong()
         }
         override suspend fun isInGarden(scanId: Long) = garden.isNotEmpty()
+        override fun observeAll(): Flow<List<ScanRecord>> = emptyFlow()
+        override fun observeScanIdsInGarden(): Flow<Set<Long>> = emptyFlow()
+        override suspend fun delete(scanId: Long) = Unit
     }
 
     private class FakePlants(val respond: suspend () -> ApiResult<List<SpeciesMatch>>) : PlantRepository {
@@ -228,6 +231,19 @@ class ResultViewModelTest {
         vm.retry(); advanceUntilIdle()
         assertEquals(2, plants.calls)
         assertTrue((vm.uiState.value as ResultUiState.Ready).species is SpeciesSection.Found)
+    }
+
+    @Test
+    fun `opening with retry from History calls the API once even though an error is stored`() = runTest(dispatcher) {
+        val plants = FakePlants { ApiResult.Success(listOf(match("Aloe vera", 0.9f))) }
+        val stored = newScan(disease = aloeRust).copy(speciesError = ErrorType.NO_NETWORK)
+        val handle = SavedStateHandle(mapOf("scanId" to 7L, ResultViewModel.RETRY_KEY to true))
+        val vm = ResultViewModel(handle, FakeScans(stored), plants, FakeDetector(aloeRust), FakeMatcher())
+        advanceUntilIdle()
+        assertEquals(1, plants.calls)
+        assertTrue((vm.uiState.value as ResultUiState.Ready).species is SpeciesSection.Found)
+        // Cờ đã hạ: khôi phục ViewModel từ cùng handle không tra lại lần nữa
+        assertEquals(false, handle.get<Boolean>(ResultViewModel.RETRY_KEY))
     }
 
     @Test

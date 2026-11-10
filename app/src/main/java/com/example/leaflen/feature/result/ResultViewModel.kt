@@ -33,7 +33,7 @@ import javax.inject.Inject
  */
 @HiltViewModel
 class ResultViewModel @Inject constructor(
-    savedStateHandle: SavedStateHandle,
+    private val savedStateHandle: SavedStateHandle,
     private val scans: ScanRepository,
     private val plants: PlantRepository,
     private val detector: DiseaseDetector,
@@ -56,7 +56,10 @@ class ResultViewModel @Inject constructor(
         viewModelScope.launch {
             modelPlants = matcher.modelPlants()
             diseases = matcher.diseases()
-            analyze(retrySpecies = false)
+            val retry = savedStateHandle.get<Boolean>(RETRY_KEY) == true
+            // Hạ cờ trước khi gọi API: khôi phục tiến trình hay quay lại màn này không tra lại lần nữa
+            if (retry) savedStateHandle[RETRY_KEY] = false
+            analyze(retrySpecies = retry)
         }
     }
 
@@ -146,6 +149,8 @@ class ResultViewModel @Inject constructor(
     companion object {
         /** Quá thời hạn thì sang 05c (planv4 9.31). */
         const val SPECIES_TIMEOUT_MS = 20_000L
+        /** Tham số `retry` của ResultRoute. */
+        const val RETRY_KEY = "retry"
         const val UNKNOWN_NICKNAME = "Cây chưa rõ tên"
         const val ADDED_MESSAGE = "Đã thêm vào vườn"
     }
