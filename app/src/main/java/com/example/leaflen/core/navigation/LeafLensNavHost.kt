@@ -45,8 +45,8 @@ private data class TabItem(
 private val tabs = listOf(
     TabItem(HomeRoute, HomeRoute::class, "Trang chủ", Icons.Default.Home),
     TabItem(GardenRoute, GardenRoute::class, "Vườn", Icons.Default.Spa),
-    TabItem(CatalogRoute, CatalogRoute::class, "Danh mục", Icons.Default.List),
-    TabItem(HistoryRoute, HistoryRoute::class, "Lịch sử", Icons.Default.History)
+    TabItem(HistoryRoute, HistoryRoute::class, "Lịch sử", Icons.Default.History),
+    TabItem(CatalogRoute, CatalogRoute::class, "Danh mục", Icons.Default.List)
 )
 
 @Composable
