@@ -103,10 +103,9 @@ fun LeafLensApp(
         ) {
             composable<HomeRoute> {
                 HomeScreen(
-                    onPlantClick = { name ->
-                        navController.navigate(PlantDetailRoute(name))
-                    },
-                    onScanClick = { navController.navigate(ScanRoute) }
+                    onScan = { navController.navigate(ScanRoute) },
+                    onGarden = { navController.navigateToTab(GardenRoute) },
+                    onPlant = { id -> navController.navigate(GardenPlantRoute(id)) }
                 )
             }
             composable<GardenRoute> {
