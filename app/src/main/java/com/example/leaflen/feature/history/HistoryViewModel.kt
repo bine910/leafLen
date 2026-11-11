@@ -18,7 +18,7 @@ import kotlinx.coroutines.flow.mapLatest
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import java.text.Normalizer
+import com.example.leaflen.core.common.searchKey
 import java.time.Clock
 import java.time.Instant
 import javax.inject.Inject
@@ -124,13 +124,5 @@ class HistoryViewModel @Inject constructor(
     companion object {
         /** Hạn dự phòng, dài hơn hẳn snackbar ngắn (4 giây). */
         const val UNDO_WINDOW_MS = 30_000L
-
-        private val marks = Regex("\\p{Mn}+")
-
-        /** Gõ "luoi ho" vẫn ra "Lưỡi hổ": bỏ dấu, đ → d, chữ thường. */
-        internal fun String.searchKey(): String =
-            Normalizer.normalize(trim().lowercase(), Normalizer.Form.NFD)
-                .replace(marks, "")
-                .replace('đ', 'd')
     }
 }

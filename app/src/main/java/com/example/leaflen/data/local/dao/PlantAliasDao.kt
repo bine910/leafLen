@@ -14,6 +14,10 @@ interface PlantAliasDao {
     @Query("SELECT * FROM plant_aliases WHERE aliasNormalized = :normalized")
     suspend fun getByNormalized(normalized: String): PlantAliasEntity?
 
+    /** Cho ô tìm ở Danh mục: gõ tên cũ (synonym) vẫn ra cây. */
+    @Query("SELECT * FROM plant_aliases")
+    suspend fun getAll(): List<PlantAliasEntity>
+
     @Query("DELETE FROM plant_aliases")
     suspend fun clear()
 }

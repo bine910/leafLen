@@ -13,7 +13,7 @@ import com.example.leaflen.domain.model.SpeciesLookup
 import com.example.leaflen.domain.repository.ScanRepository
 import com.example.leaflen.domain.repository.SpeciesMatch
 import com.example.leaflen.domain.repository.SpeciesMatcher
-import com.example.leaflen.feature.history.HistoryViewModel.Companion.searchKey
+import com.example.leaflen.core.common.searchKey
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow

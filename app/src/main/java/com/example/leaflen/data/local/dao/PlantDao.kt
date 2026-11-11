@@ -25,6 +25,10 @@ interface  PlantDao {
     @Query("SELECT * FROM plants ORDER BY cachedAt DESC")
     fun observeAll(): Flow<List<PlantEntity>>
 
+    /** 65 cây seed cho màn Danh mục; loài chỉ cache từ API không tính. */
+    @Query("SELECT * FROM plants WHERE inputName IS NOT NULL")
+    suspend fun getSeedPlants(): List<PlantEntity>
+
     @Query("SELECT COUNT(*) FROM plants")
     suspend fun count(): Int
 

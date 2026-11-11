@@ -27,6 +27,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.compose.runtime.getValue
+import com.example.leaflen.feature.catalog.CatalogScreen
 import com.example.leaflen.feature.garden.GardenPlantScreen
 import com.example.leaflen.feature.garden.GardenScreen
 import com.example.leaflen.feature.history.HistoryScreen
@@ -130,7 +131,12 @@ fun LeafLensApp(
                     onScan = { navController.navigate(ScanRoute) }
                 )
             }
-            composable<CatalogRoute> { PlaceholderScreen("Danh mục cây") }
+            composable<CatalogRoute> {
+                CatalogScreen(
+                    onPlant = { name -> navController.navigate(PlantDetailRoute(name)) },
+                    onScan = { navController.navigate(ScanRoute) }
+                )
+            }
             composable<OnboardingRoute> { PlaceholderScreen("Onboarding") }
 
             composable<ScanRoute> {

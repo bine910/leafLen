@@ -22,6 +22,10 @@ interface ScanHistoryDao {
     @Query("SELECT * FROM scan_history WHERE id = :id")
     suspend fun getById(id: Long): ScanHistoryEntity?
 
+    /** Loài đang chọn của các lần quét, cho nhóm "Đã quét" ở Danh mục. */
+    @Query("SELECT DISTINCT speciesName FROM scan_history WHERE speciesName IS NOT NULL")
+    fun observeSpeciesNames(): Flow<List<String>>
+
     @Query("SELECT COUNT(*) FROM scan_history")
     fun observeCount(): Flow<Int>
 
