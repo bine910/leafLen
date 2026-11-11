@@ -34,10 +34,19 @@ class SettingsRepositoryImpl @Inject constructor(
         Unit
     }
 
+    // SharedPreferences đã nạp sẵn trong bộ nhớ sau lần đọc đầu: gọi trên main thread lúc dựng Activity được
+    override fun isOnboardingDone(): Boolean = prefs.getBoolean(KEY_ONBOARDING_DONE, false)
+
+    override suspend fun completeOnboarding() = withContext(Dispatchers.IO) {
+        prefs.edit().putBoolean(KEY_ONBOARDING_DONE, true).commit()
+        Unit
+    }
+
     private fun readRegion(): Region =
         prefs.getString(KEY_REGION, null)?.let { name -> Region.entries.firstOrNull { it.name == name } } ?: Region.NORTH
 
     private companion object {
         const val KEY_REGION = "region"
+        const val KEY_ONBOARDING_DONE = "onboarding_done"
     }
 }

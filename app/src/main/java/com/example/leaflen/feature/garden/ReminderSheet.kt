@@ -251,7 +251,7 @@ private fun Section(title: String, content: @Composable () -> Unit) {
 private val SectionLabel = androidx.compose.ui.graphics.Color(0xFF3D4F42)
 
 @Composable
-private fun Choice(label: String, selected: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
+internal fun Choice(label: String, selected: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
     val scheme = MaterialTheme.colorScheme
     val shape = RoundedCornerShape(12.dp)
     Box(

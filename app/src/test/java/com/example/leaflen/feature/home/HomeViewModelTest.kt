@@ -126,6 +126,8 @@ class HomeViewModelTest {
     private class FakeSettings : SettingsRepository {
         override val region = MutableStateFlow(Region.SOUTH)
         override suspend fun setRegion(region: Region) { this.region.value = region }
+        override fun isOnboardingDone() = true
+        override suspend fun completeOnboarding() = Unit
     }
 
     private class FakeGarden(plants: List<GardenPlant>) : GardenRepository {

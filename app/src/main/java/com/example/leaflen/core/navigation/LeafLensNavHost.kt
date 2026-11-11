@@ -33,6 +33,7 @@ import com.example.leaflen.feature.garden.GardenScreen
 import com.example.leaflen.feature.history.HistoryScreen
 import com.example.leaflen.feature.home.HomeScreen
 import com.example.leaflen.feature.notifications.NotificationsScreen
+import com.example.leaflen.feature.onboarding.OnboardingScreen
 import kotlin.reflect.KClass
 import androidx.navigation.NavDestination.Companion.hierarchy
 import com.example.leaflen.feature.plantdetail.PlantDetailScreen
@@ -56,6 +57,7 @@ private val tabs = listOf(
 fun LeafLensApp(
     openPlant: Long? = null,
     onPlantOpened: () -> Unit = {},
+    startOnboarding: Boolean = false,
     navController: NavHostController = rememberNavController()
 ) {
     // Bấm thông báo nhắc tưới: mở thẳng cây đó, nút Back về màn đang đứng (hoặc Trang chủ)
@@ -69,8 +71,9 @@ fun LeafLensApp(
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = backStackEntry?.destination
     // Bottom nav chỉ ở 4 tab; Scan, Kết quả, Chi tiết là màn con toàn trang như thiết kế (planv4 9.33)
-    val onTab = currentDestination == null ||
-            tabs.any { tab -> currentDestination.hierarchy.any { it.hasRoute(tab.routeClass) } }
+    // Chưa dựng xong đồ thị (currentDestination null): khởi đầu ở Onboarding thì đừng nháy bottom nav
+    val onTab = if (currentDestination == null) !startOnboarding
+    else tabs.any { tab -> currentDestination.hierarchy.any { it.hasRoute(tab.routeClass) } }
 
     Scaffold(
         // Chỉ chừa chỗ cho bottom nav; inset thanh hệ thống để từng màn tự lo, để màn camera
@@ -97,7 +100,7 @@ fun LeafLensApp(
 
         NavHost(
             navController = navController,
-            startDestination = HomeRoute,
+            startDestination = if (startOnboarding) OnboardingRoute else HomeRoute,
             // consumeWindowInsets: Scaffold riêng của từng màn không cộng thêm inset thanh hệ thống lần nữa
             modifier = Modifier
                 .padding(innerPadding)
@@ -137,7 +140,13 @@ fun LeafLensApp(
                     onScan = { navController.navigate(ScanRoute) }
                 )
             }
-            composable<OnboardingRoute> { PlaceholderScreen("Onboarding") }
+            composable<OnboardingRoute> {
+                OnboardingScreen(
+                    onDone = {
+                        navController.navigate(HomeRoute) { popUpTo<OnboardingRoute> { inclusive = true } }
+                    }
+                )
+            }
 
             composable<ScanRoute> {
                 ScanScreen(

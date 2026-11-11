@@ -13,10 +13,14 @@ import androidx.compose.runtime.setValue
 import com.example.leaflen.ui.theme.LeafLenTheme
 import dagger.hilt.android.AndroidEntryPoint
 import com.example.leaflen.core.navigation.LeafLensApp
+import com.example.leaflen.domain.repository.SettingsRepository
+import javax.inject.Inject
 
 
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
+
+    @Inject lateinit var settings: SettingsRepository
 
     /** Cây cần mở khi bấm thông báo nhắc tưới; màn đã mở xong thì đặt về null. */
     private var openPlant by mutableStateOf<Long?>(null)
@@ -30,9 +34,11 @@ class MainActivity : ComponentActivity() {
             statusBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT),
             navigationBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
         )
+        // Mở từ thông báo nhắc tưới thì vào thẳng cây, không chặn bằng Onboarding
+        val startOnboarding = !settings.isOnboardingDone() && openPlant == null
         setContent {
             LeafLenTheme {
-                LeafLensApp(openPlant = openPlant, onPlantOpened = { openPlant = null })
+                LeafLensApp(openPlant = openPlant, onPlantOpened = { openPlant = null }, startOnboarding = startOnboarding)
             }
         }
     }
