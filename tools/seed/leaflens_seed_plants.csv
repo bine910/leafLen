@@ -1,0 +1,66 @@
+nhom,ten_viet,ten_khoa_hoc,model_prefix,coverage,ghi_chu
+model,Nha đam (lô hội),Aloe vera,aloe,full,"5 lớp; chỉ số test lạc quan do augmented lọt vào test set"
+model,Xương rồng tai thỏ,Opuntia ficus-indica,cactus,full,"GATE Ở CẤP CHI Opuntia — không phải họ Cactaceae"
+model,Trầu bà,Epipremnum aureum,money_plant,full,"Alias: Scindapsus aureus, Pothos aureus. Có độc (calcium oxalate)"
+model,Lưỡi hổ,Dracaena trifasciata,snake_plant,full,"GATE CẤP LOÀI. Alias bắt buộc: Sansevieria trifasciata"
+model,Cỏ lan chi (cây mẫu tử),Chlorophytum comosum,spider_plant,full,"Không độc với mèo — điểm cộng cho người nuôi thú cưng"
+model,Táo tây,Malus domestica,apple,full,
+model,Việt quất,Vaccinium corymbosum,blueberry,healthy_only,"CHỈ hiển thị câu phạm vi — không được nói khoẻ mạnh"
+model,Anh đào,Prunus avium,cherry_including_sour,full,
+model,Ngô (bắp),Zea mays,corn_maize,full,
+model,Nho,Vitis vinifera,grape,full,
+model,Cam,Citrus sinensis,orange,disease_only,"CHỈ hiển thị câu phạm vi — greening là bệnh phải chặt cây, không được kết luận"
+model,Đào,Prunus persica,peach,full,
+model,Ớt chuông,Capsicum annuum,pepper_bell,full,"C. annuum gồm nhiều giống ớt — gate theo loài sẽ cho qua cả ớt cay"
+model,Khoai tây,Solanum tuberosum,potato,full,
+model,Mâm xôi,Rubus idaeus,raspberry,healthy_only,"CHỈ hiển thị câu phạm vi"
+model,Đậu tương (đậu nành),Glycine max,soybean,healthy_only,"CHỈ hiển thị câu phạm vi"
+model,Bí,Cucurbita pepo,squash,disease_only,"CHỈ hiển thị câu phạm vi"
+model,Dâu tây,Fragaria x ananassa,strawberry,full,"Tên lai có dấu × — script phải normalize"
+model,Cà chua,Solanum lycopersicum,tomato,full,"10 lớp — loài được phủ tốt nhất"
+indoor,Vạn niên thanh,Dieffenbachia seguine,,,"Có độc mạnh (calcium oxalate) — ưu tiên nội dung độc tính. KIỂM: tên Việt này có nơi dùng cho Aglaonema"
+indoor,Phú quý (Aglaonema),Aglaonema commutatum,,,"Có độc. Nhiều cultivar — Pl@ntNet có thể chỉ trả tới cấp chi"
+indoor,Lan ý (bạch môn),Spathiphyllum wallisii,,,Có độc
+indoor,Kim tiền,Zamioculcas zamiifolia,,,Có độc
+indoor,Kim ngân,Pachira aquatica,,,"Hay bị gọi nhầm là money plant trong tiếng Anh"
+indoor,Cau tiểu trâm,Chamaedorea elegans,,,Không độc với thú cưng
+indoor,Trúc mây,Rhapis excelsa,,,Không độc với thú cưng
+indoor,Trầu bà đế vương,Philodendron erubescens,,,Có độc
+indoor,Trầu bà lá xẻ (Monstera),Monstera deliciosa,,,Có độc
+indoor,Bàng Singapore,Ficus lyrata,,,Nhựa gây kích ứng
+indoor,Cao su,Ficus elastica,,,Nhựa gây kích ứng
+indoor,Si (sanh),Ficus benjamina,,,"Chi Ficus có 3 mục — kiểm fallback cấp chi"
+indoor,Ngũ gia bì,Schefflera arboricola,,,Có độc
+indoor,Đuôi công,Calathea makoyana,,,Không độc
+indoor,Dương xỉ Boston,Nephrolepis exaltata,,,Không độc
+indoor,Thường xuân,Hedera helix,,,Có độc
+indoor,Sen đá nâu,Echeveria elegans,,,"Pl@ntNet yếu với sen đá qua lá — có thể chỉ ra cấp chi. KIỂM tên thương mại"
+indoor,Sen đá chuỗi ngọc,Sedum morganianum,,,
+indoor,Phát tài (thiết mộc lan),Dracaena fragrans,,,"CÙNG CHI với lưỡi hổ — xem cảnh báo Dracaena"
+indoor,Phát lộc (trúc phú quý),Dracaena sanderiana,,,"CÙNG CHI với lưỡi hổ — xem cảnh báo Dracaena"
+indoor,Hồng môn,Anthurium andraeanum,,,Có độc
+indoor,Càng cua lá tròn,Peperomia obtusifolia,,,Không độc
+indoor,Trầu bà sữa (tróc bạc),Scindapsus pictus,,,"Khác loài với trầu bà — đừng gộp"
+indoor,Lan quân tử,Clivia miniata,,,Có độc
+indoor,Trường sinh (lá bỏng),Kalanchoe blossfeldiana,,,"Glycoside tim — độc hơn phần lớn cây cảnh"
+balcony,Hoa giấy,Bougainvillea spectabilis,,,
+balcony,Sứ Thái (sứ sa mạc),Adenium obesum,,,Nhựa rất độc
+balcony,Nguyệt quế,Murraya paniculata,,,
+balcony,Hoa hồng,Rosa chinensis,,,
+balcony,Lan hồ điệp,Phalaenopsis amabilis,,,Pl@ntNet nhận qua hoa tốt hơn qua lá
+balcony,Dạ yến thảo,Petunia x hybrida,,,Tên lai có dấu × — script phải normalize
+balcony,Mẫu đơn ta (bông trang),Ixora coccinea,,,
+balcony,Dâm bụt,Hibiscus rosa-sinensis,,,
+balcony,Mai vàng,Ochna integerrima,,,Đặc trưng VN — kiểm Pl@ntNet có nhận không
+balcony,Quất (tắc),Citrus japonica,,,"KHÁC LOÀI với lớp orange (C. sinensis) — coverage rỗng, không chẩn bệnh"
+balcony,Mười giờ,Portulaca grandiflora,,,
+balcony,Hướng dương,Helianthus annuus,,,
+herb,Húng quế,Ocimum basilicum,,,
+herb,Bạc hà,Mentha arvensis,,,"KIỂM: bạc hà ở VN đôi khi chỉ cây dọc mùng, khác hẳn"
+herb,Tía tô,Perilla frutescens,,,
+herb,Rau mùi (ngò),Coriandrum sativum,,,
+herb,Hành lá,Allium fistulosum,,,"Chi Allium — độc với chó mèo, phá huỷ hồng cầu"
+herb,Rau muống,Ipomoea aquatica,,,
+herb,Xà lách,Lactuca sativa,,,
+herb,Ớt hiểm,Capsicum frutescens,,,"Khác loài với ớt chuông (C. annuum) — coverage rỗng"
+herb,Sả,Cymbopogon citratus,,,Tinh dầu độc với mèo

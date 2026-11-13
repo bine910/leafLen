@@ -1,0 +1,7190 @@
+[
+  {
+    "alias": "Aloe barbadensis",
+    "alias_normalized": "aloe barbadensis",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe chinensis",
+    "alias_normalized": "aloe chinensis",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe elongata",
+    "alias_normalized": "aloe elongata",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe flava",
+    "alias_normalized": "aloe flava",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe humilis",
+    "alias_normalized": "aloe humilis",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe indica",
+    "alias_normalized": "aloe indica",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe lanzae",
+    "alias_normalized": "aloe lanzae",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe maculata",
+    "alias_normalized": "aloe maculata",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe rubescens",
+    "alias_normalized": "aloe rubescens",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe variegata",
+    "alias_normalized": "aloe variegata",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe vulgaris",
+    "alias_normalized": "aloe vulgaris",
+    "canonical_gbif_id": 2777724,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cactus chinensis",
+    "alias_normalized": "cactus chinensis",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cactus decumanus",
+    "alias_normalized": "cactus decumanus",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cactus ficus",
+    "alias_normalized": "cactus ficus",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cactus ficus-indica",
+    "alias_normalized": "cactus ficus-indica",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cactus opuntia",
+    "alias_normalized": "cactus opuntia",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia apurimacensis",
+    "alias_normalized": "opuntia apurimacensis",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia arcei",
+    "alias_normalized": "opuntia arcei",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia castillae",
+    "alias_normalized": "opuntia castillae",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia chinensis",
+    "alias_normalized": "opuntia chinensis",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia cordobensis",
+    "alias_normalized": "opuntia cordobensis",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia cordodensis",
+    "alias_normalized": "opuntia cordodensis",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia fusicaulis",
+    "alias_normalized": "opuntia fusicaulis",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia incarnadilla",
+    "alias_normalized": "opuntia incarnadilla",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia joconostle",
+    "alias_normalized": "opuntia joconostle",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia labouretiana",
+    "alias_normalized": "opuntia labouretiana",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia leiascheinvariana",
+    "alias_normalized": "opuntia leiascheinvariana",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia leucostata",
+    "alias_normalized": "opuntia leucostata",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia leucosticta",
+    "alias_normalized": "opuntia leucosticta",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia maxima",
+    "alias_normalized": "opuntia maxima",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia megacantha",
+    "alias_normalized": "opuntia megacantha",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia mexicana",
+    "alias_normalized": "opuntia mexicana",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia obovata",
+    "alias_normalized": "opuntia obovata",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia opuntia",
+    "alias_normalized": "opuntia opuntia",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia paraguayensis",
+    "alias_normalized": "opuntia paraguayensis",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia tribuloides",
+    "alias_normalized": "opuntia tribuloides",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia tuna-blanca",
+    "alias_normalized": "opuntia tuna-blanca",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia undosa",
+    "alias_normalized": "opuntia undosa",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Opuntia undulata",
+    "alias_normalized": "opuntia undulata",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Platyopuntia apurimacensis",
+    "alias_normalized": "platyopuntia apurimacensis",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Platyopuntia cordobensis",
+    "alias_normalized": "platyopuntia cordobensis",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Platyopuntia ficus-indica",
+    "alias_normalized": "platyopuntia ficus-indica",
+    "canonical_gbif_id": 5384064,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Epipremnum mooreense",
+    "alias_normalized": "epipremnum mooreense",
+    "canonical_gbif_id": 2868323,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pothos aureus",
+    "alias_normalized": "pothos aureus",
+    "canonical_gbif_id": 2868323,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rhaphidophora aurea",
+    "alias_normalized": "rhaphidophora aurea",
+    "canonical_gbif_id": 2868323,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Scindapsus aureus",
+    "alias_normalized": "scindapsus aureus",
+    "canonical_gbif_id": 2868323,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sansevieria laurentii",
+    "alias_normalized": "sansevieria laurentii",
+    "canonical_gbif_id": 11041822,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sansevieria trifasciata",
+    "alias_normalized": "sansevieria trifasciata",
+    "canonical_gbif_id": 11041822,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Anthericum comosum",
+    "alias_normalized": "anthericum comosum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Anthericum longituberosum",
+    "alias_normalized": "anthericum longituberosum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Anthericum picturatum",
+    "alias_normalized": "anthericum picturatum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Anthericum sternbergianum",
+    "alias_normalized": "anthericum sternbergianum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Anthericum vallis-trappii",
+    "alias_normalized": "anthericum vallis-trappii",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Anthericum variegatum",
+    "alias_normalized": "anthericum variegatum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Anthericum vittatum",
+    "alias_normalized": "anthericum vittatum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Anthericum williamsii",
+    "alias_normalized": "anthericum williamsii",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Caesia comosa",
+    "alias_normalized": "caesia comosa",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum brevipes",
+    "alias_normalized": "chlorophytum brevipes",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum bukobense",
+    "alias_normalized": "chlorophytum bukobense",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum burchellii",
+    "alias_normalized": "chlorophytum burchellii",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum delagoense",
+    "alias_normalized": "chlorophytum delagoense",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum elatulum",
+    "alias_normalized": "chlorophytum elatulum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum elgonense",
+    "alias_normalized": "chlorophytum elgonense",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum gazense",
+    "alias_normalized": "chlorophytum gazense",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum glaucidulum",
+    "alias_normalized": "chlorophytum glaucidulum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum inopinum",
+    "alias_normalized": "chlorophytum inopinum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum kirkii",
+    "alias_normalized": "chlorophytum kirkii",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum limurense",
+    "alias_normalized": "chlorophytum limurense",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum longum",
+    "alias_normalized": "chlorophytum longum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum magnum",
+    "alias_normalized": "chlorophytum magnum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum miserum",
+    "alias_normalized": "chlorophytum miserum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum nemorosum",
+    "alias_normalized": "chlorophytum nemorosum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum paludicola",
+    "alias_normalized": "chlorophytum paludicola",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum ramiferum",
+    "alias_normalized": "chlorophytum ramiferum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum rugosum",
+    "alias_normalized": "chlorophytum rugosum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum sternbergianum",
+    "alias_normalized": "chlorophytum sternbergianum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum turritum",
+    "alias_normalized": "chlorophytum turritum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chlorophytum usambarense",
+    "alias_normalized": "chlorophytum usambarense",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cordyline vivipara",
+    "alias_normalized": "cordyline vivipara",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hartwegia comosa",
+    "alias_normalized": "hartwegia comosa",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hollia comosa",
+    "alias_normalized": "hollia comosa",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Narthecium sarmentosum",
+    "alias_normalized": "narthecium sarmentosum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Phalangium comosum",
+    "alias_normalized": "phalangium comosum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Phalangium viviparum",
+    "alias_normalized": "phalangium viviparum",
+    "canonical_gbif_id": 2774846,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus anetica",
+    "alias_normalized": "malus anetica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus anisophylla",
+    "alias_normalized": "malus anisophylla",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus apetala",
+    "alias_normalized": "malus apetala",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus astracanica",
+    "alias_normalized": "malus astracanica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus batavica",
+    "alias_normalized": "malus batavica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus calvilla",
+    "alias_normalized": "malus calvilla",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus caspiriensis",
+    "alias_normalized": "malus caspiriensis",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus chitralensis",
+    "alias_normalized": "malus chitralensis",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus columbella",
+    "alias_normalized": "malus columbella",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus communis",
+    "alias_normalized": "malus communis",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus cylindracea",
+    "alias_normalized": "malus cylindracea",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus dioica",
+    "alias_normalized": "malus dioica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus dolichomorpha",
+    "alias_normalized": "malus dolichomorpha",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus emetica",
+    "alias_normalized": "malus emetica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus fontanesiana",
+    "alias_normalized": "malus fontanesiana",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus frutescens",
+    "alias_normalized": "malus frutescens",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus glabra",
+    "alias_normalized": "malus glabra",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus heterophylla",
+    "alias_normalized": "malus heterophylla",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus hissarica",
+    "alias_normalized": "malus hissarica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus hortensis",
+    "alias_normalized": "malus hortensis",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus jarmolenkoi",
+    "alias_normalized": "malus jarmolenkoi",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus juzepczukii",
+    "alias_normalized": "malus juzepczukii",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus kirghisorum",
+    "alias_normalized": "malus kirghisorum",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus kudrjaschevii",
+    "alias_normalized": "malus kudrjaschevii",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus linczevskii",
+    "alias_normalized": "malus linczevskii",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus livida",
+    "alias_normalized": "malus livida",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus malus",
+    "alias_normalized": "malus malus",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus medwietzkyana",
+    "alias_normalized": "malus medwietzkyana",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus niedzwetzkyana",
+    "alias_normalized": "malus niedzwetzkyana",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus paradisiaca",
+    "alias_normalized": "malus paradisiaca",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus parasomila",
+    "alias_normalized": "malus parasomila",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus passipoma",
+    "alias_normalized": "malus passipoma",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus persicifolia",
+    "alias_normalized": "malus persicifolia",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus praecox",
+    "alias_normalized": "malus praecox",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus prasomila",
+    "alias_normalized": "malus prasomila",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus prosomila",
+    "alias_normalized": "malus prosomila",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus pumila",
+    "alias_normalized": "malus pumila",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus rambura",
+    "alias_normalized": "malus rambura",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus santonum",
+    "alias_normalized": "malus santonum",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus sativa",
+    "alias_normalized": "malus sativa",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus schischkinii",
+    "alias_normalized": "malus schischkinii",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus sieversii",
+    "alias_normalized": "malus sieversii",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus spumosa",
+    "alias_normalized": "malus spumosa",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus sylvestris",
+    "alias_normalized": "malus sylvestris",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus tatarica",
+    "alias_normalized": "malus tatarica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus tianschanica",
+    "alias_normalized": "malus tianschanica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus turbinioides",
+    "alias_normalized": "malus turbinioides",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus turbinoides",
+    "alias_normalized": "malus turbinoides",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus turkmenonum",
+    "alias_normalized": "malus turkmenonum",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus umbellata",
+    "alias_normalized": "malus umbellata",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus upsalensis",
+    "alias_normalized": "malus upsalensis",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus violacea",
+    "alias_normalized": "malus violacea",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus viridis",
+    "alias_normalized": "malus viridis",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Malus xdomestica",
+    "alias_normalized": "malus xdomestica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pirus malus",
+    "alias_normalized": "pirus malus",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrenia malus",
+    "alias_normalized": "pyrenia malus",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus apetala",
+    "alias_normalized": "pyrus apetala",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus apiosa",
+    "alias_normalized": "pyrus apiosa",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus armeniacifolia",
+    "alias_normalized": "pyrus armeniacifolia",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus astracanica",
+    "alias_normalized": "pyrus astracanica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus castanea",
+    "alias_normalized": "pyrus castanea",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus cavillea",
+    "alias_normalized": "pyrus cavillea",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus cestiana",
+    "alias_normalized": "pyrus cestiana",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus chitralensis",
+    "alias_normalized": "pyrus chitralensis",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus dioica",
+    "alias_normalized": "pyrus dioica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus divisa",
+    "alias_normalized": "pyrus divisa",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus epirotica",
+    "alias_normalized": "pyrus epirotica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus eryostyla",
+    "alias_normalized": "pyrus eryostyla",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus fontanesia",
+    "alias_normalized": "pyrus fontanesia",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus fontanesiana",
+    "alias_normalized": "pyrus fontanesiana",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus kirghisorum",
+    "alias_normalized": "pyrus kirghisorum",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus malus",
+    "alias_normalized": "pyrus malus",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus niedzwetzkyana",
+    "alias_normalized": "pyrus niedzwetzkyana",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus oriostyla",
+    "alias_normalized": "pyrus oriostyla",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus paradisiaca",
+    "alias_normalized": "pyrus paradisiaca",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus paris",
+    "alias_normalized": "pyrus paris",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus pollveria",
+    "alias_normalized": "pyrus pollveria",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus praecox",
+    "alias_normalized": "pyrus praecox",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus prasomila",
+    "alias_normalized": "pyrus prasomila",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus pulverulenta",
+    "alias_normalized": "pyrus pulverulenta",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus pumila",
+    "alias_normalized": "pyrus pumila",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus rubelliana",
+    "alias_normalized": "pyrus rubelliana",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus saxatilis",
+    "alias_normalized": "pyrus saxatilis",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus sieversii",
+    "alias_normalized": "pyrus sieversii",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus songarica",
+    "alias_normalized": "pyrus songarica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus songorica",
+    "alias_normalized": "pyrus songorica",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pyrus upsaliensis",
+    "alias_normalized": "pyrus upsaliensis",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sorbus malus",
+    "alias_normalized": "sorbus malus",
+    "canonical_gbif_id": 3001244,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cyanococcus amoenus",
+    "alias_normalized": "cyanococcus amoenus",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cyanococcus atrococcus",
+    "alias_normalized": "cyanococcus atrococcus",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cyanococcus corymbosus",
+    "alias_normalized": "cyanococcus corymbosus",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cyanococcus cuthbertii",
+    "alias_normalized": "cyanococcus cuthbertii",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cyanococcus elliottii",
+    "alias_normalized": "cyanococcus elliottii",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cyanococcus fuscatus",
+    "alias_normalized": "cyanococcus fuscatus",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cyanococcus holophyllus",
+    "alias_normalized": "cyanococcus holophyllus",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cyanococcus simulatus",
+    "alias_normalized": "cyanococcus simulatus",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cyanococcus virgatus",
+    "alias_normalized": "cyanococcus virgatus",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polycodium arcuatum",
+    "alias_normalized": "polycodium arcuatum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polycodium sericeum",
+    "alias_normalized": "polycodium sericeum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium albiflorum",
+    "alias_normalized": "vaccinium albiflorum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium amoemum",
+    "alias_normalized": "vaccinium amoemum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium amoenum",
+    "alias_normalized": "vaccinium amoenum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium arcuatum",
+    "alias_normalized": "vaccinium arcuatum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium arkansanum",
+    "alias_normalized": "vaccinium arkansanum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium ashei",
+    "alias_normalized": "vaccinium ashei",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium atrococcum",
+    "alias_normalized": "vaccinium atrococcum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium australe",
+    "alias_normalized": "vaccinium australe",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium constablaei",
+    "alias_normalized": "vaccinium constablaei",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium cuthbertii",
+    "alias_normalized": "vaccinium cuthbertii",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium disocarpum",
+    "alias_normalized": "vaccinium disocarpum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium disomorphum",
+    "alias_normalized": "vaccinium disomorphum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium elliottii",
+    "alias_normalized": "vaccinium elliottii",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium elongatum",
+    "alias_normalized": "vaccinium elongatum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium formosum",
+    "alias_normalized": "vaccinium formosum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium fuscatum",
+    "alias_normalized": "vaccinium fuscatum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium galezans",
+    "alias_normalized": "vaccinium galezans",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium galiformis",
+    "alias_normalized": "vaccinium galiformis",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium grandiflorum",
+    "alias_normalized": "vaccinium grandiflorum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium holophyllum",
+    "alias_normalized": "vaccinium holophyllum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium latifolium",
+    "alias_normalized": "vaccinium latifolium",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium marylandicum",
+    "alias_normalized": "vaccinium marylandicum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium myrtilloides",
+    "alias_normalized": "vaccinium myrtilloides",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium parviflorum",
+    "alias_normalized": "vaccinium parviflorum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium sericeum",
+    "alias_normalized": "vaccinium sericeum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium simulatum",
+    "alias_normalized": "vaccinium simulatum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium vicinum",
+    "alias_normalized": "vaccinium vicinum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium virgatum",
+    "alias_normalized": "vaccinium virgatum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vaccinium marianum",
+    "alias_normalized": "vaccinium marianum",
+    "canonical_gbif_id": 2882849,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus actiana",
+    "alias_normalized": "cerasus actiana",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus anglica",
+    "alias_normalized": "cerasus anglica",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus arduennensis",
+    "alias_normalized": "cerasus arduennensis",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus avicularis",
+    "alias_normalized": "cerasus avicularis",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus avium",
+    "alias_normalized": "cerasus avium",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus bigarella",
+    "alias_normalized": "cerasus bigarella",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus cerasus",
+    "alias_normalized": "cerasus cerasus",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus decumana",
+    "alias_normalized": "cerasus decumana",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus dulcis",
+    "alias_normalized": "cerasus dulcis",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus duracina",
+    "alias_normalized": "cerasus duracina",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus heaumiana",
+    "alias_normalized": "cerasus heaumiana",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus hortensis",
+    "alias_normalized": "cerasus hortensis",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus iuliana",
+    "alias_normalized": "cerasus iuliana",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus juliana",
+    "alias_normalized": "cerasus juliana",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus nigra",
+    "alias_normalized": "cerasus nigra",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus nigricans",
+    "alias_normalized": "cerasus nigricans",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus pallida",
+    "alias_normalized": "cerasus pallida",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus regalis",
+    "alias_normalized": "cerasus regalis",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus rubicunda",
+    "alias_normalized": "cerasus rubicunda",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus sativa",
+    "alias_normalized": "cerasus sativa",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus silvestris",
+    "alias_normalized": "cerasus silvestris",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus sylvestris",
+    "alias_normalized": "cerasus sylvestris",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus tenera",
+    "alias_normalized": "cerasus tenera",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cerasus varia",
+    "alias_normalized": "cerasus varia",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Druparia avium",
+    "alias_normalized": "druparia avium",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus bigarella",
+    "alias_normalized": "prunus bigarella",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus dulcis",
+    "alias_normalized": "prunus dulcis",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus duracina",
+    "alias_normalized": "prunus duracina",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus iuliana",
+    "alias_normalized": "prunus iuliana",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus juliana",
+    "alias_normalized": "prunus juliana",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus nigricans",
+    "alias_normalized": "prunus nigricans",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus rubicunda",
+    "alias_normalized": "prunus rubicunda",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus rubra",
+    "alias_normalized": "prunus rubra",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus varia",
+    "alias_normalized": "prunus varia",
+    "canonical_gbif_id": 3020791,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mays americana",
+    "alias_normalized": "mays americana",
+    "canonical_gbif_id": 5290052,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mays zea",
+    "alias_normalized": "mays zea",
+    "canonical_gbif_id": 5290052,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mayzea cerealis",
+    "alias_normalized": "mayzea cerealis",
+    "canonical_gbif_id": 5290052,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Thalysia mays",
+    "alias_normalized": "thalysia mays",
+    "canonical_gbif_id": 5290052,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Zea amylesaccharata",
+    "alias_normalized": "zea amylesaccharata",
+    "canonical_gbif_id": 5290052,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Zea gigantea",
+    "alias_normalized": "zea gigantea",
+    "canonical_gbif_id": 5290052,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Zea japonica",
+    "alias_normalized": "zea japonica",
+    "canonical_gbif_id": 5290052,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Zea maiz",
+    "alias_normalized": "zea maiz",
+    "canonical_gbif_id": 5290052,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Zea segetalis",
+    "alias_normalized": "zea segetalis",
+    "canonical_gbif_id": 5290052,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cissus vinifera",
+    "alias_normalized": "cissus vinifera",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Maerklinia viridis",
+    "alias_normalized": "maerklinia viridis",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Noachia macrophylla",
+    "alias_normalized": "noachia macrophylla",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Palatina dichotoma",
+    "alias_normalized": "palatina dichotoma",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Palatina dissecta",
+    "alias_normalized": "palatina dissecta",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Palatina macrocarpa",
+    "alias_normalized": "palatina macrocarpa",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Palatina oblonga",
+    "alias_normalized": "palatina oblonga",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Palatina septemloba",
+    "alias_normalized": "palatina septemloba",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Palatina sinuata",
+    "alias_normalized": "palatina sinuata",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Palatina tilicefolia",
+    "alias_normalized": "palatina tilicefolia",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Palatina wisilocensis",
+    "alias_normalized": "palatina wisilocensis",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Schamsia ligustrica",
+    "alias_normalized": "schamsia ligustrica",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sickleria brevicirrhata",
+    "alias_normalized": "sickleria brevicirrhata",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Thalesia rubrivenia",
+    "alias_normalized": "thalesia rubrivenia",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Tyrtamia revoluta",
+    "alias_normalized": "tyrtamia revoluta",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis apiana",
+    "alias_normalized": "vitis apiana",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis apiifolia",
+    "alias_normalized": "vitis apiifolia",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis apyrena",
+    "alias_normalized": "vitis apyrena",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis cebennensis",
+    "alias_normalized": "vitis cebennensis",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis corinthiaca",
+    "alias_normalized": "vitis corinthiaca",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis cylindrica",
+    "alias_normalized": "vitis cylindrica",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis densiflora",
+    "alias_normalized": "vitis densiflora",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis farinosa",
+    "alias_normalized": "vitis farinosa",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis guilelmi",
+    "alias_normalized": "vitis guilelmi",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis isabella",
+    "alias_normalized": "vitis isabella",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis labrusca",
+    "alias_normalized": "vitis labrusca",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis laciniosa",
+    "alias_normalized": "vitis laciniosa",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis laxiflora",
+    "alias_normalized": "vitis laxiflora",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis mediterranea",
+    "alias_normalized": "vitis mediterranea",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis mensarum",
+    "alias_normalized": "vitis mensarum",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis moschata",
+    "alias_normalized": "vitis moschata",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis praecox",
+    "alias_normalized": "vitis praecox",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis saccharina",
+    "alias_normalized": "vitis saccharina",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis silvestris",
+    "alias_normalized": "vitis silvestris",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis sinuosa",
+    "alias_normalized": "vitis sinuosa",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis subacerifolia",
+    "alias_normalized": "vitis subacerifolia",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis succinea",
+    "alias_normalized": "vitis succinea",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis tinctoria",
+    "alias_normalized": "vitis tinctoria",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis trichophylla",
+    "alias_normalized": "vitis trichophylla",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis turbinata",
+    "alias_normalized": "vitis turbinata",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis virgiliana",
+    "alias_normalized": "vitis virgiliana",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vitis kozmae",
+    "alias_normalized": "vitis kozmae",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Zaehringia nobilis",
+    "alias_normalized": "zaehringia nobilis",
+    "canonical_gbif_id": 5372392,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus sinensis",
+    "alias_normalized": "citrus sinensis",
+    "canonical_gbif_id": 8077391,
+    "source": "input_name"
+  },
+  {
+    "alias": "Aurantium citrum",
+    "alias_normalized": "aurantium citrum",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium acre",
+    "alias_normalized": "aurantium acre",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium bigarella",
+    "alias_normalized": "aurantium bigarella",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium corniculatum",
+    "alias_normalized": "aurantium corniculatum",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium coronatum",
+    "alias_normalized": "aurantium coronatum",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium distortum",
+    "alias_normalized": "aurantium distortum",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium humile",
+    "alias_normalized": "aurantium humile",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium myrtifolium",
+    "alias_normalized": "aurantium myrtifolium",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium orientale",
+    "alias_normalized": "aurantium orientale",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium silvestre",
+    "alias_normalized": "aurantium silvestre",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium sinense",
+    "alias_normalized": "aurantium sinense",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium variegatum",
+    "alias_normalized": "aurantium variegatum",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aurantium vulgare",
+    "alias_normalized": "aurantium vulgare",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus bigaradia",
+    "alias_normalized": "citrus bigaradia",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus madraspatana",
+    "alias_normalized": "citrus madraspatana",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus taragayo",
+    "alias_normalized": "citrus taragayo",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus tardiva",
+    "alias_normalized": "citrus tardiva",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus xparadisi",
+    "alias_normalized": "citrus xparadisi",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus amara",
+    "alias_normalized": "citrus amara",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus ampullacea",
+    "alias_normalized": "citrus ampullacea",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus anonyma",
+    "alias_normalized": "citrus anonyma",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus asahikan",
+    "alias_normalized": "citrus asahikan",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus benikoji",
+    "alias_normalized": "citrus benikoji",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus calot",
+    "alias_normalized": "citrus calot",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus canaliculata",
+    "alias_normalized": "citrus canaliculata",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus changshan-huyou",
+    "alias_normalized": "citrus changshan-huyou",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus chrysocarpa",
+    "alias_normalized": "citrus chrysocarpa",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus clementina",
+    "alias_normalized": "citrus clementina",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus communis",
+    "alias_normalized": "citrus communis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus crenatifolia",
+    "alias_normalized": "citrus crenatifolia",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus daidai",
+    "alias_normalized": "citrus daidai",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus deliciosa",
+    "alias_normalized": "citrus deliciosa",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus dulcimedulla",
+    "alias_normalized": "citrus dulcimedulla",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus dulcis",
+    "alias_normalized": "citrus dulcis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus erythrosa",
+    "alias_normalized": "citrus erythrosa",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus florida",
+    "alias_normalized": "citrus florida",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus funadoko",
+    "alias_normalized": "citrus funadoko",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus fusca",
+    "alias_normalized": "citrus fusca",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus glaberrima",
+    "alias_normalized": "citrus glaberrima",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus humilis",
+    "alias_normalized": "citrus humilis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus intermedia",
+    "alias_normalized": "citrus intermedia",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus iwaikan",
+    "alias_normalized": "citrus iwaikan",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus iyo",
+    "alias_normalized": "citrus iyo",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus karna",
+    "alias_normalized": "citrus karna",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus keraji",
+    "alias_normalized": "citrus keraji",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus kotokan",
+    "alias_normalized": "citrus kotokan",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus leiocarpa",
+    "alias_normalized": "citrus leiocarpa",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus lycopersiciformis",
+    "alias_normalized": "citrus lycopersiciformis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus maderaspatana",
+    "alias_normalized": "citrus maderaspatana",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus medioglobosa",
+    "alias_normalized": "citrus medioglobosa",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus mitsuharu",
+    "alias_normalized": "citrus mitsuharu",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus myrtifolia",
+    "alias_normalized": "citrus myrtifolia",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus nana",
+    "alias_normalized": "citrus nana",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus natsudaidai",
+    "alias_normalized": "citrus natsudaidai",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus nobilis",
+    "alias_normalized": "citrus nobilis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus omikanto",
+    "alias_normalized": "citrus omikanto",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus oto",
+    "alias_normalized": "citrus oto",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus panuban",
+    "alias_normalized": "citrus panuban",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus papillaris",
+    "alias_normalized": "citrus papillaris",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus paradisi",
+    "alias_normalized": "citrus paradisi",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus pomelana",
+    "alias_normalized": "citrus pomelana",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus poonensis",
+    "alias_normalized": "citrus poonensis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus pseudograndis",
+    "alias_normalized": "citrus pseudograndis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus pseudogulgul",
+    "alias_normalized": "citrus pseudogulgul",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus pseudoparadisi",
+    "alias_normalized": "citrus pseudoparadisi",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus pumila",
+    "alias_normalized": "citrus pumila",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus racemosa",
+    "alias_normalized": "citrus racemosa",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus reshni",
+    "alias_normalized": "citrus reshni",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus rokugatsu",
+    "alias_normalized": "citrus rokugatsu",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus rumphii",
+    "alias_normalized": "citrus rumphii",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus sinograndis",
+    "alias_normalized": "citrus sinograndis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus subcompressa",
+    "alias_normalized": "citrus subcompressa",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus succosa",
+    "alias_normalized": "citrus succosa",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus suhuiensis",
+    "alias_normalized": "citrus suhuiensis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus sulcata",
+    "alias_normalized": "citrus sulcata",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus taiwanica",
+    "alias_normalized": "citrus taiwanica",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus tangelo",
+    "alias_normalized": "citrus tangelo",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus tangerina",
+    "alias_normalized": "citrus tangerina",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus tankan",
+    "alias_normalized": "citrus tankan",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus tardiferax",
+    "alias_normalized": "citrus tardiferax",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus temple",
+    "alias_normalized": "citrus temple",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus tengu",
+    "alias_normalized": "citrus tengu",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus toomikan",
+    "alias_normalized": "citrus toomikan",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus tosa-asahi",
+    "alias_normalized": "citrus tosa-asahi",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus truncata",
+    "alias_normalized": "citrus truncata",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus ujukitsu",
+    "alias_normalized": "citrus ujukitsu",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus unshiu",
+    "alias_normalized": "citrus unshiu",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus vulgaris",
+    "alias_normalized": "citrus vulgaris",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus yanbaruensis",
+    "alias_normalized": "citrus yanbaruensis",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus yatsushiro",
+    "alias_normalized": "citrus yatsushiro",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus yuge-hyokan",
+    "alias_normalized": "citrus yuge-hyokan",
+    "canonical_gbif_id": 8077391,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Amygdalus ferganensis",
+    "alias_normalized": "amygdalus ferganensis",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Amygdalus laevis",
+    "alias_normalized": "amygdalus laevis",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Amygdalus nucipersica",
+    "alias_normalized": "amygdalus nucipersica",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Amygdalus persica",
+    "alias_normalized": "amygdalus persica",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica chinensis",
+    "alias_normalized": "persica chinensis",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica domestica",
+    "alias_normalized": "persica domestica",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica ferganensis",
+    "alias_normalized": "persica ferganensis",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica laevis",
+    "alias_normalized": "persica laevis",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica levis",
+    "alias_normalized": "persica levis",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica mammillata",
+    "alias_normalized": "persica mammillata",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica nana",
+    "alias_normalized": "persica nana",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica nucipersica",
+    "alias_normalized": "persica nucipersica",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica pendula",
+    "alias_normalized": "persica pendula",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica platycarpa",
+    "alias_normalized": "persica platycarpa",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Persica vulgaris",
+    "alias_normalized": "persica vulgaris",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus daemonifuga",
+    "alias_normalized": "prunus daemonifuga",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus ferganensis",
+    "alias_normalized": "prunus ferganensis",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Prunus platycarpa",
+    "alias_normalized": "prunus platycarpa",
+    "canonical_gbif_id": 8149923,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum abyssinicum",
+    "alias_normalized": "capsicum abyssinicum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum angulosum",
+    "alias_normalized": "capsicum angulosum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum axi",
+    "alias_normalized": "capsicum axi",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum bauhini",
+    "alias_normalized": "capsicum bauhini",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum bicolor",
+    "alias_normalized": "capsicum bicolor",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum caerulescens",
+    "alias_normalized": "capsicum caerulescens",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum ceratocarpum",
+    "alias_normalized": "capsicum ceratocarpum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum conoideum",
+    "alias_normalized": "capsicum conoideum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum cordiforme",
+    "alias_normalized": "capsicum cordiforme",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum cydoniaeforme",
+    "alias_normalized": "capsicum cydoniaeforme",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum cydoniforme",
+    "alias_normalized": "capsicum cydoniforme",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum dulce",
+    "alias_normalized": "capsicum dulce",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum fasciculatum",
+    "alias_normalized": "capsicum fasciculatum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum globiferum",
+    "alias_normalized": "capsicum globiferum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum globosum",
+    "alias_normalized": "capsicum globosum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum grossum",
+    "alias_normalized": "capsicum grossum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum hamiltonii",
+    "alias_normalized": "capsicum hamiltonii",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum leucocarpon",
+    "alias_normalized": "capsicum leucocarpon",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum micranthum",
+    "alias_normalized": "capsicum micranthum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum narunca",
+    "alias_normalized": "capsicum narunca",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum nigrum",
+    "alias_normalized": "capsicum nigrum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum odoratum",
+    "alias_normalized": "capsicum odoratum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum olivaeforme",
+    "alias_normalized": "capsicum olivaeforme",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum oliviforme",
+    "alias_normalized": "capsicum oliviforme",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum ovatum",
+    "alias_normalized": "capsicum ovatum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum petenense",
+    "alias_normalized": "capsicum petenense",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum pomiferum",
+    "alias_normalized": "capsicum pomiferum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum pubescens",
+    "alias_normalized": "capsicum pubescens",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum purpureum",
+    "alias_normalized": "capsicum purpureum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum pyramidale",
+    "alias_normalized": "capsicum pyramidale",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum silvestre",
+    "alias_normalized": "capsicum silvestre",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum sonitpurense",
+    "alias_normalized": "capsicum sonitpurense",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum sphaericum",
+    "alias_normalized": "capsicum sphaericum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum sphaerium",
+    "alias_normalized": "capsicum sphaerium",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum strictum",
+    "alias_normalized": "capsicum strictum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum testiculatum",
+    "alias_normalized": "capsicum testiculatum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum tetragonum",
+    "alias_normalized": "capsicum tetragonum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum tomatiforme",
+    "alias_normalized": "capsicum tomatiforme",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum torulosum",
+    "alias_normalized": "capsicum torulosum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum tournefortii",
+    "alias_normalized": "capsicum tournefortii",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum velutinum",
+    "alias_normalized": "capsicum velutinum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum violaceum",
+    "alias_normalized": "capsicum violaceum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper indicum",
+    "alias_normalized": "piper indicum",
+    "canonical_gbif_id": 2932944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Battata tuberosa",
+    "alias_normalized": "battata tuberosa",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon tuberosum",
+    "alias_normalized": "lycopersicon tuberosum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Parmentiera edulis",
+    "alias_normalized": "parmentiera edulis",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum andigenum",
+    "alias_normalized": "solanum andigenum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum apurimacense",
+    "alias_normalized": "solanum apurimacense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum aquinas",
+    "alias_normalized": "solanum aquinas",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum aracatscha",
+    "alias_normalized": "solanum aracatscha",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum aracc-papa",
+    "alias_normalized": "solanum aracc-papa",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum ascasabii",
+    "alias_normalized": "solanum ascasabii",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum boyacense",
+    "alias_normalized": "solanum boyacense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum caeruleiflorum",
+    "alias_normalized": "solanum caeruleiflorum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum caniarense",
+    "alias_normalized": "solanum caniarense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum cardenasii",
+    "alias_normalized": "solanum cardenasii",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum cayeuxi",
+    "alias_normalized": "solanum cayeuxi",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum chariense",
+    "alias_normalized": "solanum chariense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum chiloense",
+    "alias_normalized": "solanum chiloense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum chilotanum",
+    "alias_normalized": "solanum chilotanum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum chocclo",
+    "alias_normalized": "solanum chocclo",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum churuspi",
+    "alias_normalized": "solanum churuspi",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum ciezae",
+    "alias_normalized": "solanum ciezae",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum coeruleiflorum",
+    "alias_normalized": "solanum coeruleiflorum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum cultum",
+    "alias_normalized": "solanum cultum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum diemii",
+    "alias_normalized": "solanum diemii",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum dubium",
+    "alias_normalized": "solanum dubium",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum erlansonii",
+    "alias_normalized": "solanum erlansonii",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum esculentum",
+    "alias_normalized": "solanum esculentum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum estradae",
+    "alias_normalized": "solanum estradae",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum estradea",
+    "alias_normalized": "solanum estradea",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum fonckii",
+    "alias_normalized": "solanum fonckii",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum goniocalyx",
+    "alias_normalized": "solanum goniocalyx",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum herrerae",
+    "alias_normalized": "solanum herrerae",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum hygrothermicum",
+    "alias_normalized": "solanum hygrothermicum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum kesselbrenneri",
+    "alias_normalized": "solanum kesselbrenneri",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum leptostigma",
+    "alias_normalized": "solanum leptostigma",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum macmillanii",
+    "alias_normalized": "solanum macmillanii",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum mamilliferum",
+    "alias_normalized": "solanum mamilliferum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum molinae",
+    "alias_normalized": "solanum molinae",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum multijugum",
+    "alias_normalized": "solanum multijugum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum oceanicum",
+    "alias_normalized": "solanum oceanicum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum ochoanum",
+    "alias_normalized": "solanum ochoanum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum paramoense",
+    "alias_normalized": "solanum paramoense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum parmentieri",
+    "alias_normalized": "solanum parmentieri",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum parvicorollatum",
+    "alias_normalized": "solanum parvicorollatum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum phureja",
+    "alias_normalized": "solanum phureja",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum riobambense",
+    "alias_normalized": "solanum riobambense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum rybinii",
+    "alias_normalized": "solanum rybinii",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum sabinei",
+    "alias_normalized": "solanum sabinei",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum sanmartinense",
+    "alias_normalized": "solanum sanmartinense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum sanmartiniense",
+    "alias_normalized": "solanum sanmartiniense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum sendigena",
+    "alias_normalized": "solanum sendigena",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum sinense",
+    "alias_normalized": "solanum sinense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum stenotomum",
+    "alias_normalized": "solanum stenotomum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum subandigenum",
+    "alias_normalized": "solanum subandigenum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum sylvestre",
+    "alias_normalized": "solanum sylvestre",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum tarmense",
+    "alias_normalized": "solanum tarmense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum tascalense",
+    "alias_normalized": "solanum tascalense",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum tenuifilamentum",
+    "alias_normalized": "solanum tenuifilamentum",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum utile",
+    "alias_normalized": "solanum utile",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum yabari",
+    "alias_normalized": "solanum yabari",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum zykinii",
+    "alias_normalized": "solanum zykinii",
+    "canonical_gbif_id": 2930262,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Batidaea idaea",
+    "alias_normalized": "batidaea idaea",
+    "canonical_gbif_id": 2993094,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Batidaea idea",
+    "alias_normalized": "batidaea idea",
+    "canonical_gbif_id": 2993094,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rubus acanthocladus",
+    "alias_normalized": "rubus acanthocladus",
+    "canonical_gbif_id": 2993094,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rubus diamantianus",
+    "alias_normalized": "rubus diamantianus",
+    "canonical_gbif_id": 2993094,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dolichos sofa",
+    "alias_normalized": "dolichos sofa",
+    "canonical_gbif_id": 5359660,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Glycine angustifolia",
+    "alias_normalized": "glycine angustifolia",
+    "canonical_gbif_id": 5359660,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Glycine formosa",
+    "alias_normalized": "glycine formosa",
+    "canonical_gbif_id": 5359660,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Glycine javanica",
+    "alias_normalized": "glycine javanica",
+    "canonical_gbif_id": 5359660,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Glycine mas",
+    "alias_normalized": "glycine mas",
+    "canonical_gbif_id": 5359660,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Phalseolus max",
+    "alias_normalized": "phalseolus max",
+    "canonical_gbif_id": 5359660,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Phaseolus max",
+    "alias_normalized": "phaseolus max",
+    "canonical_gbif_id": 5359660,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Phaseolus sordidus",
+    "alias_normalized": "phaseolus sordidus",
+    "canonical_gbif_id": 5359660,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Soja max",
+    "alias_normalized": "soja max",
+    "canonical_gbif_id": 5359660,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrullus variegatus",
+    "alias_normalized": "citrullus variegatus",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucumis pepo",
+    "alias_normalized": "cucumis pepo",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucumis zapallo",
+    "alias_normalized": "cucumis zapallo",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita asteroides",
+    "alias_normalized": "cucurbita asteroides",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita aurantia",
+    "alias_normalized": "cucurbita aurantia",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita ceratoceras",
+    "alias_normalized": "cucurbita ceratoceras",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita citrullus",
+    "alias_normalized": "cucurbita citrullus",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita clodiensis",
+    "alias_normalized": "cucurbita clodiensis",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita courgero",
+    "alias_normalized": "cucurbita courgero",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita cucumifera",
+    "alias_normalized": "cucurbita cucumifera",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita depressa",
+    "alias_normalized": "cucurbita depressa",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita elongata",
+    "alias_normalized": "cucurbita elongata",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita esculenta",
+    "alias_normalized": "cucurbita esculenta",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita fastuosa",
+    "alias_normalized": "cucurbita fastuosa",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita hybrida",
+    "alias_normalized": "cucurbita hybrida",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita lignosa",
+    "alias_normalized": "cucurbita lignosa",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita mammeata",
+    "alias_normalized": "cucurbita mammeata",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita mammosa",
+    "alias_normalized": "cucurbita mammosa",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita marsupiiformis",
+    "alias_normalized": "cucurbita marsupiiformis",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita oblonga",
+    "alias_normalized": "cucurbita oblonga",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita polymorpha",
+    "alias_normalized": "cucurbita polymorpha",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita pomiformis",
+    "alias_normalized": "cucurbita pomiformis",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita pyridaris",
+    "alias_normalized": "cucurbita pyridaris",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita pyxidaris",
+    "alias_normalized": "cucurbita pyxidaris",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita succado",
+    "alias_normalized": "cucurbita succado",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita succedo",
+    "alias_normalized": "cucurbita succedo",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita tuberculosa",
+    "alias_normalized": "cucurbita tuberculosa",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita urnigera",
+    "alias_normalized": "cucurbita urnigera",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita variegata",
+    "alias_normalized": "cucurbita variegata",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cucurbita venosa",
+    "alias_normalized": "cucurbita venosa",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pepo aurantius",
+    "alias_normalized": "pepo aurantius",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pepo citrullus",
+    "alias_normalized": "pepo citrullus",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pepo clypeiformis",
+    "alias_normalized": "pepo clypeiformis",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pepo oblongus",
+    "alias_normalized": "pepo oblongus",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pepo pepo",
+    "alias_normalized": "pepo pepo",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pepo potiron",
+    "alias_normalized": "pepo potiron",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pepo vulgaris",
+    "alias_normalized": "pepo vulgaris",
+    "canonical_gbif_id": 2874508,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fragaria carolinensis",
+    "alias_normalized": "fragaria carolinensis",
+    "canonical_gbif_id": 3029912,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fragaria chiloensis x virginiana",
+    "alias_normalized": "fragaria chiloensis virginiana",
+    "canonical_gbif_id": 3029912,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fragaria xananassa",
+    "alias_normalized": "fragaria xananassa",
+    "canonical_gbif_id": 3029912,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fragaria ananassae",
+    "alias_normalized": "fragaria ananassae",
+    "canonical_gbif_id": 3029912,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Amatula flava",
+    "alias_normalized": "amatula flava",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Amatula rubra",
+    "alias_normalized": "amatula rubra",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon cerasiforme",
+    "alias_normalized": "lycopersicon cerasiforme",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon esculentum",
+    "alias_normalized": "lycopersicon esculentum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon galenii",
+    "alias_normalized": "lycopersicon galenii",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon humboldtii",
+    "alias_normalized": "lycopersicon humboldtii",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon lycopersicum",
+    "alias_normalized": "lycopersicon lycopersicum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon macrophyllum",
+    "alias_normalized": "lycopersicon macrophyllum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon philippinarum",
+    "alias_normalized": "lycopersicon philippinarum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon pomum-amoris",
+    "alias_normalized": "lycopersicon pomum-amoris",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon pyriforme",
+    "alias_normalized": "lycopersicon pyriforme",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon solanum",
+    "alias_normalized": "lycopersicon solanum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon solanum-lycopersicum",
+    "alias_normalized": "lycopersicon solanum-lycopersicum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicon spurium",
+    "alias_normalized": "lycopersicon spurium",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicum cerasiforme",
+    "alias_normalized": "lycopersicum cerasiforme",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicum pimpinellifolium",
+    "alias_normalized": "lycopersicum pimpinellifolium",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lycopersicum racemigerum",
+    "alias_normalized": "lycopersicum racemigerum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Scubulon humboldti",
+    "alias_normalized": "scubulon humboldti",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum cerasiforme",
+    "alias_normalized": "solanum cerasiforme",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum humboldtii",
+    "alias_normalized": "solanum humboldtii",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum luridum",
+    "alias_normalized": "solanum luridum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum plukenetii",
+    "alias_normalized": "solanum plukenetii",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum pomiferum",
+    "alias_normalized": "solanum pomiferum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum pruniforme",
+    "alias_normalized": "solanum pruniforme",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum pseudolycopersicum",
+    "alias_normalized": "solanum pseudolycopersicum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum pyriferme",
+    "alias_normalized": "solanum pyriferme",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum pyriforme",
+    "alias_normalized": "solanum pyriforme",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum racemigerum",
+    "alias_normalized": "solanum racemigerum",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Solanum spurium",
+    "alias_normalized": "solanum spurium",
+    "canonical_gbif_id": 2930137,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Arum crudele",
+    "alias_normalized": "arum crudele",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Arum regnium",
+    "alias_normalized": "arum regnium",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Arum seguine",
+    "alias_normalized": "arum seguine",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Arum seguinum",
+    "alias_normalized": "arum seguinum",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Caladium maculatum",
+    "alias_normalized": "caladium maculatum",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Caladium seguine",
+    "alias_normalized": "caladium seguine",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Caladium seguinum",
+    "alias_normalized": "caladium seguinum",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia amabilis",
+    "alias_normalized": "dieffenbachia amabilis",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia amazonica",
+    "alias_normalized": "dieffenbachia amazonica",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia amoena",
+    "alias_normalized": "dieffenbachia amoena",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia aureovariegata",
+    "alias_normalized": "dieffenbachia aureovariegata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia barraquiniana",
+    "alias_normalized": "dieffenbachia barraquiniana",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia brasiliensis",
+    "alias_normalized": "dieffenbachia brasiliensis",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia carderi",
+    "alias_normalized": "dieffenbachia carderi",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia chelsonii",
+    "alias_normalized": "dieffenbachia chelsonii",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia cognata",
+    "alias_normalized": "dieffenbachia cognata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia consobrina",
+    "alias_normalized": "dieffenbachia consobrina",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia conspurcata",
+    "alias_normalized": "dieffenbachia conspurcata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia decora",
+    "alias_normalized": "dieffenbachia decora",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia delecta",
+    "alias_normalized": "dieffenbachia delecta",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia eburnea",
+    "alias_normalized": "dieffenbachia eburnea",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia gigantea",
+    "alias_normalized": "dieffenbachia gigantea",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia gollmeriana",
+    "alias_normalized": "dieffenbachia gollmeriana",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia grandis",
+    "alias_normalized": "dieffenbachia grandis",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia illustris",
+    "alias_normalized": "dieffenbachia illustris",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia imperator",
+    "alias_normalized": "dieffenbachia imperator",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia insignis",
+    "alias_normalized": "dieffenbachia insignis",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia irrorata",
+    "alias_normalized": "dieffenbachia irrorata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia jenmanii",
+    "alias_normalized": "dieffenbachia jenmanii",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia lanceola",
+    "alias_normalized": "dieffenbachia lanceola",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia lineata",
+    "alias_normalized": "dieffenbachia lineata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia lingulata",
+    "alias_normalized": "dieffenbachia lingulata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia liturata",
+    "alias_normalized": "dieffenbachia liturata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia maculata",
+    "alias_normalized": "dieffenbachia maculata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia maculosa",
+    "alias_normalized": "dieffenbachia maculosa",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia magnifica",
+    "alias_normalized": "dieffenbachia magnifica",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia majestica",
+    "alias_normalized": "dieffenbachia majestica",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia marmorata",
+    "alias_normalized": "dieffenbachia marmorata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia membranulifera",
+    "alias_normalized": "dieffenbachia membranulifera",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia mirabilis",
+    "alias_normalized": "dieffenbachia mirabilis",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia neglecta",
+    "alias_normalized": "dieffenbachia neglecta",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia nitida",
+    "alias_normalized": "dieffenbachia nitida",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia nobilis",
+    "alias_normalized": "dieffenbachia nobilis",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia picta",
+    "alias_normalized": "dieffenbachia picta",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia picturata",
+    "alias_normalized": "dieffenbachia picturata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia plumieri",
+    "alias_normalized": "dieffenbachia plumieri",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia poeppigii",
+    "alias_normalized": "dieffenbachia poeppigii",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia princeps",
+    "alias_normalized": "dieffenbachia princeps",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia regina",
+    "alias_normalized": "dieffenbachia regina",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia rex",
+    "alias_normalized": "dieffenbachia rex",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia robusta",
+    "alias_normalized": "dieffenbachia robusta",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia sequine",
+    "alias_normalized": "dieffenbachia sequine",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia triumphans",
+    "alias_normalized": "dieffenbachia triumphans",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia variegata",
+    "alias_normalized": "dieffenbachia variegata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia velutina",
+    "alias_normalized": "dieffenbachia velutina",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia ventenatiana",
+    "alias_normalized": "dieffenbachia ventenatiana",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia verschaffeltii",
+    "alias_normalized": "dieffenbachia verschaffeltii",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia vittata",
+    "alias_normalized": "dieffenbachia vittata",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dieffenbachia wallisii",
+    "alias_normalized": "dieffenbachia wallisii",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Seguinum maculatum",
+    "alias_normalized": "seguinum maculatum",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Spathiphyllum pictum",
+    "alias_normalized": "spathiphyllum pictum",
+    "canonical_gbif_id": 2869345,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Caladium zamiifolium",
+    "alias_normalized": "caladium zamiifolium",
+    "canonical_gbif_id": 2869014,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Zamioculcas lanceolata",
+    "alias_normalized": "zamioculcas lanceolata",
+    "canonical_gbif_id": 2869014,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Zamioculcas loddigesii",
+    "alias_normalized": "zamioculcas loddigesii",
+    "canonical_gbif_id": 2869014,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bombax aquaticum",
+    "alias_normalized": "bombax aquaticum",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bombax macrocarpum",
+    "alias_normalized": "bombax macrocarpum",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bombax rigidifolium",
+    "alias_normalized": "bombax rigidifolium",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Carolinea grandiflora",
+    "alias_normalized": "carolinea grandiflora",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Carolinea macrocarpa",
+    "alias_normalized": "carolinea macrocarpa",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Carolinea princeps",
+    "alias_normalized": "carolinea princeps",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pachira carolinea",
+    "alias_normalized": "pachira carolinea",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pachira grandiflora",
+    "alias_normalized": "pachira grandiflora",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pachira longiflora",
+    "alias_normalized": "pachira longiflora",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pachira longifolia",
+    "alias_normalized": "pachira longifolia",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pachira macrocarpa",
+    "alias_normalized": "pachira macrocarpa",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pachira pustulifera",
+    "alias_normalized": "pachira pustulifera",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pachira villosula",
+    "alias_normalized": "pachira villosula",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pachira villulosa",
+    "alias_normalized": "pachira villulosa",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sophora carolina",
+    "alias_normalized": "sophora carolina",
+    "canonical_gbif_id": 3152235,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chamaedorea deppeana",
+    "alias_normalized": "chamaedorea deppeana",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chamaedorea helleriana",
+    "alias_normalized": "chamaedorea helleriana",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chamaedorea pulchella",
+    "alias_normalized": "chamaedorea pulchella",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Collinia deppeana",
+    "alias_normalized": "collinia deppeana",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Collinia elegans",
+    "alias_normalized": "collinia elegans",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Kunthia deppei",
+    "alias_normalized": "kunthia deppei",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Neanthe bella",
+    "alias_normalized": "neanthe bella",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Neanthe elegans",
+    "alias_normalized": "neanthe elegans",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Neanthe neesiana",
+    "alias_normalized": "neanthe neesiana",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Nunnezharia elegans",
+    "alias_normalized": "nunnezharia elegans",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Nunnezharia pulchella",
+    "alias_normalized": "nunnezharia pulchella",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Nunnezharoa elegans",
+    "alias_normalized": "nunnezharoa elegans",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Nunnezharoa pulchella",
+    "alias_normalized": "nunnezharoa pulchella",
+    "canonical_gbif_id": 2734661,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chamaerops excelsa",
+    "alias_normalized": "chamaerops excelsa",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chamaerops kwanwortsik",
+    "alias_normalized": "chamaerops kwanwortsik",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rhapis aspera",
+    "alias_normalized": "rhapis aspera",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rhapis cordata",
+    "alias_normalized": "rhapis cordata",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rhapis divaricata",
+    "alias_normalized": "rhapis divaricata",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rhapis flabelliformis",
+    "alias_normalized": "rhapis flabelliformis",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rhapis javanica",
+    "alias_normalized": "rhapis javanica",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rhapis kwamwonzick",
+    "alias_normalized": "rhapis kwamwonzick",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rhapis major",
+    "alias_normalized": "rhapis major",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Trachycarpus excelsus",
+    "alias_normalized": "trachycarpus excelsus",
+    "canonical_gbif_id": 2736747,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Monstera borsigiana",
+    "alias_normalized": "monstera borsigiana",
+    "canonical_gbif_id": 2868241,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Monstera lennea",
+    "alias_normalized": "monstera lennea",
+    "canonical_gbif_id": 2868241,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Monstera lenneana",
+    "alias_normalized": "monstera lenneana",
+    "canonical_gbif_id": 2868241,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Philodendron anatomicum",
+    "alias_normalized": "philodendron anatomicum",
+    "canonical_gbif_id": 2868241,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Philodendron fenestratum",
+    "alias_normalized": "philodendron fenestratum",
+    "canonical_gbif_id": 2868241,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Philodendron pertusum",
+    "alias_normalized": "philodendron pertusum",
+    "canonical_gbif_id": 2868241,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Tornelia fragrans",
+    "alias_normalized": "tornelia fragrans",
+    "canonical_gbif_id": 2868241,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus jollyana",
+    "alias_normalized": "ficus jollyana",
+    "canonical_gbif_id": 5361899,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus pandurata",
+    "alias_normalized": "ficus pandurata",
+    "canonical_gbif_id": 5361899,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus clusiifolia",
+    "alias_normalized": "ficus clusiifolia",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus cordata",
+    "alias_normalized": "ficus cordata",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus decora",
+    "alias_normalized": "ficus decora",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus karet",
+    "alias_normalized": "ficus karet",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus metallica",
+    "alias_normalized": "ficus metallica",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus skytinoderma",
+    "alias_normalized": "ficus skytinoderma",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus skytinodermis",
+    "alias_normalized": "ficus skytinodermis",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus taeda",
+    "alias_normalized": "ficus taeda",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Macrophthalma elastica",
+    "alias_normalized": "macrophthalma elastica",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Stilpnophyllum elasticum",
+    "alias_normalized": "stilpnophyllum elasticum",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Urostigma circumscissum",
+    "alias_normalized": "urostigma circumscissum",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Urostigma elasticum",
+    "alias_normalized": "urostigma elasticum",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Urostigma karet",
+    "alias_normalized": "urostigma karet",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Urostigma odoratum",
+    "alias_normalized": "urostigma odoratum",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Visiania elastica",
+    "alias_normalized": "visiania elastica",
+    "canonical_gbif_id": 7835333,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus benjaminoides",
+    "alias_normalized": "ficus benjaminoides",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus cuspidatocaudata",
+    "alias_normalized": "ficus cuspidatocaudata",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus dictyophylla",
+    "alias_normalized": "ficus dictyophylla",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus exotica",
+    "alias_normalized": "ficus exotica",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus haematocarpa",
+    "alias_normalized": "ficus haematocarpa",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus lucida",
+    "alias_normalized": "ficus lucida",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus neglecta",
+    "alias_normalized": "ficus neglecta",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus nepalensis",
+    "alias_normalized": "ficus nepalensis",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus nitida",
+    "alias_normalized": "ficus nitida",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus notobor",
+    "alias_normalized": "ficus notobor",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus nuda",
+    "alias_normalized": "ficus nuda",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus papyrifera",
+    "alias_normalized": "ficus papyrifera",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus parvifolia",
+    "alias_normalized": "ficus parvifolia",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus pendula",
+    "alias_normalized": "ficus pendula",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus pyrifolia",
+    "alias_normalized": "ficus pyrifolia",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus reclinata",
+    "alias_normalized": "ficus reclinata",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus striata",
+    "alias_normalized": "ficus striata",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus umbrina",
+    "alias_normalized": "ficus umbrina",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus waringiana",
+    "alias_normalized": "ficus waringiana",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ficus xavieri",
+    "alias_normalized": "ficus xavieri",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Urostigma benjamina",
+    "alias_normalized": "urostigma benjamina",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Urostigma haematocarpum",
+    "alias_normalized": "urostigma haematocarpum",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Urostigma neglectum",
+    "alias_normalized": "urostigma neglectum",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Urostigma nitidum",
+    "alias_normalized": "urostigma nitidum",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Urostigma nudum",
+    "alias_normalized": "urostigma nudum",
+    "canonical_gbif_id": 5361932,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Calathea makoyana",
+    "alias_normalized": "calathea makoyana",
+    "canonical_gbif_id": 7708211,
+    "source": "input_name"
+  },
+  {
+    "alias": "Calathea olivaris",
+    "alias_normalized": "calathea olivaris",
+    "canonical_gbif_id": 7708211,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Maranta iconifera",
+    "alias_normalized": "maranta iconifera",
+    "canonical_gbif_id": 7708211,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Maranta makoyana",
+    "alias_normalized": "maranta makoyana",
+    "canonical_gbif_id": 7708211,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Maranta olivaris",
+    "alias_normalized": "maranta olivaris",
+    "canonical_gbif_id": 7708211,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Phyllodes mackoyana",
+    "alias_normalized": "phyllodes mackoyana",
+    "canonical_gbif_id": 7708211,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Phyllodes makoyana",
+    "alias_normalized": "phyllodes makoyana",
+    "canonical_gbif_id": 7708211,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aspidium exaltatum",
+    "alias_normalized": "aspidium exaltatum",
+    "canonical_gbif_id": 2650927,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aspidium flagelliferum",
+    "alias_normalized": "aspidium flagelliferum",
+    "canonical_gbif_id": 2650927,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Nephrodium exaltatum",
+    "alias_normalized": "nephrodium exaltatum",
+    "canonical_gbif_id": 2650927,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Echeveria albicans",
+    "alias_normalized": "echeveria albicans",
+    "canonical_gbif_id": 8315197,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Echeveria perelegans",
+    "alias_normalized": "echeveria perelegans",
+    "canonical_gbif_id": 8315197,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Echeveria potosina",
+    "alias_normalized": "echeveria potosina",
+    "canonical_gbif_id": 8315197,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aletris fragrans",
+    "alias_normalized": "aletris fragrans",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Aloe fragrantissima",
+    "alias_normalized": "aloe fragrantissima",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cordyline fragrans",
+    "alias_normalized": "cordyline fragrans",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena albanensis",
+    "alias_normalized": "dracaena albanensis",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena aureolus",
+    "alias_normalized": "dracaena aureolus",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena broomfieldii",
+    "alias_normalized": "dracaena broomfieldii",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena butayei",
+    "alias_normalized": "dracaena butayei",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena deisteliana",
+    "alias_normalized": "dracaena deisteliana",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena deremensis",
+    "alias_normalized": "dracaena deremensis",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena janssensii",
+    "alias_normalized": "dracaena janssensii",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena lindenii",
+    "alias_normalized": "dracaena lindenii",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena massangeana",
+    "alias_normalized": "dracaena massangeana",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena smithii",
+    "alias_normalized": "dracaena smithii",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena ugandensis",
+    "alias_normalized": "dracaena ugandensis",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena victoria",
+    "alias_normalized": "dracaena victoria",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Draco fragrans",
+    "alias_normalized": "draco fragrans",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pleomele deremensis",
+    "alias_normalized": "pleomele deremensis",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pleomele fragrans",
+    "alias_normalized": "pleomele fragrans",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pleomele smithii",
+    "alias_normalized": "pleomele smithii",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pleomele ugandensis",
+    "alias_normalized": "pleomele ugandensis",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sansevieria fragrans",
+    "alias_normalized": "sansevieria fragrans",
+    "canonical_gbif_id": 5304583,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena poggei",
+    "alias_normalized": "dracaena poggei",
+    "canonical_gbif_id": 7431653,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Dracaena vanderystii",
+    "alias_normalized": "dracaena vanderystii",
+    "canonical_gbif_id": 7431653,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pleomele poggei",
+    "alias_normalized": "pleomele poggei",
+    "canonical_gbif_id": 7431653,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pleomele sanderiana",
+    "alias_normalized": "pleomele sanderiana",
+    "canonical_gbif_id": 7431653,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Anthurium venustum",
+    "alias_normalized": "anthurium venustum",
+    "canonical_gbif_id": 2872695,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia bayatana",
+    "alias_normalized": "peperomia bayatana",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia cangrejalana",
+    "alias_normalized": "peperomia cangrejalana",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia cruciata",
+    "alias_normalized": "peperomia cruciata",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia cuneata",
+    "alias_normalized": "peperomia cuneata",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia cuneifolia",
+    "alias_normalized": "peperomia cuneifolia",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia daiquiriana",
+    "alias_normalized": "peperomia daiquiriana",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia dodecatheontophylla",
+    "alias_normalized": "peperomia dodecatheontophylla",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia earlei",
+    "alias_normalized": "peperomia earlei",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia fieldiana",
+    "alias_normalized": "peperomia fieldiana",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia galeottii",
+    "alias_normalized": "peperomia galeottii",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia hemionitidifolia",
+    "alias_normalized": "peperomia hemionitidifolia",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia lancetillana",
+    "alias_normalized": "peperomia lancetillana",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia lunana",
+    "alias_normalized": "peperomia lunana",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia macropoda",
+    "alias_normalized": "peperomia macropoda",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia mentiens",
+    "alias_normalized": "peperomia mentiens",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia palmae",
+    "alias_normalized": "peperomia palmae",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia peninsularis",
+    "alias_normalized": "peperomia peninsularis",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia pyrolifolia",
+    "alias_normalized": "peperomia pyrolifolia",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia spathulifolia",
+    "alias_normalized": "peperomia spathulifolia",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia subgeminispica",
+    "alias_normalized": "peperomia subgeminispica",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia tithymaloides",
+    "alias_normalized": "peperomia tithymaloides",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Peperomia valerioi",
+    "alias_normalized": "peperomia valerioi",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper cuneatum",
+    "alias_normalized": "piper cuneatum",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper cuneifolium",
+    "alias_normalized": "piper cuneifolium",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper hemionitidifolium",
+    "alias_normalized": "piper hemionitidifolium",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper humile",
+    "alias_normalized": "piper humile",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper magnoliifolium",
+    "alias_normalized": "piper magnoliifolium",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper mandioccanum",
+    "alias_normalized": "piper mandioccanum",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper marginatum",
+    "alias_normalized": "piper marginatum",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper milleri",
+    "alias_normalized": "piper milleri",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper obtusifolium",
+    "alias_normalized": "piper obtusifolium",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Piper tithymaloides",
+    "alias_normalized": "piper tithymaloides",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rhynchophorum obtusifolium",
+    "alias_normalized": "rhynchophorum obtusifolium",
+    "canonical_gbif_id": 3086423,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pothos argenteus",
+    "alias_normalized": "pothos argenteus",
+    "canonical_gbif_id": 2873745,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pothos argyraeus",
+    "alias_normalized": "pothos argyraeus",
+    "canonical_gbif_id": 2873745,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Pothos endresii",
+    "alias_normalized": "pothos endresii",
+    "canonical_gbif_id": 2873745,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Scindapsus argyraeus",
+    "alias_normalized": "scindapsus argyraeus",
+    "canonical_gbif_id": 2873745,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Scindapsus pothoides",
+    "alias_normalized": "scindapsus pothoides",
+    "canonical_gbif_id": 2873745,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Clivia sulphurea",
+    "alias_normalized": "clivia sulphurea",
+    "canonical_gbif_id": 9482657,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Imantophyllum barkeri",
+    "alias_normalized": "imantophyllum barkeri",
+    "canonical_gbif_id": 9482657,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Imantophyllum miniatum",
+    "alias_normalized": "imantophyllum miniatum",
+    "canonical_gbif_id": 9482657,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Imatophyllum atrosanguineum",
+    "alias_normalized": "imatophyllum atrosanguineum",
+    "canonical_gbif_id": 9482657,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Imatophyllum miniatum",
+    "alias_normalized": "imatophyllum miniatum",
+    "canonical_gbif_id": 9482657,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Imatophyllum vanhouttei",
+    "alias_normalized": "imatophyllum vanhouttei",
+    "canonical_gbif_id": 9482657,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Vallota miniata",
+    "alias_normalized": "vallota miniata",
+    "canonical_gbif_id": 9482657,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Kalanchoe coccinea",
+    "alias_normalized": "kalanchoe coccinea",
+    "canonical_gbif_id": 2985944,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bougainvillea bracteata",
+    "alias_normalized": "bougainvillea bracteata",
+    "canonical_gbif_id": 7167078,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bougainvillea brasiliensis",
+    "alias_normalized": "bougainvillea brasiliensis",
+    "canonical_gbif_id": 7167078,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bougainvillea peruviana",
+    "alias_normalized": "bougainvillea peruviana",
+    "canonical_gbif_id": 7167078,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bougainvillea rubriflora",
+    "alias_normalized": "bougainvillea rubriflora",
+    "canonical_gbif_id": 7167078,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bougainvillea speciosa",
+    "alias_normalized": "bougainvillea speciosa",
+    "canonical_gbif_id": 7167078,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bougainvillea virescens",
+    "alias_normalized": "bougainvillea virescens",
+    "canonical_gbif_id": 7167078,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Josepha augusta",
+    "alias_normalized": "josepha augusta",
+    "canonical_gbif_id": 7167078,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Tricycla spectabilis",
+    "alias_normalized": "tricycla spectabilis",
+    "canonical_gbif_id": 7167078,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Adenium honghel",
+    "alias_normalized": "adenium honghel",
+    "canonical_gbif_id": 7155887,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Adenium lugardae",
+    "alias_normalized": "adenium lugardae",
+    "canonical_gbif_id": 7155887,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Adenium lugardii",
+    "alias_normalized": "adenium lugardii",
+    "canonical_gbif_id": 7155887,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Camunium exoticum",
+    "alias_normalized": "camunium exoticum",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chalcas exotica",
+    "alias_normalized": "chalcas exotica",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chalcas japanensis",
+    "alias_normalized": "chalcas japanensis",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Chalcas paniculata",
+    "alias_normalized": "chalcas paniculata",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Connarus foetens",
+    "alias_normalized": "connarus foetens",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Connarus santaloides",
+    "alias_normalized": "connarus santaloides",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Limonia malliculensis",
+    "alias_normalized": "limonia malliculensis",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Marsana buxifolia",
+    "alias_normalized": "marsana buxifolia",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Murraya amoena",
+    "alias_normalized": "murraya amoena",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Murraya brevifolia",
+    "alias_normalized": "murraya brevifolia",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Murraya chinensis",
+    "alias_normalized": "murraya chinensis",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Murraya exotica",
+    "alias_normalized": "murraya exotica",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Murraya intermedia",
+    "alias_normalized": "murraya intermedia",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Murraya japonensis",
+    "alias_normalized": "murraya japonensis",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Murraya scandens",
+    "alias_normalized": "murraya scandens",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Murraya tavoyana",
+    "alias_normalized": "murraya tavoyana",
+    "canonical_gbif_id": 8190743,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa bengalensis",
+    "alias_normalized": "rosa bengalensis",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa borbonica",
+    "alias_normalized": "rosa borbonica",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa diversifolia",
+    "alias_normalized": "rosa diversifolia",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa indica",
+    "alias_normalized": "rosa indica",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa laurentiae",
+    "alias_normalized": "rosa laurentiae",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa lawranceana",
+    "alias_normalized": "rosa lawranceana",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa longifolia",
+    "alias_normalized": "rosa longifolia",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa monstrosa",
+    "alias_normalized": "rosa monstrosa",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa montezumae",
+    "alias_normalized": "rosa montezumae",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa mutabilis",
+    "alias_normalized": "rosa mutabilis",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa nankinensis",
+    "alias_normalized": "rosa nankinensis",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa nanula",
+    "alias_normalized": "rosa nanula",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa rouletii",
+    "alias_normalized": "rosa rouletii",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa semperflorens",
+    "alias_normalized": "rosa semperflorens",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Rosa sinica",
+    "alias_normalized": "rosa sinica",
+    "canonical_gbif_id": 3005039,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cymbidium amabile",
+    "alias_normalized": "cymbidium amabile",
+    "canonical_gbif_id": 5311007,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Epidendrum amabile",
+    "alias_normalized": "epidendrum amabile",
+    "canonical_gbif_id": 5311007,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Synadena amabilis",
+    "alias_normalized": "synadena amabilis",
+    "canonical_gbif_id": 5311007,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Petunia x hybrida",
+    "alias_normalized": "petunia hybrida",
+    "canonical_gbif_id": 2928859,
+    "source": "input_name"
+  },
+  {
+    "alias": "Nicotiana atkinsiana",
+    "alias_normalized": "nicotiana atkinsiana",
+    "canonical_gbif_id": 2928859,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Nierembergia atkinsiana",
+    "alias_normalized": "nierembergia atkinsiana",
+    "canonical_gbif_id": 2928859,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Petunia axillaris × integrifolia",
+    "alias_normalized": "petunia axillaris integrifolia",
+    "canonical_gbif_id": 2928859,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Petunia xhybrida",
+    "alias_normalized": "petunia xhybrida",
+    "canonical_gbif_id": 2928859,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Petunia alba",
+    "alias_normalized": "petunia alba",
+    "canonical_gbif_id": 2928859,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Petunia meleagris",
+    "alias_normalized": "petunia meleagris",
+    "canonical_gbif_id": 2928859,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Petunia punctata",
+    "alias_normalized": "petunia punctata",
+    "canonical_gbif_id": 2928859,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Petunia versicolor",
+    "alias_normalized": "petunia versicolor",
+    "canonical_gbif_id": 2928859,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Stimoryne hybrida",
+    "alias_normalized": "stimoryne hybrida",
+    "canonical_gbif_id": 2928859,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus androphoro-petaloides",
+    "alias_normalized": "hibiscus androphoro-petaloides",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus androphoropetaloides",
+    "alias_normalized": "hibiscus androphoropetaloides",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus arnottii",
+    "alias_normalized": "hibiscus arnottii",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus carminata-perfecta",
+    "alias_normalized": "hibiscus carminata-perfecta",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus colleri",
+    "alias_normalized": "hibiscus colleri",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus denisonii",
+    "alias_normalized": "hibiscus denisonii",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus festalis",
+    "alias_normalized": "hibiscus festalis",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus festivalis",
+    "alias_normalized": "hibiscus festivalis",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus fulgens",
+    "alias_normalized": "hibiscus fulgens",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus fulgidus",
+    "alias_normalized": "hibiscus fulgidus",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus javanicus",
+    "alias_normalized": "hibiscus javanicus",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus liliiflorus",
+    "alias_normalized": "hibiscus liliiflorus",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus metallicus",
+    "alias_normalized": "hibiscus metallicus",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus miniatus-semiplenus",
+    "alias_normalized": "hibiscus miniatus-semiplenus",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus rosiflorus",
+    "alias_normalized": "hibiscus rosiflorus",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus storckii",
+    "alias_normalized": "hibiscus storckii",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Hibiscus tricolor",
+    "alias_normalized": "hibiscus tricolor",
+    "canonical_gbif_id": 3152559,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Diporidium brevipes",
+    "alias_normalized": "diporidium brevipes",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Diporidium cambodianum",
+    "alias_normalized": "diporidium cambodianum",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Diporidium latifolium",
+    "alias_normalized": "diporidium latifolium",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Diporidium pruinosum",
+    "alias_normalized": "diporidium pruinosum",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Diporidium wallichii",
+    "alias_normalized": "diporidium wallichii",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Discladium harmandii",
+    "alias_normalized": "discladium harmandii",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Discladium wallichii",
+    "alias_normalized": "discladium wallichii",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Elaeocarpus integerrimus",
+    "alias_normalized": "elaeocarpus integerrimus",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna andamanica",
+    "alias_normalized": "ochna andamanica",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna brevipes",
+    "alias_normalized": "ochna brevipes",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna fruticulosa",
+    "alias_normalized": "ochna fruticulosa",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna grandis",
+    "alias_normalized": "ochna grandis",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna harmandii",
+    "alias_normalized": "ochna harmandii",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna nitida",
+    "alias_normalized": "ochna nitida",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna parviflora",
+    "alias_normalized": "ochna parviflora",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna pruinosa",
+    "alias_normalized": "ochna pruinosa",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna squarrosa",
+    "alias_normalized": "ochna squarrosa",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna stipulacea",
+    "alias_normalized": "ochna stipulacea",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ochna wallichii",
+    "alias_normalized": "ochna wallichii",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecanthum cambodianum",
+    "alias_normalized": "polythecanthum cambodianum",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecanthum cochinchinense",
+    "alias_normalized": "polythecanthum cochinchinense",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecanthum lefevrei",
+    "alias_normalized": "polythecanthum lefevrei",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecanthum thorelii",
+    "alias_normalized": "polythecanthum thorelii",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium cochinchinense",
+    "alias_normalized": "polythecium cochinchinense",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium griffithii",
+    "alias_normalized": "polythecium griffithii",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium helferi",
+    "alias_normalized": "polythecium helferi",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium inaequale",
+    "alias_normalized": "polythecium inaequale",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium integrifolium",
+    "alias_normalized": "polythecium integrifolium",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium latifolium",
+    "alias_normalized": "polythecium latifolium",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium lefevrei",
+    "alias_normalized": "polythecium lefevrei",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium nitidum",
+    "alias_normalized": "polythecium nitidum",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium pellucidum",
+    "alias_normalized": "polythecium pellucidum",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium pierrei",
+    "alias_normalized": "polythecium pierrei",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium pruinosum",
+    "alias_normalized": "polythecium pruinosum",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Polythecium thorelii",
+    "alias_normalized": "polythecium thorelii",
+    "canonical_gbif_id": 3695976,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Atalantia hindsii",
+    "alias_normalized": "atalantia hindsii",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Atalantia monophylla",
+    "alias_normalized": "atalantia monophylla",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrofortunella madurensis",
+    "alias_normalized": "citrofortunella madurensis",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus hindsii",
+    "alias_normalized": "citrus hindsii",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus inermis",
+    "alias_normalized": "citrus inermis",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus madurensis",
+    "alias_normalized": "citrus madurensis",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus margarita",
+    "alias_normalized": "citrus margarita",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus sphaerocarpa",
+    "alias_normalized": "citrus sphaerocarpa",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus sudachi",
+    "alias_normalized": "citrus sudachi",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus tamurana",
+    "alias_normalized": "citrus tamurana",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Citrus yuko",
+    "alias_normalized": "citrus yuko",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fortunella bawangica",
+    "alias_normalized": "fortunella bawangica",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fortunella chintou",
+    "alias_normalized": "fortunella chintou",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fortunella crassifolia",
+    "alias_normalized": "fortunella crassifolia",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fortunella hindsii",
+    "alias_normalized": "fortunella hindsii",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fortunella japonica",
+    "alias_normalized": "fortunella japonica",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fortunella margarita",
+    "alias_normalized": "fortunella margarita",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fortunella marginata",
+    "alias_normalized": "fortunella marginata",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fortunella obovata",
+    "alias_normalized": "fortunella obovata",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Fortunella venosa",
+    "alias_normalized": "fortunella venosa",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sclerostylis hindsii",
+    "alias_normalized": "sclerostylis hindsii",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sclerostylis venosa",
+    "alias_normalized": "sclerostylis venosa",
+    "canonical_gbif_id": 3831801,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca boliviensis",
+    "alias_normalized": "portulaca boliviensis",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca caryophylloides",
+    "alias_normalized": "portulaca caryophylloides",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca fluvialis",
+    "alias_normalized": "portulaca fluvialis",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca hilaireana",
+    "alias_normalized": "portulaca hilaireana",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca immersostellulata",
+    "alias_normalized": "portulaca immersostellulata",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca megalantha",
+    "alias_normalized": "portulaca megalantha",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca mendocinensis",
+    "alias_normalized": "portulaca mendocinensis",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca multistaminata",
+    "alias_normalized": "portulaca multistaminata",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca ripicola",
+    "alias_normalized": "portulaca ripicola",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca rupicola",
+    "alias_normalized": "portulaca rupicola",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Portulaca splendens",
+    "alias_normalized": "portulaca splendens",
+    "canonical_gbif_id": 3084700,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus aridus",
+    "alias_normalized": "helianthus aridus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus cultus",
+    "alias_normalized": "helianthus cultus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus erythrocarpus",
+    "alias_normalized": "helianthus erythrocarpus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus grandiflorus",
+    "alias_normalized": "helianthus grandiflorus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus indicus",
+    "alias_normalized": "helianthus indicus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus jaegeri",
+    "alias_normalized": "helianthus jaegeri",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus lenticularis",
+    "alias_normalized": "helianthus lenticularis",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus lindheimerianus",
+    "alias_normalized": "helianthus lindheimerianus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus macrocarpus",
+    "alias_normalized": "helianthus macrocarpus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus multiflorus",
+    "alias_normalized": "helianthus multiflorus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus ovatus",
+    "alias_normalized": "helianthus ovatus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus petiolaris",
+    "alias_normalized": "helianthus petiolaris",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus platycephalus",
+    "alias_normalized": "helianthus platycephalus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus pumilus",
+    "alias_normalized": "helianthus pumilus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus ruderalis",
+    "alias_normalized": "helianthus ruderalis",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus tubaeformis",
+    "alias_normalized": "helianthus tubaeformis",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus ultiflorus",
+    "alias_normalized": "helianthus ultiflorus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Helianthus uniflorus",
+    "alias_normalized": "helianthus uniflorus",
+    "canonical_gbif_id": 9206251,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ocimum citriodorum",
+    "alias_normalized": "ocimum citriodorum",
+    "canonical_gbif_id": 2927096,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ocimum odorum",
+    "alias_normalized": "ocimum odorum",
+    "canonical_gbif_id": 2927096,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ocimum urticaefolium",
+    "alias_normalized": "ocimum urticaefolium",
+    "canonical_gbif_id": 2927096,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Calamintha arvensis",
+    "alias_normalized": "calamintha arvensis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha agrestis",
+    "alias_normalized": "mentha agrestis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha agrestris",
+    "alias_normalized": "mentha agrestris",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha albae-carolinae",
+    "alias_normalized": "mentha albae-carolinae",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha alberti",
+    "alias_normalized": "mentha alberti",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha albertiae",
+    "alias_normalized": "mentha albertiae",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha allionii",
+    "alias_normalized": "mentha allionii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha angustifolia",
+    "alias_normalized": "mentha angustifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha anomala",
+    "alias_normalized": "mentha anomala",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha approximata",
+    "alias_normalized": "mentha approximata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha arenaria",
+    "alias_normalized": "mentha arenaria",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha arguta",
+    "alias_normalized": "mentha arguta",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha argutissima",
+    "alias_normalized": "mentha argutissima",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha arvensihirsuta",
+    "alias_normalized": "mentha arvensihirsuta",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha arvensiplicata",
+    "alias_normalized": "mentha arvensiplicata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha arvicola",
+    "alias_normalized": "mentha arvicola",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha atrovirens",
+    "alias_normalized": "mentha atrovirens",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha austriaca",
+    "alias_normalized": "mentha austriaca",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha badensis",
+    "alias_normalized": "mentha badensis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha baguetiana",
+    "alias_normalized": "mentha baguetiana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha barbata",
+    "alias_normalized": "mentha barbata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha bracteolata",
+    "alias_normalized": "mentha bracteolata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha campestris",
+    "alias_normalized": "mentha campestris",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha campicola",
+    "alias_normalized": "mentha campicola",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha canadensis",
+    "alias_normalized": "mentha canadensis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha collina",
+    "alias_normalized": "mentha collina",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha cuneifolia",
+    "alias_normalized": "mentha cuneifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha deflexa",
+    "alias_normalized": "mentha deflexa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha densiflora",
+    "alias_normalized": "mentha densiflora",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha densifoliata",
+    "alias_normalized": "mentha densifoliata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha diffusa",
+    "alias_normalized": "mentha diffusa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha dissitiflora",
+    "alias_normalized": "mentha dissitiflora",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha distans",
+    "alias_normalized": "mentha distans",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha divaricata",
+    "alias_normalized": "mentha divaricata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha divergens",
+    "alias_normalized": "mentha divergens",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha dubia",
+    "alias_normalized": "mentha dubia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha duffourii",
+    "alias_normalized": "mentha duffourii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha duftschmidii",
+    "alias_normalized": "mentha duftschmidii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha ehrhartiana",
+    "alias_normalized": "mentha ehrhartiana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha exigua",
+    "alias_normalized": "mentha exigua",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha flagellifera",
+    "alias_normalized": "mentha flagellifera",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha flexuosa",
+    "alias_normalized": "mentha flexuosa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha florida",
+    "alias_normalized": "mentha florida",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha fluviatilis",
+    "alias_normalized": "mentha fluviatilis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha fochii",
+    "alias_normalized": "mentha fochii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha foliicoma",
+    "alias_normalized": "mentha foliicoma",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha fontana",
+    "alias_normalized": "mentha fontana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha fontqueri",
+    "alias_normalized": "mentha fontqueri",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha fossicola",
+    "alias_normalized": "mentha fossicola",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha gallica",
+    "alias_normalized": "mentha gallica",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha gentiliformis",
+    "alias_normalized": "mentha gentiliformis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha gentilis",
+    "alias_normalized": "mentha gentilis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha gintliana",
+    "alias_normalized": "mentha gintliana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha gracilescens",
+    "alias_normalized": "mentha gracilescens",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha graveolens",
+    "alias_normalized": "mentha graveolens",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha hillebrandtii",
+    "alias_normalized": "mentha hillebrandtii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha hispidula",
+    "alias_normalized": "mentha hispidula",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha hostii",
+    "alias_normalized": "mentha hostii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha intermedia",
+    "alias_normalized": "mentha intermedia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha jahniana",
+    "alias_normalized": "mentha jahniana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha joffrei",
+    "alias_normalized": "mentha joffrei",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha kitaibeliana",
+    "alias_normalized": "mentha kitaibeliana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha lamiifolia",
+    "alias_normalized": "mentha lamiifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha lamprophyllos",
+    "alias_normalized": "mentha lamprophyllos",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha lanceolata",
+    "alias_normalized": "mentha lanceolata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha lapponica",
+    "alias_normalized": "mentha lapponica",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha lata",
+    "alias_normalized": "mentha lata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha latifolia",
+    "alias_normalized": "mentha latifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha latissima",
+    "alias_normalized": "mentha latissima",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha laxa",
+    "alias_normalized": "mentha laxa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha longibracteata",
+    "alias_normalized": "mentha longibracteata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha maculata",
+    "alias_normalized": "mentha maculata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha marrubiastrum",
+    "alias_normalized": "mentha marrubiastrum",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha melissifolia",
+    "alias_normalized": "mentha melissifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha minor",
+    "alias_normalized": "mentha minor",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha moenchii",
+    "alias_normalized": "mentha moenchii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha moldavica",
+    "alias_normalized": "mentha moldavica",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha mosana",
+    "alias_normalized": "mentha mosana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha multiflora",
+    "alias_normalized": "mentha multiflora",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha mutabilis",
+    "alias_normalized": "mentha mutabilis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha neesiana",
+    "alias_normalized": "mentha neesiana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha nemorosa",
+    "alias_normalized": "mentha nemorosa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha nemorum",
+    "alias_normalized": "mentha nemorum",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha nessiana",
+    "alias_normalized": "mentha nessiana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha nobilis",
+    "alias_normalized": "mentha nobilis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha nummularia",
+    "alias_normalized": "mentha nummularia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha obtusata",
+    "alias_normalized": "mentha obtusata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha obtusodentata",
+    "alias_normalized": "mentha obtusodentata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha ocymoides",
+    "alias_normalized": "mentha ocymoides",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha odorata",
+    "alias_normalized": "mentha odorata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha origanifolia",
+    "alias_normalized": "mentha origanifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha ovata",
+    "alias_normalized": "mentha ovata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha palitzensis",
+    "alias_normalized": "mentha palitzensis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha paludosa",
+    "alias_normalized": "mentha paludosa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha palustris",
+    "alias_normalized": "mentha palustris",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha parietariifolia",
+    "alias_normalized": "mentha parietariifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha parvifolia",
+    "alias_normalized": "mentha parvifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha parvula",
+    "alias_normalized": "mentha parvula",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha pascuorum",
+    "alias_normalized": "mentha pascuorum",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha pastoris",
+    "alias_normalized": "mentha pastoris",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha piersiana",
+    "alias_normalized": "mentha piersiana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha pilosa",
+    "alias_normalized": "mentha pilosa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha pilosella",
+    "alias_normalized": "mentha pilosella",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha plagensis",
+    "alias_normalized": "mentha plagensis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha plicata",
+    "alias_normalized": "mentha plicata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha polymorpha",
+    "alias_normalized": "mentha polymorpha",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha praeclara",
+    "alias_normalized": "mentha praeclara",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha praecox",
+    "alias_normalized": "mentha praecox",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha praticola",
+    "alias_normalized": "mentha praticola",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha procumbens",
+    "alias_normalized": "mentha procumbens",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha prostrata",
+    "alias_normalized": "mentha prostrata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha pulchella",
+    "alias_normalized": "mentha pulchella",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha pulegiformis",
+    "alias_normalized": "mentha pulegiformis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha pumila",
+    "alias_normalized": "mentha pumila",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha rigida",
+    "alias_normalized": "mentha rigida",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha riviniana",
+    "alias_normalized": "mentha riviniana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha rothii",
+    "alias_normalized": "mentha rothii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha rotundata",
+    "alias_normalized": "mentha rotundata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha ruderalis",
+    "alias_normalized": "mentha ruderalis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha ruralis",
+    "alias_normalized": "mentha ruralis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha salebrosa",
+    "alias_normalized": "mentha salebrosa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha sativa",
+    "alias_normalized": "mentha sativa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha schreberi",
+    "alias_normalized": "mentha schreberi",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha scrophulariaefolia",
+    "alias_normalized": "mentha scrophulariaefolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha scrophulariifolia",
+    "alias_normalized": "mentha scrophulariifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha segetalis",
+    "alias_normalized": "mentha segetalis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha serrata",
+    "alias_normalized": "mentha serrata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha silvicola",
+    "alias_normalized": "mentha silvicola",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha simplex",
+    "alias_normalized": "mentha simplex",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha slichoviensis",
+    "alias_normalized": "mentha slichoviensis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha sparsiflora",
+    "alias_normalized": "mentha sparsiflora",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha subcollina",
+    "alias_normalized": "mentha subcollina",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha subcordata",
+    "alias_normalized": "mentha subcordata",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha subfontanea",
+    "alias_normalized": "mentha subfontanea",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha subinodora",
+    "alias_normalized": "mentha subinodora",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha sylvatica",
+    "alias_normalized": "mentha sylvatica",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha tenuicaulis",
+    "alias_normalized": "mentha tenuicaulis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha tenuifolia",
+    "alias_normalized": "mentha tenuifolia",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha thayana",
+    "alias_normalized": "mentha thayana",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha uliginosa",
+    "alias_normalized": "mentha uliginosa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha vanhaesendonckii",
+    "alias_normalized": "mentha vanhaesendonckii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha varians",
+    "alias_normalized": "mentha varians",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha verisimilis",
+    "alias_normalized": "mentha verisimilis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha versannii",
+    "alias_normalized": "mentha versannii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha villosa",
+    "alias_normalized": "mentha villosa",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha viridula",
+    "alias_normalized": "mentha viridula",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha xgentilis",
+    "alias_normalized": "mentha xgentilis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha xgracilis",
+    "alias_normalized": "mentha xgracilis",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha comatula",
+    "alias_normalized": "mentha comatula",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha reichenbachii",
+    "alias_normalized": "mentha reichenbachii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Mentha sarntheinii",
+    "alias_normalized": "mentha sarntheinii",
+    "canonical_gbif_id": 2927192,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Melissa cretica",
+    "alias_normalized": "melissa cretica",
+    "canonical_gbif_id": 5341394,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ocimum frutescens",
+    "alias_normalized": "ocimum frutescens",
+    "canonical_gbif_id": 5341394,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Perilla ocymoides",
+    "alias_normalized": "perilla ocymoides",
+    "canonical_gbif_id": 5341394,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Perilla urticifolia",
+    "alias_normalized": "perilla urticifolia",
+    "canonical_gbif_id": 5341394,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Bifora loureiroi",
+    "alias_normalized": "bifora loureiroi",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Coriandropsis syriaca",
+    "alias_normalized": "coriandropsis syriaca",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Coriandrum diversifolium",
+    "alias_normalized": "coriandrum diversifolium",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Coriandrum globosum",
+    "alias_normalized": "coriandrum globosum",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Coriandrum majus",
+    "alias_normalized": "coriandrum majus",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Coriandrum melphitense",
+    "alias_normalized": "coriandrum melphitense",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cuminum cyminum",
+    "alias_normalized": "cuminum cyminum",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Selinum coriandrum",
+    "alias_normalized": "selinum coriandrum",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sium coriandrum",
+    "alias_normalized": "sium coriandrum",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Sium coriaudrum",
+    "alias_normalized": "sium coriaudrum",
+    "canonical_gbif_id": 3034871,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Allium bouddae",
+    "alias_normalized": "allium bouddae",
+    "canonical_gbif_id": 2856504,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Allium kashgaricum",
+    "alias_normalized": "allium kashgaricum",
+    "canonical_gbif_id": 2856504,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cepa fissilis",
+    "alias_normalized": "cepa fissilis",
+    "canonical_gbif_id": 2856504,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cepa fistulosa",
+    "alias_normalized": "cepa fistulosa",
+    "canonical_gbif_id": 2856504,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Cepa ventricosa",
+    "alias_normalized": "cepa ventricosa",
+    "canonical_gbif_id": 2856504,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Kepa fistulosa",
+    "alias_normalized": "kepa fistulosa",
+    "canonical_gbif_id": 2856504,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Phyllodolon fistulosum",
+    "alias_normalized": "phyllodolon fistulosum",
+    "canonical_gbif_id": 2856504,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Porrum fistulosum",
+    "alias_normalized": "porrum fistulosum",
+    "canonical_gbif_id": 2856504,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Convolvulus adansonii",
+    "alias_normalized": "convolvulus adansonii",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Convolvulus argyi",
+    "alias_normalized": "convolvulus argyi",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Convolvulus clappertonii",
+    "alias_normalized": "convolvulus clappertonii",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Convolvulus repens",
+    "alias_normalized": "convolvulus repens",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Convolvulus rostratus",
+    "alias_normalized": "convolvulus rostratus",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ipomoea clappertonii",
+    "alias_normalized": "ipomoea clappertonii",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ipomoea glenieii",
+    "alias_normalized": "ipomoea glenieii",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ipomoea natans",
+    "alias_normalized": "ipomoea natans",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ipomoea repens",
+    "alias_normalized": "ipomoea repens",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ipomoea reptans",
+    "alias_normalized": "ipomoea reptans",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ipomoea sagittifolia",
+    "alias_normalized": "ipomoea sagittifolia",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ipomoea sagittiformis",
+    "alias_normalized": "ipomoea sagittiformis",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ipomoea subdentata",
+    "alias_normalized": "ipomoea subdentata",
+    "canonical_gbif_id": 2928525,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lactuca capitata",
+    "alias_normalized": "lactuca capitata",
+    "canonical_gbif_id": 7403263,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lactuca cracoviensis",
+    "alias_normalized": "lactuca cracoviensis",
+    "canonical_gbif_id": 7403263,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lactuca crispa",
+    "alias_normalized": "lactuca crispa",
+    "canonical_gbif_id": 7403263,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lactuca esculenta",
+    "alias_normalized": "lactuca esculenta",
+    "canonical_gbif_id": 7403263,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lactuca integrata",
+    "alias_normalized": "lactuca integrata",
+    "canonical_gbif_id": 7403263,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lactuca integrifolia",
+    "alias_normalized": "lactuca integrifolia",
+    "canonical_gbif_id": 7403263,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lactuca laciniata",
+    "alias_normalized": "lactuca laciniata",
+    "canonical_gbif_id": 7403263,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lactuca palmata",
+    "alias_normalized": "lactuca palmata",
+    "canonical_gbif_id": 7403263,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Lactuca romana",
+    "alias_normalized": "lactuca romana",
+    "canonical_gbif_id": 7403263,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum conoide",
+    "alias_normalized": "capsicum conoide",
+    "canonical_gbif_id": 8403992,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum crispum",
+    "alias_normalized": "capsicum crispum",
+    "canonical_gbif_id": 8403992,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum curvipes",
+    "alias_normalized": "capsicum curvipes",
+    "canonical_gbif_id": 8403992,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum fastigiatum",
+    "alias_normalized": "capsicum fastigiatum",
+    "canonical_gbif_id": 8403992,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum indicum",
+    "alias_normalized": "capsicum indicum",
+    "canonical_gbif_id": 8403992,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Capsicum minimum",
+    "alias_normalized": "capsicum minimum",
+    "canonical_gbif_id": 8403992,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Andropogon cerifer",
+    "alias_normalized": "andropogon cerifer",
+    "canonical_gbif_id": 2705275,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Andropogon ceriferus",
+    "alias_normalized": "andropogon ceriferus",
+    "canonical_gbif_id": 2705275,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Andropogon citratus",
+    "alias_normalized": "andropogon citratus",
+    "canonical_gbif_id": 2705275,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Andropogon citriodorus",
+    "alias_normalized": "andropogon citriodorus",
+    "canonical_gbif_id": 2705275,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Andropogon roxburghii",
+    "alias_normalized": "andropogon roxburghii",
+    "canonical_gbif_id": 2705275,
+    "source": "gbif_synonym"
+  },
+  {
+    "alias": "Ndropogon schoenanthus",
+    "alias_normalized": "ndropogon schoenanthus",
+    "canonical_gbif_id": 2705275,
+    "source": "gbif_synonym"
+  }
+]
