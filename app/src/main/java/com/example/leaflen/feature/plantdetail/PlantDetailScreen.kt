@@ -33,6 +33,8 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.outlined.FavoriteBorder
 import androidx.compose.material.icons.outlined.Eco
 import androidx.compose.material.icons.outlined.Opacity
 import androidx.compose.material.icons.outlined.Thermostat
@@ -44,6 +46,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
@@ -66,6 +69,8 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontStyle
@@ -103,7 +108,8 @@ fun PlantDetailScreen(
         snackbar = snackbar,
         onBack = onBack,
         onPlantClick = onPlantClick,
-        onAddToGarden = viewModel::addToGarden
+        onAddToGarden = viewModel::addToGarden,
+        onToggleFavorite = viewModel::toggleFavorite
     )
 }
 
@@ -117,7 +123,8 @@ fun PlantDetailContent(
     snackbar: SnackbarHostState = remember { SnackbarHostState() },
     onBack: () -> Unit = {},
     onPlantClick: (String) -> Unit = {},
-    onAddToGarden: () -> Unit = {}
+    onAddToGarden: () -> Unit = {},
+    onToggleFavorite: () -> Unit = {}
 ) {
     var tab by rememberSaveable { mutableIntStateOf(0) }
     var treatment by remember { mutableStateOf<DiseaseInfo?>(null) }
@@ -145,7 +152,7 @@ fun PlantDetailContent(
               val scroll = rememberScrollState()
               Column(Modifier.fillMaxSize().verticalScroll(scroll)) {
                 val shown = state.gardenTarget
-                Hero(shown.imageUrl ?: state.plant.imageUrl, onBack)
+                Hero(shown.imageUrl ?: state.plant.imageUrl, onBack, state.isFavorite, onToggleFavorite)
                 Header(shown, state.lookup.care)
                 Tabs(selected = tab, onSelect = { tab = it })
                 Column(
@@ -189,7 +196,7 @@ private fun StatusBarScrim(overContent: Boolean) {
 }
 
 @Composable
-private fun Hero(imageUrl: String?, onBack: () -> Unit) {
+private fun Hero(imageUrl: String?, onBack: () -> Unit, isFavorite: Boolean, onToggleFavorite: () -> Unit) {
     val statusBar = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
     Box(
         Modifier
@@ -219,6 +226,38 @@ private fun Hero(imageUrl: String?, onBack: () -> Unit) {
                 .align(Alignment.TopStart)
                 .statusBarsPadding()
                 .padding(16.dp)
+        )
+        FavoriteButton(
+            isFavorite,
+            onToggleFavorite,
+            Modifier
+                .align(Alignment.TopEnd)
+                .statusBarsPadding()
+                .padding(16.dp)
+        )
+    }
+}
+
+private val FavoriteRed = Color(0xFFE53935)
+
+/** F4.2: nút "Lưu vào yêu thích" của artboard PlantDetail (artboard vẽ dấu trang, đã đổi sang trái tim). */
+@Composable
+private fun FavoriteButton(isFavorite: Boolean, onToggle: () -> Unit, modifier: Modifier = Modifier) {
+    val label = if (isFavorite) "Bỏ khỏi yêu thích" else "Lưu vào yêu thích"
+    Box(
+        modifier
+            .size(44.dp)
+            .clip(CircleShape)
+            .background(Color.White.copy(alpha = 0.92f))
+            .semantics { selected = isFavorite }
+            .clickable(onClickLabel = label, role = Role.Button, onClick = onToggle),
+        contentAlignment = Alignment.Center
+    ) {
+        Icon(
+            if (isFavorite) Icons.Filled.Favorite else Icons.Outlined.FavoriteBorder,
+            contentDescription = label,
+            tint = if (isFavorite) FavoriteRed else LocalContentColor.current,
+            modifier = Modifier.size(21.dp)
         )
     }
 }

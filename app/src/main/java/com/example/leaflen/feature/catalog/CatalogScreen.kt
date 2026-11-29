@@ -100,7 +100,8 @@ fun CatalogContent(
                 when {
                     state.noSearchResult -> NoResult(state.suggestions, onScan, onSuggestion = onQuery)
                     state.isEmpty -> Text(
-                        "Không có cây nào khớp bộ lọc.",
+                        if (state.filter == CatalogFilter.FAVORITES) "Chưa có cây yêu thích. Bấm hình trái tim ở trang chi tiết cây để lưu vào đây."
+                        else "Không có cây nào khớp bộ lọc.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         modifier = Modifier.padding(horizontal = 20.dp, vertical = 24.dp)

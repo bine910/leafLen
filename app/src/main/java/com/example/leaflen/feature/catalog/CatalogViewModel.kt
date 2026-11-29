@@ -6,6 +6,7 @@ import com.example.leaflen.core.common.searchKey
 import com.example.leaflen.domain.model.CatalogEntry
 import com.example.leaflen.domain.model.Plant
 import com.example.leaflen.domain.repository.CatalogRepository
+import com.example.leaflen.domain.repository.FavoriteRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -19,7 +20,8 @@ import javax.inject.Inject
 
 @HiltViewModel
 class CatalogViewModel @Inject constructor(
-    private val catalog: CatalogRepository
+    private val catalog: CatalogRepository,
+    private val favorites: FavoriteRepository
 ) : ViewModel() {
 
     private val query = MutableStateFlow("")
@@ -37,13 +39,19 @@ class CatalogViewModel @Inject constructor(
     }
 
     val uiState: StateFlow<CatalogUiState> =
-        combine(seed, catalog.observeScannedSpecies(), query, filter) { seed, scanned, query, filter ->
+        combine(seed, catalog.observeScannedSpecies(), favorites.observeFavoritePlants(), query, filter) { seed, scanned, favorites, query, filter ->
             val key = query.searchKey()
+            val favoriteNames = favorites.mapTo(HashSet()) { it.scientificName }
             val plants = seed
-                .filter { filter.accepts(it.entry) }
+                .filter { filter.accepts(it.entry, favoriteNames) }
                 .filter { key.isEmpty() || it.keys.any { k -> k.contains(key) } }
                 .map { it.toCard() }
-            val scannedCards = if (filter != CatalogFilter.ALL) emptyList() else scanned
+            val extra = when (filter) {
+                CatalogFilter.ALL -> scanned
+                CatalogFilter.FAVORITES -> favorites.filterNot { it.isSeed }
+                else -> emptyList()
+            }
+            val scannedCards = extra
                 .filter { key.isEmpty() || listOf(it.displayName, it.scientificName).any { n -> n.searchKey().contains(key) } }
                 .sortedWith(compareBy(viCollator) { it.displayName })
                 .map { CatalogCard(it.scientificName, it.displayName, it.imageUrl) }
@@ -91,10 +99,11 @@ class CatalogViewModel @Inject constructor(
 
         private fun Plant.title(): String = vietnameseName ?: displayName
 
-        internal fun CatalogFilter.accepts(entry: CatalogEntry): Boolean {
+        internal fun CatalogFilter.accepts(entry: CatalogEntry, favorites: Set<String>): Boolean {
             val care = entry.care
             return when (this) {
                 CatalogFilter.ALL -> true
+                CatalogFilter.FAVORITES -> entry.plant.scientificName in favorites
                 CatalogFilter.INDOOR -> care?.lightLevel in INDOOR_LIGHT
                 CatalogFilter.EASY -> care?.careLevel == "easy"
                 CatalogFilter.SAFE -> care != null && !care.toxicToPets

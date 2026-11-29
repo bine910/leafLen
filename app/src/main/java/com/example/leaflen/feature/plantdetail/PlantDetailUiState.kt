@@ -13,12 +13,14 @@ sealed interface PlantDetailUiState {
      * @param lookup kết quả cascade của [plant]; cây seed tự khớp chính nó ở bậc 1–2
      * @param diseases bệnh mô hình nhận ra cho loài này (rỗng nếu ngoài 19 loài)
      * @param gardenCount số chậu của [gardenTarget] đã có trong vườn
+     * @param isFavorite [gardenTarget] đã nằm trong bộ sưu tập yêu thích (F4.2)
      */
     data class Ready(
         val plant: Plant,
         val lookup: SpeciesLookup,
         val diseases: List<DiseaseInfo> = emptyList(),
-        val gardenCount: Int = 0
+        val gardenCount: Int = 0,
+        val isFavorite: Boolean = false
     ) : PlantDetailUiState {
         /** Khớp seed thì dùng cây seed (nối được plant_care), không thì loài gốc — cùng quy tắc màn Kết quả. */
         val gardenTarget: Plant get() = lookup.seedPlant ?: plant

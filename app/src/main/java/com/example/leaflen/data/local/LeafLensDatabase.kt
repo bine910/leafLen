@@ -8,6 +8,8 @@ import androidx.sqlite.db.SupportSQLiteDatabase
 import com.example.leaflen.data.local.converter.Converters
 import com.example.leaflen.data.local.dao.CareLogDao
 import com.example.leaflen.data.local.dao.DiseaseDao
+import com.example.leaflen.data.local.dao.FavoriteDao
+import com.example.leaflen.data.local.entity.FavoriteEntity
 import com.example.leaflen.data.local.dao.MyPlantDao
 import com.example.leaflen.data.local.dao.NotificationLogDao
 import com.example.leaflen.data.local.dao.PlantAliasDao
@@ -35,9 +37,10 @@ import com.example.leaflen.data.local.entity.SeedMetaEntity
         CareLogEntity::class,
         ScanHistoryEntity::class,
         SeedMetaEntity::class,
-        NotificationLogEntity::class
+        NotificationLogEntity::class,
+        FavoriteEntity::class
     ],
-    version = 7,
+    version = 8,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
@@ -61,6 +64,16 @@ abstract class LeafLensDatabase : RoomDatabase() {
             }
         }
 
+        /** Cây yêu thích (F4.2). SQL chép đúng từ schemas/…/8.json. */
+        val MIGRATION_7_8 = object : Migration(7, 8) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(
+                    "CREATE TABLE IF NOT EXISTS `favorites` (`scientificName` TEXT NOT NULL, " +
+                        "`createdAt` INTEGER NOT NULL, PRIMARY KEY(`scientificName`))"
+                )
+            }
+        }
+
         private const val CREATE_NOTIFICATION_LOG = "CREATE TABLE IF NOT EXISTS `notification_log` (" +
             "`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `myPlantId` INTEGER NOT NULL, " +
             "`title` TEXT NOT NULL, `text` TEXT NOT NULL, `postedAt` INTEGER NOT NULL, `readAt` INTEGER, " +
@@ -77,4 +90,5 @@ abstract class LeafLensDatabase : RoomDatabase() {
     abstract fun scanHistoryDao(): ScanHistoryDao
     abstract fun seedMetaDao(): SeedMetaDao
     abstract fun notificationLogDao(): NotificationLogDao
+    abstract fun favoriteDao(): FavoriteDao
 }

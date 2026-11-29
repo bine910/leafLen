@@ -8,10 +8,12 @@ import com.example.leaflen.data.repository.CatalogRepositoryImpl
 import com.example.leaflen.domain.model.CatalogEntry
 import com.example.leaflen.domain.model.Plant
 import com.example.leaflen.domain.repository.CatalogRepository
+import com.example.leaflen.domain.repository.FavoriteRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
@@ -52,10 +54,18 @@ class CatalogViewModelTest {
         override fun observeScannedSpecies(): Flow<List<Plant>> = scanned
     }
 
-    private val daisy = Plant(scientificName = "Bellis perennis", commonNames = listOf("Daisy"))
+    private class FakeFavorites(favorites: List<Plant>) : FavoriteRepository {
+        val plants = MutableStateFlow(favorites)
+        override fun observeFavoritePlants(): Flow<List<Plant>> = plants
+        override fun observeIsFavorite(scientificName: String): Flow<Boolean> = plants.map { list -> list.any { it.scientificName == scientificName } }
+        override suspend fun setFavorite(scientificName: String, favorite: Boolean) = Unit
+    }
 
-    private fun TestScope.start(scanned: List<Plant> = emptyList()): CatalogViewModel {
-        val vm = CatalogViewModel(FakeCatalog(seed, scanned))
+    private val daisy = Plant(scientificName = "Bellis perennis", commonNames = listOf("Daisy"))
+    private fun seedPlant(title: String) = seed.single { it.plant.vietnameseName == title }.plant
+
+    private fun TestScope.start(scanned: List<Plant> = emptyList(), favorites: List<Plant> = emptyList()): CatalogViewModel {
+        val vm = CatalogViewModel(FakeCatalog(seed, scanned), FakeFavorites(favorites))
         backgroundScope.launch { vm.uiState.collect {} }
         advanceUntilIdle()
         return vm
@@ -122,6 +132,28 @@ class CatalogViewModelTest {
         vm.setFilter(CatalogFilter.ALL); vm.setQuery("bellis"); advanceUntilIdle()
         assertTrue(vm.ready.plants.isEmpty())
         assertEquals(listOf("Daisy"), vm.ready.scanned.map { it.title })
+        assertFalse(vm.ready.noSearchResult)
+    }
+
+    // --- F4.2 ---
+
+    @Test
+    fun favoritesChipShowsSeedAndScannedFavoritesOnly() = runTest {
+        val vm = start(scanned = listOf(daisy), favorites = listOf(seedPlant("Lưỡi hổ"), seedPlant("Kim tiền"), daisy))
+        vm.setFilter(CatalogFilter.FAVORITES); advanceUntilIdle()
+        assertEquals(listOf("Kim tiền", "Lưỡi hổ"), vm.titles)
+        assertEquals(listOf("Daisy"), vm.ready.scanned.map { it.title })
+
+        vm.setQuery("kim"); advanceUntilIdle()
+        assertEquals(listOf("Kim tiền"), vm.titles)
+        assertTrue(vm.ready.scanned.isEmpty())
+    }
+
+    @Test
+    fun favoritesChipIsEmptyWithoutFavorites() = runTest {
+        val vm = start(scanned = listOf(daisy))
+        vm.setFilter(CatalogFilter.FAVORITES); advanceUntilIdle()
+        assertTrue(vm.ready.isEmpty)
         assertFalse(vm.ready.noSearchResult)
     }
 

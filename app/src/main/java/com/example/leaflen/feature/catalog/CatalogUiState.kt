@@ -10,6 +10,8 @@ data class CatalogCard(
 
 enum class CatalogFilter(val label: String) {
     ALL("Tất cả"),
+    /** F4.2: bộ sưu tập, gồm cả loài đã quét ngoài 65 cây. */
+    FAVORITES("Yêu thích"),
     /** Chịu được ánh sáng trong nhà (sáng gián tiếp hoặc chịu bóng). */
     INDOOR("Trong nhà"),
     EASY("Dễ chăm"),
@@ -22,7 +24,8 @@ sealed interface CatalogUiState {
 
     /**
      * @param plants cây seed đã lọc và tìm, sắp theo tên Việt
-     * @param scanned loài đã quét ngoài 65 cây; chỉ có ở [CatalogFilter.ALL] vì không có dữ liệu để lọc
+     * @param scanned loài đã quét ngoài 65 cây; chỉ có ở [CatalogFilter.ALL] và [CatalogFilter.FAVORITES]
+     *   vì không có dữ liệu chăm sóc để lọc
      * @param suggestions "Có thể bạn tìm" khi tìm không ra gì
      */
     data class Ready(

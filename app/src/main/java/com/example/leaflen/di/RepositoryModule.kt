@@ -7,6 +7,8 @@ import com.example.leaflen.data.repository.NotificationRepositoryImpl
 import com.example.leaflen.domain.repository.NotificationRepository
 import com.example.leaflen.data.repository.PlantRepositoryImpl
 import com.example.leaflen.data.ml.DiseaseClassifier
+import com.example.leaflen.data.repository.FavoriteRepositoryImpl
+import com.example.leaflen.domain.repository.FavoriteRepository
 import com.example.leaflen.data.repository.QuotaRepositoryImpl
 import com.example.leaflen.domain.repository.QuotaRepository
 import com.example.leaflen.data.repository.ScanRepositoryImpl
@@ -48,6 +50,9 @@ abstract class RepositoryModule {
     @Binds
     @Singleton
     abstract fun bindQuotaRepository(impl: QuotaRepositoryImpl): QuotaRepository
+
+    @Binds
+    abstract fun bindFavoriteRepository(impl: FavoriteRepositoryImpl): FavoriteRepository
 
     @Binds
     abstract fun bindCatalogRepository(impl: CatalogRepositoryImpl): CatalogRepository

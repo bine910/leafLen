@@ -13,6 +13,7 @@ import com.example.leaflen.domain.model.SpeciesLookup
 import android.net.Uri
 import com.example.leaflen.domain.model.CareEntry
 import com.example.leaflen.domain.model.GardenPlant
+import com.example.leaflen.domain.repository.FavoriteRepository
 import com.example.leaflen.domain.repository.GardenRepository
 import kotlinx.coroutines.flow.flowOf
 import com.example.leaflen.domain.repository.PlantRepository
@@ -103,11 +104,25 @@ class PlantDetailViewModelTest {
         override suspend fun delete(id: Long) = Unit
     }
 
-    private fun viewModel(name: String, garden: GardenRepository = FakeGarden()) = PlantDetailViewModel(
+    private class FakeFavorites : FavoriteRepository {
+        val names = MutableStateFlow<Set<String>>(emptySet())
+        override fun observeFavoritePlants(): Flow<List<Plant>> = emptyFlow()
+        override fun observeIsFavorite(scientificName: String) = names.map { scientificName in it }
+        override suspend fun setFavorite(scientificName: String, favorite: Boolean) {
+            names.value = if (favorite) names.value + scientificName else names.value - scientificName
+        }
+    }
+
+    private fun viewModel(
+        name: String,
+        garden: GardenRepository = FakeGarden(),
+        favorites: FavoriteRepository = FakeFavorites()
+    ) = PlantDetailViewModel(
         SavedStateHandle(mapOf("scientificName" to name)),
         FakePlants(seedPlants + adansonii),
         FakeMatcher(),
-        garden
+        garden,
+        favorites
     )
 
     private fun PlantDetailViewModel.ready() = uiState.value as PlantDetailUiState.Ready
@@ -158,5 +173,38 @@ class PlantDetailViewModelTest {
 
         assertEquals(listOf("Aloe vera" to aloe.vietnameseName, "Aloe vera" to aloe.vietnameseName), garden.added.value)
         assertEquals(2, vm.ready().gardenCount)
+    }
+
+    // --- F4.2 ---
+
+    @Test
+    fun `bật rồi tắt yêu thích, nút và snackbar theo đúng trạng thái`() = runTest(dispatcher) {
+        val favorites = FakeFavorites()
+        val vm = viewModel("Aloe vera", favorites = favorites)
+        advanceUntilIdle()
+        assertEquals(false, vm.ready().isFavorite)
+
+        vm.toggleFavorite()
+        advanceUntilIdle()
+        assertEquals(PlantDetailViewModel.FAVORITED_MESSAGE, vm.messages.first())
+        assertEquals(setOf("Aloe vera"), favorites.names.value)
+        assertTrue(vm.ready().isFavorite)
+
+        vm.toggleFavorite()
+        advanceUntilIdle()
+        assertEquals(PlantDetailViewModel.UNFAVORITED_MESSAGE, vm.messages.first())
+        assertTrue(favorites.names.value.isEmpty())
+        assertEquals(false, vm.ready().isFavorite)
+    }
+
+    @Test
+    fun `loài ngoài seed được lưu theo tên gốc`() = runTest(dispatcher) {
+        val favorites = FakeFavorites()
+        val vm = viewModel("Monstera adansonii", favorites = favorites)
+        advanceUntilIdle()
+
+        vm.toggleFavorite()
+        advanceUntilIdle()
+        assertEquals(setOf("Monstera adansonii"), favorites.names.value)
     }
 }
