@@ -76,6 +76,14 @@ private fun ready(species: SpeciesSection, diagnosis: Diagnosis) = ResultUiState
     Diagnosis.Uncertain
 ))
 
+@Preview(name = "F1.9 Giống bệnh trên loài khác", widthDp = 390, heightDp = 844)
+@Composable private fun Lookalike() {
+    val tomato = seed("Solanum lycopersicum", "Cà chua", "tomato", Coverage.FULL)
+    val potato = seed("Solanum tuberosum", "Khoai tây", "potato", Coverage.FULL)
+    val blight = DiseaseInfo("potato_early_blight", "Khoai tây", "Bệnh úa sớm", false, "fungal", null, "medium", "", "", "")
+    Screen(ready(found(tomato, 0.89f, "Solanum tuberosum" to 0.02f), Diagnosis.Lookalike(blight, tomato, potato)))
+}
+
 @Preview(name = "05f healthy_only", widthDp = 390, heightDp = 844)
 @Composable private fun HealthyOnly() {
     val blueberry = seed("Vaccinium corymbosum", "Việt quất", "blueberry", Coverage.HEALTHY_ONLY)

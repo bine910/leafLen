@@ -72,10 +72,44 @@ class DiagnosisPolicyTest {
         assertEquals(Diagnosis.Uncertain, diagnose(open, "snake_plant_healthy" to 0.55f, "snake_plant_anthracnose" to 0.45f))
     }
 
+    // --- F1.9: nhãn thuộc loài khác loài Pl@ntNet ---
+
     @Test
-    fun `label of another species is uncertain`() {
+    fun `confident disease label of another species is a lookalike`() {
         // Pl@ntNet nói cà chua, mô hình nói bệnh khoai tây
-        assertEquals(Diagnosis.Uncertain, diagnose(Gate.Open(plant("tomato")), "potato_early_blight" to 0.9f, "tomato_early_blight" to 0.05f))
+        val d = diagnose(Gate.Open(plant("tomato")), "potato_early_blight" to 0.9f, "tomato_early_blight" to 0.05f)
+        assertEquals(Diagnosis.Lookalike(diseases.getValue("potato_early_blight"), plant("tomato"), plant("potato")), d)
+    }
+
+    @Test
+    fun `lookalike needs the same thresholds`() {
+        val open = Gate.Open(plant("tomato"))
+        assertEquals(Diagnosis.Uncertain, diagnose(open, "potato_early_blight" to 0.49f, "tomato_early_blight" to 0.1f))
+        assertEquals(Diagnosis.Uncertain, diagnose(open, "potato_early_blight" to 0.55f, "tomato_early_blight" to 0.4f))
+    }
+
+    @Test
+    fun `healthy label of another species stays uncertain`() {
+        assertEquals(Diagnosis.Uncertain, diagnose(Gate.Open(plant("tomato")), "potato_healthy" to 0.9f, "tomato_healthy" to 0.05f))
+    }
+
+    @Test
+    fun `lookalike uses the longest label prefix`() {
+        val d = diagnose(Gate.Open(plant("tomato")), "pepper_bell_bacterial_spot" to 0.9f, "tomato_bacterial_spot" to 0.05f)
+        assertEquals("pepper_bell", (d as Diagnosis.Lookalike).labelPlant.modelPrefix)
+    }
+
+    @Test
+    fun `unconfirmed candidate never becomes a lookalike`() {
+        // 05c lấy loài ứng viên từ chính nhãn top-1, nên không thể lệch
+        val d = diagnose(Gate.NeedsConfirmation, "potato_early_blight" to 0.9f, "tomato_early_blight" to 0.05f)
+        assertTrue((d as Diagnosis.Unverified).ifConfirmed is Diagnosis.Disease)
+    }
+
+    @Test
+    fun `lookalike is not a garden health status`() {
+        val d = diagnose(Gate.Open(plant("tomato")), "potato_early_blight" to 0.9f, "tomato_early_blight" to 0.05f)
+        assertEquals(null, d.toHealth())
     }
 
     // --- coverage một chiều (planv4 2.4) ---

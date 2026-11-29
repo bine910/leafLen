@@ -10,8 +10,14 @@ sealed interface Diagnosis {
     /** 05d */
     data class Healthy(val confidence: Confidence) : Diagnosis
 
-    /** 05e — không đạt ngưỡng, hoặc nhãn thuộc loài khác loài Pl@ntNet */
+    /** 05e — không đạt ngưỡng, hoặc nhãn khoẻ mạnh của loài khác loài Pl@ntNet */
     data object Uncertain : Diagnosis
+
+    /**
+     * F1.9 — nhãn bệnh đạt ngưỡng nhưng thuộc [labelPlant], khác [plant] Pl@ntNet đã nhận dạng.
+     * Chỉ là tham khảo: "triệu chứng giống bệnh X trên B", không phải kết luận cho cây này.
+     */
+    data class Lookalike(val info: DiseaseInfo, val plant: Plant, val labelPlant: Plant) : Diagnosis
 
     /** 05f — không được nói "khoẻ mạnh" (planv4 2.4) */
     data class ScopeHealthyOnly(val plant: Plant) : Diagnosis

@@ -345,7 +345,7 @@ private fun DiseaseCard(
     val shown = (diagnosis as? Diagnosis.Unverified)?.ifConfirmed ?: diagnosis
     val palette = when (shown) {
         is Diagnosis.Healthy -> successPalette()
-        is Diagnosis.Disease, Diagnosis.Uncertain -> warningPalette()
+        is Diagnosis.Disease, is Diagnosis.Lookalike, Diagnosis.Uncertain -> warningPalette()
         else -> if (diagnosis is Diagnosis.Unverified) warningPalette() else neutralPalette()
     }
     val right = when (shown) {
@@ -361,6 +361,15 @@ private fun DiseaseCard(
                 SolidButton(palette, "Xem cách xử lý") { onTreatment(shown.info) }
             }
             is Diagnosis.Healthy -> Verdict(palette, Icons.Default.Check, "Cây khoẻ mạnh", "Không thấy dấu hiệu bệnh trên lá · độ chắc chắn ${confidenceText(shown.confidence)}")
+            is Diagnosis.Lookalike -> {
+                val disease = shown.info.diseaseVi.replaceFirstChar { it.lowercase() }
+                Verdict(
+                    palette, Icons.AutoMirrored.Outlined.HelpOutline,
+                    "Triệu chứng giống $disease trên ${shown.labelPlant.viLower()}",
+                    "Chỉ để tham khảo · chưa khớp loài ${shown.plant.viLower()} đã nhận dạng"
+                )
+                SolidButton(palette, "Xem cách xử lý") { onTreatment(shown.info) }
+            }
             Diagnosis.Uncertain -> {
                 Verdict(palette, Icons.AutoMirrored.Outlined.HelpOutline, "Có dấu hiệu bất thường nhưng chưa xác định rõ", null)
                 Body(palette, "Thử chụp lại gần hơn: một lá, đặt trên nền trơn như tờ giấy trắng hoặc lòng bàn tay.")

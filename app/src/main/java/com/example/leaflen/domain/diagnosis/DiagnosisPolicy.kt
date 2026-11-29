@@ -144,14 +144,18 @@ object DiagnosisPolicy {
         diseases: Map<String, DiseaseInfo>
     ): Diagnosis {
         val top = prediction[0]
-        // Nhãn thuộc loài khác loài đã gate (vd cà chua nhưng ra potato_early_blight) — F1.9 làm kỹ hơn ở P2
-        if (plantForLabel(top.label, modelPlants)?.modelPrefix != plant.modelPrefix) return Diagnosis.Uncertain
-
         val margin = top.score - (prediction.getOrNull(1)?.score ?: 0f)
         if (top.score < MIN_TOP1 || margin < MIN_MARGIN) return Diagnosis.Uncertain
+        val info = diseases[top.label] ?: return Diagnosis.Uncertain
+
+        // F1.9: nhãn thuộc loài khác (cà chua nhưng ra potato_early_blight) chỉ được nói "giống";
+        // nhãn khoẻ của loài khác không nói được gì về cây này (planv4 9.21)
+        val labelPlant = plantForLabel(top.label, modelPlants) ?: return Diagnosis.Uncertain
+        if (labelPlant.modelPrefix != plant.modelPrefix) {
+            return if (info.isHealthy) Diagnosis.Uncertain else Diagnosis.Lookalike(info, plant, labelPlant)
+        }
 
         val confidence = if (top.score >= HIGH_TOP1 && margin >= HIGH_MARGIN) Confidence.HIGH else Confidence.MEDIUM
-        val info = diseases[top.label] ?: return Diagnosis.Uncertain
         return if (info.isHealthy) Diagnosis.Healthy(confidence) else Diagnosis.Disease(info, confidence)
     }
 }

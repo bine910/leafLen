@@ -381,7 +381,7 @@ Các mã F đã có ở v3 giữ nguyên. Bổ sung:
 | **Mã** | **Tính năng** | **Ghi chú kỹ thuật** | **Giai đoạn** |
 | --- | --- | --- | --- |
 | F1.8 | Kiểm soát phạm vi chẩn đoán bệnh | Gate card bệnh bằng loài từ Pl@ntNet (mục 2.3) | **P1 — MVP** |
-| F1.9 | Đối chiếu chéo nhãn mô hình ↔ loài API | So tiền tố nhãn với tên loài, hạ giọng khi lệch | **P2 — Nâng cao** |
+| F1.9 | Đối chiếu chéo nhãn mô hình ↔ loài API | So tiền tố nhãn với tên loài, hạ giọng khi lệch (mục 9.42) | **P2 — Nâng cao** |
 | F1.10 | Trường `coverage` và câu phạm vi | Xử lý 5 loài một chiều (mục 2.4) | **P1 — MVP** |
 | F1.11 | Overlay hướng dẫn chụp lá | Một lá, nền trơn — kéo ảnh về gần phân bố train | **P1 — MVP** |
 | F2.5 | Seed 65 cây nạp sẵn khi cài | 4 file JSON trong `assets/`, seed qua repository (mục 6.1) | **P1 — MVP** |
@@ -607,7 +607,7 @@ Giữ nguyên bảng rủi ro v3, thêm chín dòng:
 22. **Cascade chỉ so với cây seed** (`inputName IS NOT NULL`). Loài cache từ API cũng có `gbifId`; không lọc thì lần scan sau khớp bậc 1 vào chính dòng cache, không có care lẫn coverage. *(02/11)*
 23. **Bậc 4 (chi) có số liệu chăm sóc chỉ khi chi có đúng 1 cây seed** ("lấy theo X cùng chi"); chi nhiều cây (Dracaena, Ficus, Solanum…) chỉ liệt kê cây cùng chi. **Bậc 5 (họ) không có số liệu**, chỉ tên họ + cây cùng họ. *(02/11)*
 24. **Gate mở khi khớp bậc 1–3 vào cây có `model_prefix`**; ngoại lệ duy nhất ở bậc 4 là chi *Opuntia* → `cactus` (`DiagnosisPolicy.GENUS_LEVEL_GATES`). *(02/11)*
-25. **Gate mở cho loài A nhưng nhãn top-1 thuộc loài B → "chưa xác định rõ"** (05e). F1.9 ở P2 thay bằng câu "triệu chứng giống bệnh X trên B". *(02/11)*
+25. **Gate mở cho loài A nhưng nhãn top-1 thuộc loài B → "chưa xác định rõ"** (05e). F1.9 ở P2 thay bằng câu "triệu chứng giống bệnh X trên B" — đã làm, xem mục 42. *(02/11)*
 26. **Tách loài từ nhãn bằng tiền tố dài nhất** trong tập `model_prefix`, không cắt ở dấu `_` đầu tiên (`cherry_including_sour_…`, `money_plant_…`, `pepper_bell_…`). *(02/11)*
 27. **Chuẩn hoá tên runtime (`ScientificName`) khớp 100% `normalize_key` của `build_seed.py`** trên 1263 tên, kiểm cả trên JVM lẫn regex ICU của Android (cờ `(?U)` không dùng được trên Android). *(02/11)*
 28. **`scan_history` lưu kết quả thô** (top loài Pl@ntNet, top-3 nhãn bệnh, loài người dùng chọn, câu trả lời xác nhận) và **tính lại** `Diagnosis` mỗi lần mở: hiệu chỉnh ngưỡng ở tuần 3 thì lịch sử cũ tự theo; mở lại lần quét cũ không tốn quota, không chạy lại mô hình. DB v5. *(02/11)*
@@ -623,6 +623,8 @@ Giữ nguyên bảng rủi ro v3, thêm chín dòng:
 38. **Từ DB v6 đổi schema phải có `Migration`** (vườn và nhật ký là dữ liệu thật); chỉ DB v1–4 còn được xoá làm lại. v6 thêm `my_plants.reminderMinuteOfDay` (mặc định 480 = 08:00) và `snoozedUntil`. *(09/11)*
 39. **Nhắc đúng giờ khi có quyền `SCHEDULE_EXACT_ALARM`** (thay phần báo thức của mục 37). Thử trên máy, thông báo hẹn 20:10 tới lúc 20:20: Android 12+ không cho cửa sổ `setWindow` ngắn hơn 10 phút, nên muốn sát giờ phải dùng báo thức chính xác. Có quyền thì `setExactAndAllowWhileIdle`; chưa có (Android 14+ mặc định tắt, không có hộp thoại xin) thì vẫn `setWindow` 10 phút, và bảng Nhắc tưới hiện dòng "Nhắc đúng giờ — Bật" mở trang Cài đặt "Báo thức và lời nhắc". Bật xong, hệ thống gửi `SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED` và `ReminderBootReceiver` hẹn lại cả vườn. Không dùng `USE_EXACT_ALARM` (Google Play chỉ cho app báo thức/lịch). *(10/11)*
 40. **Onboarding 3 bước = 2 trang giới thiệu (nhận dạng loài, phát hiện bệnh) + 1 trang "Vườn của bạn"** (chọn miền, bật thông báo, bật nhắc đúng giờ — đều không bắt buộc). **Không hỏi tên**: app không có tài khoản; lời chào Trang chủ theo buổi, không tên. Hiện một lần (cờ `onboarding_done` trong SharedPreferences, ghi cả khi "Bỏ qua"); mở app từ thông báo nhắc tưới thì không chặn bằng Onboarding. *(11/11)*
+41. **F1.6 — lượt Pl@ntNet còn lại hiện ở màn Scan**, một dòng dưới nút chụp ("Còn N lượt nhận dạng loài hôm nay"), luôn hiện; dưới 50 lượt thì đổi màu cảnh báo, hết lượt thì nói rõ vẫn kiểm tra bệnh được. Số lấy từ `remainingIdentificationRequests` của lần gọi gần nhất, là quota của cả API key chứ không riêng người dùng. Lưu kèm ngày (giờ máy), sang ngày khác thì ẩn tới lần gọi đầu tiên — chưa rõ giờ Pl@ntNet reset, nên có thể ẩn bớt nhưng không hiện số sai. HTTP 429 ghi 0; 404 không cập nhật (không đọc body lỗi). Thiết kế không có chỗ cho quota. *(29/11)*
+42. **F1.9 — nhãn lệch loài thành biến thể `Lookalike`**: gate mở cho A, nhãn top-1 là bệnh của B và đạt đúng hai ngưỡng mục 9.4 → "Triệu chứng giống [bệnh X] trên [B]" + "Chỉ để tham khảo · chưa khớp loài A", có nút "Xem cách xử lý" (sheet bệnh X, ghi loài B). Không đạt ngưỡng, hoặc nhãn là `_healthy` của B → vẫn 05e (lý do như 9.21). Không phải kết luận: không gắn trạng thái bệnh ở Vườn, không có chip bệnh ở Lịch sử. Trùng loài giữ nguyên 05b/05d, không hạ ngưỡng. Canvas chưa có artboard; tạm dùng card cam của 05b với icon dấu hỏi. *(29/11)*
 
 **Còn mở:**
 
