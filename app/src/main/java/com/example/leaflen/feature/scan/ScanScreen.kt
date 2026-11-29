@@ -155,6 +155,7 @@ private fun CameraViewfinder(viewModel: ScanViewModel, uiState: ScanUiState, onP
     var flashOn by rememberSaveable { mutableStateOf(false) }
     var backCamera by rememberSaveable { mutableStateOf(true) }
     var showTips by rememberSaveable { mutableStateOf(false) }
+    val quota by viewModel.remainingQuota.collectAsStateWithLifecycle()
 
     val controller = remember {
         LifecycleCameraController(context).apply {
@@ -215,6 +216,7 @@ private fun CameraViewfinder(viewModel: ScanViewModel, uiState: ScanUiState, onP
 
         ShutterBar(
             busy = uiState == ScanUiState.Busy,
+            quota = quota,
             onPickImage = onPickImage,
             onCapture = ::capture,
             onFlip = {
@@ -276,13 +278,43 @@ private fun CaptureHint(text: String, isError: Boolean, modifier: Modifier) {
 }
 
 @Composable
-private fun ShutterBar(busy: Boolean, onPickImage: () -> Unit, onCapture: () -> Unit, onFlip: () -> Unit) {
-    Row(
+private fun ShutterBar(busy: Boolean, quota: Int?, onPickImage: () -> Unit, onCapture: () -> Unit, onFlip: () -> Unit) {
+    Column(
         Modifier
             .fillMaxWidth()
             .background(ScanBackground)
             .navigationBarsPadding()
-            .height(150.dp)
+            .height(176.dp),
+        verticalArrangement = Arrangement.spacedBy(18.dp, Alignment.CenterVertically),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        ShutterButtons(busy, onPickImage, onCapture, onFlip)
+        if (quota != null) QuotaLine(quota)
+    }
+}
+
+/** F1.6: số của cả API key, cập nhật sau mỗi lần gọi Pl@ntNet. */
+@Composable
+private fun QuotaLine(remaining: Int) {
+    val low = remaining < LOW_QUOTA
+    Text(
+        if (remaining == 0) "Hết lượt nhận dạng loài hôm nay · vẫn kiểm tra bệnh được"
+        else "Còn $remaining lượt nhận dạng loài hôm nay",
+        color = if (low) LeafLensTheme.extendedColors.accent else OnDarkMuted,
+        fontSize = 12.sp,
+        style = MaterialTheme.typography.bodySmall,
+        textAlign = TextAlign.Center,
+        modifier = Modifier.padding(horizontal = 24.dp)
+    )
+}
+
+private const val LOW_QUOTA = 50
+
+@Composable
+private fun ShutterButtons(busy: Boolean, onPickImage: () -> Unit, onCapture: () -> Unit, onFlip: () -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
             .padding(horizontal = 44.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.SpaceBetween

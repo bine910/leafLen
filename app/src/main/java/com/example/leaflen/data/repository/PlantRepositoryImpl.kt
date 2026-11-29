@@ -10,6 +10,7 @@ import com.example.leaflen.data.mapper.toEntity
 import com.example.leaflen.data.remote.api.PlantNetApi
 import com.example.leaflen.domain.model.Plant
 import com.example.leaflen.domain.repository.PlantRepository
+import com.example.leaflen.domain.repository.QuotaRepository
 import com.example.leaflen.domain.repository.SpeciesMatch
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
@@ -25,7 +26,8 @@ import javax.inject.Inject
 
 class PlantRepositoryImpl @Inject constructor(
     private val plantDao: PlantDao,
-    private val plantNetApi: PlantNetApi
+    private val plantNetApi: PlantNetApi,
+    private val quota: QuotaRepository
 ) : PlantRepository {
 
     override fun observeCachedPlants(): Flow<List<Plant>> =
@@ -56,6 +58,8 @@ class PlantRepositoryImpl @Inject constructor(
                 organs = "leaf".toRequestBody("text/plain".toMediaType())
             )
 
+            response.remainingIdentificationRequests?.let { quota.record(it) }
+
             val matches = response.results
                 .filter { it.score >= 0.01 }
                 .map { dto ->
@@ -80,6 +84,7 @@ class PlantRepositoryImpl @Inject constructor(
                 in 500..599 -> ErrorType.SERVER
                 else -> ErrorType.UNKNOWN
             }
+            if (type == ErrorType.QUOTA_EXCEEDED) quota.record(0)
             ApiResult.Error(type, "HTTP ${e.code()}")
         } catch (e: Exception) {
             ApiResult.Error(ErrorType.UNKNOWN, e.message)
