@@ -3,6 +3,7 @@ package com.example.leaflen.di
 import android.content.Context
 import androidx.room.Room
 import com.example.leaflen.data.local.LeafLensDatabase
+import com.example.leaflen.data.local.dao.BadgeDao
 import com.example.leaflen.data.local.dao.CareLogDao
 import com.example.leaflen.data.local.dao.DiseaseDao
 import com.example.leaflen.data.local.dao.FavoriteDao
@@ -34,7 +35,10 @@ object DatabaseModule {
     )
         // Từ v6 vườn và nhật ký là dữ liệu thật: đổi schema phải thêm Migration ở đây.
         // Chỉ DB trước v5 (bản dựng thử, chưa có vườn) mới được xoá đi làm lại.
-        .addMigrations(LeafLensDatabase.MIGRATION_5_6, LeafLensDatabase.MIGRATION_6_7, LeafLensDatabase.MIGRATION_7_8)
+        .addMigrations(
+            LeafLensDatabase.MIGRATION_5_6, LeafLensDatabase.MIGRATION_6_7, LeafLensDatabase.MIGRATION_7_8,
+            LeafLensDatabase.MIGRATION_8_9
+        )
         .fallbackToDestructiveMigrationFrom(dropAllTables = true, 1, 2, 3, 4)
         .build()
 
@@ -64,4 +68,7 @@ object DatabaseModule {
 
     @Provides
     fun provideNotificationLogDao(db: LeafLensDatabase): NotificationLogDao = db.notificationLogDao()
+
+    @Provides
+    fun provideBadgeDao(db: LeafLensDatabase): BadgeDao = db.badgeDao()
 }

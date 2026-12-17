@@ -6,6 +6,7 @@ import androidx.room.TypeConverters
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 import com.example.leaflen.data.local.converter.Converters
+import com.example.leaflen.data.local.dao.BadgeDao
 import com.example.leaflen.data.local.dao.CareLogDao
 import com.example.leaflen.data.local.dao.DiseaseDao
 import com.example.leaflen.data.local.dao.FavoriteDao
@@ -17,6 +18,7 @@ import com.example.leaflen.data.local.dao.PlantCareDao
 import com.example.leaflen.data.local.dao.PlantDao
 import com.example.leaflen.data.local.dao.ScanHistoryDao
 import com.example.leaflen.data.local.dao.SeedMetaDao
+import com.example.leaflen.data.local.entity.BadgeEntity
 import com.example.leaflen.data.local.entity.CareLogEntity
 import com.example.leaflen.data.local.entity.DiseaseEntity
 import com.example.leaflen.data.local.entity.MyPlantEntity
@@ -38,9 +40,10 @@ import com.example.leaflen.data.local.entity.SeedMetaEntity
         ScanHistoryEntity::class,
         SeedMetaEntity::class,
         NotificationLogEntity::class,
-        FavoriteEntity::class
+        FavoriteEntity::class,
+        BadgeEntity::class
     ],
-    version = 8,
+    version = 9,
     exportSchema = true
 )
 @TypeConverters(Converters::class)
@@ -74,6 +77,16 @@ abstract class LeafLensDatabase : RoomDatabase() {
             }
         }
 
+        /** Huy hiệu đã mở (F6.2). SQL chép đúng từ schemas/…/9.json. */
+        val MIGRATION_8_9 = object : Migration(8, 9) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(
+                    "CREATE TABLE IF NOT EXISTS `badges` (`id` TEXT NOT NULL, `unlockedAt` INTEGER NOT NULL, " +
+                        "`seenAt` INTEGER, PRIMARY KEY(`id`))"
+                )
+            }
+        }
+
         private const val CREATE_NOTIFICATION_LOG = "CREATE TABLE IF NOT EXISTS `notification_log` (" +
             "`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `myPlantId` INTEGER NOT NULL, " +
             "`title` TEXT NOT NULL, `text` TEXT NOT NULL, `postedAt` INTEGER NOT NULL, `readAt` INTEGER, " +
@@ -91,4 +104,5 @@ abstract class LeafLensDatabase : RoomDatabase() {
     abstract fun seedMetaDao(): SeedMetaDao
     abstract fun notificationLogDao(): NotificationLogDao
     abstract fun favoriteDao(): FavoriteDao
+    abstract fun badgeDao(): BadgeDao
 }

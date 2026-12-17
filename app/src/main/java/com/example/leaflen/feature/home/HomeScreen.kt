@@ -24,6 +24,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.outlined.CameraAlt
 import androidx.compose.material.icons.outlined.Notifications
 import androidx.compose.material.icons.outlined.WaterDrop
@@ -66,10 +67,14 @@ fun HomeScreen(
     onGarden: () -> Unit,
     onPlant: (Long) -> Unit,
     onNotifications: () -> Unit,
+    onProgress: () -> Unit,
     viewModel: HomeViewModel = hiltViewModel()
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
-    HomeContent(state, onScan = onScan, onGarden = onGarden, onPlant = onPlant, onWater = viewModel::water, onNotifications = onNotifications)
+    HomeContent(
+        state, onScan = onScan, onGarden = onGarden, onPlant = onPlant, onWater = viewModel::water,
+        onNotifications = onNotifications, onProgress = onProgress
+    )
 }
 
 /** Stateless để preview. */
@@ -80,7 +85,8 @@ fun HomeContent(
     onGarden: () -> Unit = {},
     onPlant: (Long) -> Unit = {},
     onWater: (Long) -> Unit = {},
-    onNotifications: () -> Unit = {}
+    onNotifications: () -> Unit = {},
+    onProgress: () -> Unit = {}
 ) {
     Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.surface).statusBarsPadding()) {
         when (state) {
@@ -96,6 +102,7 @@ fun HomeContent(
                     ScanCard(onScan)
                     DueSection(state, onPlant, onWater)
                     GardenSection(state, onGarden, onPlant, onScan)
+                    state.streak?.let { StreakRow(it, onProgress) }
                 }
             }
         }
@@ -322,6 +329,39 @@ private fun AddTile(onClick: () -> Unit) {
     }
 }
 
+// ---------------------------------------------------------------- chuỗi ngày chăm cây
+
+@Composable
+private fun StreakRow(card: StreakCard, onClick: () -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(16.dp))
+            .background(MaterialTheme.colorScheme.surfaceVariant)
+            .clickable(onClickLabel = "Xem tiến trình", role = Role.Button, onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        Box(
+            Modifier.size(40.dp).clip(RoundedCornerShape(12.dp)).background(LeafLensTheme.extendedColors.accent),
+            contentAlignment = Alignment.Center
+        ) {
+            Icon(Icons.Filled.Check, contentDescription = null, tint = LeafLensTheme.extendedColors.onAccent, modifier = Modifier.size(21.dp))
+        }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            Text(card.title, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Text(card.subtitle, fontSize = 12.sp, lineHeight = 16.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        Icon(
+            Icons.AutoMirrored.Filled.KeyboardArrowRight,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.size(20.dp)
+        )
+    }
+}
+
 // ---------------------------------------------------------------- chung
 
 @Composable
@@ -352,7 +392,8 @@ private fun HomePreview() = LeafLenTheme {
             due = listOf(DueItem(previewPlant(1, "Trầu bà cửa sổ"), -1), DueItem(previewPlant(2, "Lưỡi hổ"), 0)),
             garden = listOf(previewPlant(1, "Trầu bà"), previewPlant(2, "Lưỡi hổ"), previewPlant(3, "Kim tiền")),
             gardenCount = 5,
-            unread = 2
+            unread = 2,
+            streak = StreakCard("Chuỗi 6 ngày chăm cây", "Thêm 1 ngày nữa để mở huy hiệu mới")
         )
     )
 }

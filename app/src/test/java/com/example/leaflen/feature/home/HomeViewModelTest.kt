@@ -1,13 +1,21 @@
 package com.example.leaflen.feature.home
 
 import android.net.Uri
+import com.example.leaflen.domain.model.AchievementStats
+import com.example.leaflen.domain.model.Badge
+import com.example.leaflen.domain.model.BadgeStatus
 import com.example.leaflen.domain.model.CareEntry
 import com.example.leaflen.domain.model.GardenPlant
 import com.example.leaflen.domain.model.Region
+import com.example.leaflen.domain.repository.AchievementRepository
 import com.example.leaflen.domain.repository.GardenRepository
 import com.example.leaflen.domain.repository.NotificationEntry
 import com.example.leaflen.domain.repository.NotificationRepository
 import com.example.leaflen.domain.repository.SettingsRepository
+import com.example.leaflen.domain.stats.CareLogPoint
+import com.example.leaflen.domain.stats.ScanPoint
+import com.example.leaflen.domain.streak.CareHistory
+import com.example.leaflen.domain.streak.StreakState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
@@ -45,7 +53,7 @@ class HomeViewModelTest {
         addedAt = now.toEpochMilli() - addedDaysAgo * day
     )
 
-    private fun viewModel(garden: FakeGarden, unread: Int = 0) = HomeViewModel(garden, FakeSettings(), FakeNotifications(unread), clock)
+    private fun viewModel(garden: FakeGarden, unread: Int = 0) = HomeViewModel(garden, FakeSettings(), FakeNotifications(unread), FakeAchievements(), clock)
 
     @Test
     fun dueListHasOnlyDueOrOverduePlantsMostOverdueFirst() = runTest {
@@ -113,6 +121,39 @@ class HomeViewModelTest {
         assertEquals("Chủ nhật, 1 tháng 11", dateLine(LocalDateTime.of(2026, 11, 1, 9, 0)))
         assertEquals("Quá hạn tưới 1 ngày", dueText(-1))
         assertEquals("Tưới hôm nay", dueText(0))
+    }
+
+    @Test
+    fun streakCardTexts() {
+        fun streak(current: Int, pending: List<GardenPlant> = emptyList(), longest: Int = current) =
+            StreakState(current, longest, pending, hasGarden = true)
+        val a = plant(1, "Trầu bà", 3, 1)
+        val b = plant(2, "Lưỡi hổ", 3, 1)
+
+        assertEquals(StreakCard("Chưa có chuỗi chăm cây", "Thêm cây vào vườn để bắt đầu chuỗi"), streakCard(StreakState.EMPTY, emptySet()))
+        assertEquals(StreakCard("Chuỗi 6 ngày chăm cây", "Thêm 1 ngày nữa để mở huy hiệu mới"), streakCard(streak(6), setOf(Badge.STREAK_3)))
+        assertEquals("Thêm 2 ngày nữa để mở huy hiệu mới", streakCard(streak(1), emptySet()).subtitle)
+        assertEquals("Tưới Trầu bà hôm nay để giữ chuỗi", streakCard(streak(4, listOf(a)), emptySet()).subtitle)
+        assertEquals("Tưới Trầu bà và 1 cây khác hôm nay để giữ chuỗi", streakCard(streak(4, listOf(a, b)), emptySet()).subtitle)
+        assertEquals("Bắt đầu chuỗi chăm cây", streakCard(streak(0, listOf(a)), emptySet()).title)
+        assertEquals("Tưới Trầu bà hôm nay để bắt đầu chuỗi", streakCard(streak(0, listOf(a)), emptySet()).subtitle)
+        assertEquals(
+            "Hôm nay đã chăm đủ · kỷ lục 40 ngày",
+            streakCard(streak(32, longest = 40), setOf(Badge.STREAK_3, Badge.STREAK_7, Badge.STREAK_30)).subtitle
+        )
+    }
+
+    private class FakeAchievements : AchievementRepository {
+        override fun observeStreak(): Flow<StreakState> = flowOf(StreakState.EMPTY)
+        override fun observeHistory(): Flow<CareHistory> = flowOf()
+        override fun observeCareLogs(): Flow<List<CareLogPoint>> = flowOf(emptyList())
+        override fun observeScanPoints(): Flow<List<ScanPoint>> = flowOf(emptyList())
+        override fun observeStats(): Flow<AchievementStats> = flowOf(AchievementStats())
+        override fun observeBadges(): Flow<List<BadgeStatus>> = flowOf(emptyList())
+        override fun observeUnlocked(): Flow<Set<Badge>> = flowOf(emptySet())
+        override fun observeUnseen(): Flow<List<Badge>> = flowOf(emptyList())
+        override suspend fun unlock(badges: List<Badge>) = Unit
+        override suspend fun markSeen(badges: List<Badge>) = Unit
     }
 
     private class FakeNotifications(unread: Int) : NotificationRepository {

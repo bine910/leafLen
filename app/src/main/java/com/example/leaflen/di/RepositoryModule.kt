@@ -20,6 +20,8 @@ import com.example.leaflen.domain.repository.PlantRepository
 import com.example.leaflen.domain.repository.DiseaseDetector
 import com.example.leaflen.domain.repository.ScanRepository
 import com.example.leaflen.domain.repository.SpeciesMatcher
+import com.example.leaflen.data.repository.AchievementRepositoryImpl
+import com.example.leaflen.domain.repository.AchievementRepository
 import dagger.Binds
 import dagger.Module
 import dagger.hilt.InstallIn
@@ -62,4 +64,7 @@ abstract class RepositoryModule {
 
     @Binds
     abstract fun bindDiseaseDetector(impl: DiseaseClassifier): DiseaseDetector
+
+    @Binds
+    abstract fun bindAchievementRepository(impl: AchievementRepositoryImpl): AchievementRepository
 }

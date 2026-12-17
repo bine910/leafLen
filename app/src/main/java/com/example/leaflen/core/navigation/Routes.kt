@@ -15,3 +15,5 @@ import kotlinx.serialization.Serializable
 @Serializable data class ResultRoute(val scanId: Long, val retry: Boolean = false)
 @Serializable data class PlantDetailRoute(val scientificName: String)
 @Serializable data class GardenPlantRoute(val myPlantId: Long)
+/** @param scrollToBadges mở từ hộp chúc mừng: cuộn tới lưới huy hiệu */
+@Serializable data class ProgressRoute(val scrollToBadges: Boolean = false)

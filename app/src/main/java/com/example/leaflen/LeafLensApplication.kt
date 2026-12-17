@@ -6,6 +6,7 @@ import coil3.ImageLoader
 import coil3.PlatformContext
 import coil3.SingletonImageLoader
 import coil3.network.okhttp.OkHttpNetworkFetcherFactory
+import com.example.leaflen.data.achievement.AchievementTracker
 import com.example.leaflen.data.reminder.ReminderNotifications
 import com.example.leaflen.data.reminder.ReminderSync
 import com.example.leaflen.data.repository.SeedRepository
@@ -22,6 +23,7 @@ class LeafLensApplication : Application(), SingletonImageLoader.Factory {
     @Inject lateinit var seedRepository: SeedRepository
     @Inject lateinit var reminderNotifications: ReminderNotifications
     @Inject lateinit var reminderSync: ReminderSync
+    @Inject lateinit var achievementTracker: AchievementTracker
 
     private val appScope = CoroutineScope(SupervisorJob())
 
@@ -29,6 +31,7 @@ class LeafLensApplication : Application(), SingletonImageLoader.Factory {
         super.onCreate()
         reminderNotifications.createChannel()
         reminderSync.start(appScope)
+        achievementTracker.start(appScope)
         // UI đọc DB qua Flow nên tự cập nhật khi seed xong
         appScope.launch {
             runCatching { seedRepository.seedIfNeeded() }

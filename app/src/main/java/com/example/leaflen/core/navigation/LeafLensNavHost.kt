@@ -27,6 +27,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.compose.runtime.getValue
+import com.example.leaflen.feature.badges.BadgeCelebration
 import com.example.leaflen.feature.catalog.CatalogScreen
 import com.example.leaflen.feature.garden.GardenPlantScreen
 import com.example.leaflen.feature.garden.GardenScreen
@@ -37,6 +38,7 @@ import com.example.leaflen.feature.onboarding.OnboardingScreen
 import kotlin.reflect.KClass
 import androidx.navigation.NavDestination.Companion.hierarchy
 import com.example.leaflen.feature.plantdetail.PlantDetailScreen
+import com.example.leaflen.feature.progress.ProgressScreen
 import com.example.leaflen.feature.result.ResultScreen
 import com.example.leaflen.feature.scan.ScanScreen
 private data class TabItem(
@@ -111,7 +113,14 @@ fun LeafLensApp(
                     onScan = { navController.navigate(ScanRoute) },
                     onGarden = { navController.navigateToTab(GardenRoute) },
                     onPlant = { id -> navController.navigate(GardenPlantRoute(id)) },
-                    onNotifications = { navController.navigate(NotificationsRoute) }
+                    onNotifications = { navController.navigate(NotificationsRoute) },
+                    onProgress = { navController.navigate(ProgressRoute()) }
+                )
+            }
+            composable<ProgressRoute> {
+                ProgressScreen(
+                    onBack = { navController.popBackStack() },
+                    onPlant = { id -> navController.navigate(GardenPlantRoute(id)) }
                 )
             }
             composable<NotificationsRoute> {
@@ -178,6 +187,12 @@ fun LeafLensApp(
                     onPlantClick = { name -> navController.navigate(PlantDetailRoute(name)) }
                 )
             }
+        }
+
+        // Hộp chúc mừng huy hiệu nằm trên mọi màn; đang Onboarding thì chờ xong mới báo
+        val inOnboarding = currentDestination?.hasRoute(OnboardingRoute::class) ?: startOnboarding
+        if (!inOnboarding) {
+            BadgeCelebration(onOpenBadges = { navController.navigate(ProgressRoute(scrollToBadges = true)) })
         }
     }
 }
